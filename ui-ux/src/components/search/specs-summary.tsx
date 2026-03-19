@@ -1,7 +1,6 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ClipboardCheck } from "lucide-react";
 import type { StructuredSpecs } from "@/lib/mock-data";
 
 interface SpecsSummaryProps {
@@ -13,10 +12,10 @@ export function SpecsSummary({ specs }: SpecsSummaryProps) {
     ["Part Name", specs.partName],
     ["Part Number", specs.partNumber],
     ["OEM Brand", specs.oemBrand],
-    ["Machine Model", specs.machineModel],
+    ["Machine", specs.machineModel],
     ["Category", specs.category],
     ["Material", specs.material],
-    ["Quality Standard", specs.qualityStandard],
+    ["Quality", specs.qualityStandard],
     ["Quantity", String(specs.quantity)],
     ["Urgency", specs.urgency],
     ...Object.entries(specs.dimensions).map(([k, v]) => [k, v]),
@@ -25,24 +24,17 @@ export function SpecsSummary({ specs }: SpecsSummaryProps) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 10 }}
+      initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.3 }}
+      className="grid grid-cols-2 gap-x-8 gap-y-3"
     >
-      <div className="flex items-center gap-2 mb-3">
-        <ClipboardCheck className="w-4 h-4 text-emerald-500" />
-        <p className="text-sm font-medium">Structured Requirements — Ready to Search</p>
-      </div>
-      <div className="rounded-lg border bg-accent/20 overflow-hidden">
-        <div className="grid grid-cols-2 gap-px bg-border">
-          {specRows.map(([label, value], i) => (
-            <div key={i} className="bg-card px-3 py-2">
-              <p className="text-[11px] text-muted-foreground">{label}</p>
-              <p className="text-sm font-medium mt-0.5">{value}</p>
-            </div>
-          ))}
+      {specRows.map(([label, value], i) => (
+        <div key={i}>
+          <p className="text-[11px] text-muted-foreground uppercase tracking-wide">{label}</p>
+          <p className="text-sm font-medium mt-0.5">{value}</p>
         </div>
-      </div>
+      ))}
     </motion.div>
   );
 }

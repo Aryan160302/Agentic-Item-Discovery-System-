@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Plus, Search, Loader2, CheckCircle2, Cog } from "lucide-react";
+import { Plus, Search, Loader2, CheckCircle2, Cog, MessageSquare } from "lucide-react";
+import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { mockSessions } from "@/lib/mock-data";
 
@@ -63,6 +64,25 @@ export function Sidebar() {
           New Search
         </Link>
       </div>
+
+      {/* Communications nav */}
+      <div className="px-3 pt-1">
+        <Link
+          href="/communications"
+          className={cn(
+            "flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-colors w-full",
+            pathname.startsWith("/communications")
+              ? "bg-accent text-foreground"
+              : "text-muted-foreground hover:bg-accent/50 hover:text-foreground"
+          )}
+        >
+          <MessageSquare className="w-4 h-4" />
+          Communications
+          <Badge variant="secondary" className="ml-auto text-[10px] px-1.5 py-0 h-4">1</Badge>
+        </Link>
+      </div>
+
+      <div className="mx-3 mt-2 border-t" />
 
       {/* Search History */}
       <nav className="flex-1 overflow-y-auto p-3 space-y-4">

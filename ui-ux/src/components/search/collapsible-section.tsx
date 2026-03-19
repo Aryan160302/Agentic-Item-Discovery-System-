@@ -25,28 +25,29 @@ export function CollapsibleSection({
   const [isOpen, setIsOpen] = useState(defaultOpen);
 
   return (
-    <div className="rounded-xl border bg-card overflow-hidden">
+    <div>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="w-full flex items-center gap-3 px-4 py-3 hover:bg-accent/50 transition-colors text-left"
+        className="w-full flex items-center gap-2.5 py-2 text-left group"
       >
-        <div className="shrink-0 text-muted-foreground">{icon}</div>
+        <div className="shrink-0 text-muted-foreground/60">{icon}</div>
         <div className="flex-1 min-w-0">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 flex-wrap">
             <span className="text-sm font-medium">{title}</span>
             {badge}
           </div>
           {subtitle && (
-            <p className="text-xs text-muted-foreground mt-0.5">{subtitle}</p>
+            <p className="text-xs text-muted-foreground/70 mt-0.5">{subtitle}</p>
           )}
         </div>
         <ChevronDown
           className={cn(
-            "w-4 h-4 text-muted-foreground transition-transform duration-200",
+            "w-3.5 h-3.5 text-muted-foreground/40 transition-transform duration-200 shrink-0",
             isOpen && "rotate-180"
           )}
         />
       </button>
+
       <AnimatePresence initial={false}>
         {isOpen && (
           <motion.div
@@ -56,7 +57,7 @@ export function CollapsibleSection({
             transition={{ duration: 0.2, ease: "easeInOut" }}
             className="overflow-hidden"
           >
-            <div className="px-4 pb-4 border-t">
+            <div className="pl-7 pt-1 pb-3">
               {children}
             </div>
           </motion.div>
