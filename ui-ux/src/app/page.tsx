@@ -15,9 +15,42 @@ export default function HomePage() {
   const router = useRouter();
   const [prompt, setPrompt] = useState("");
 
-  const handleSubmit = () => {
-    if (!prompt.trim()) return;
-    router.push("/s/sess-001");
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  const handleSubmit = async () => {
+    if (!prompt.trim() || isLoading) return;
+    setIsLoading(true);
+    setError(null);
+    try {
+      const res = await fetch("http://localhost:8080/api/v1/search/start", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ prompt }),
+      });
+      const data = await res.json().catch(() => ({}));
+
+      // Surface backend failures instead of navigating to /s/undefined with a
+      // blank page. A depleted-quota 429 is wrapped by the API as a 500 detail.
+      if (!res.ok || !data.session_id) {
+        const detail = typeof data.detail === "string" ? data.detail : "";
+        setError(
+          detail.includes("RESOURCE_EXHAUSTED") || detail.includes("429")
+            ? "The Gemini API key is out of credits (quota exhausted). Top up the project or swap in a funded key, then try again."
+            : detail || `Search failed to start (HTTP ${res.status}).`
+        );
+        return;
+      }
+
+      // Stash bootstrap data so the session page can read it without an extra round-trip
+      sessionStorage.setItem(`session_init_${data.session_id}`, JSON.stringify({ ...data, prompt }));
+      router.push(`/s/${data.session_id}`);
+    } catch (err) {
+      console.error(err);
+      setError("Failed to connect to the backend server on port 8080. Is it running?");
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
@@ -54,13 +87,20 @@ export default function HomePage() {
             <div className="absolute bottom-3 right-3">
               <button
                 onClick={handleSubmit}
-                disabled={!prompt.trim()}
+                disabled={!prompt.trim() || isLoading}
                 className="w-8 h-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center disabled:opacity-30 disabled:cursor-not-allowed hover:opacity-90 transition-opacity"
               >
-                <ArrowUp className="w-4 h-4" />
+                {isLoading ? (
+                  <div className="w-4 h-4 border-2 border-primary-foreground border-t-transparent rounded-full animate-spin" />
+                ) : (
+                  <ArrowUp className="w-4 h-4" />
+                )}
               </button>
             </div>
           </div>
+          {error && (
+            <p className="mt-2 text-xs text-red-500 px-1">{error}</p>
+          )}
         </div>
 
         {/* Examples */}

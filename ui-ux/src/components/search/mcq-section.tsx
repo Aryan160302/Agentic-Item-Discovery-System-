@@ -5,11 +5,21 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Check, ArrowRight, SkipForward, ChevronLeft } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
-import type { MCQuestion } from "@/lib/mock-data";
+export interface MCQuestion {
+  id: string;
+  question: string;
+  type: "single" | "multi" | "text";
+  options: string[];
+}
+
+export interface MCQAnswer {
+  question_id: string;
+  answer: string;
+}
 
 interface MCQSectionProps {
   questions: MCQuestion[];
-  onComplete: () => void;
+  onComplete: (answers: MCQAnswer[]) => void;
 }
 
 export function MCQSection({ questions, onComplete }: MCQSectionProps) {
@@ -34,20 +44,50 @@ export function MCQSection({ questions, onComplete }: MCQSectionProps) {
     });
   };
 
-  const advance = () => {
-    if (isLast) onComplete();
-    else setCurrentIndex((i) => i + 1);
+  const buildAnswers = (
+    currentAnswers: Record<string, number[]>,
+    currentTexts: Record<string, string>,
+    currentSkipped: Set<string>,
+  ): MCQAnswer[] =>
+    questions
+      .filter((q) => !currentSkipped.has(q.id))
+      .flatMap((q) => {
+        if (q.type === "text") {
+          const v = currentTexts[q.id]?.trim();
+          return v ? [{ question_id: q.id, answer: v }] : [];
+        }
+        const sel = currentAnswers[q.id];
+        return sel?.length
+          ? [{ question_id: q.id, answer: sel.map((i) => q.options[i]).join(", ") }]
+          : [];
+      });
+
+  const advance = (
+    overrideAnswers?: Record<string, number[]>,
+    overrideTexts?: Record<string, string>,
+    overrideSkipped?: Set<string>,
+  ) => {
+    if (isLast) {
+      const a = overrideAnswers ?? answers;
+      const t = overrideTexts ?? textValues;
+      const s = overrideSkipped ?? skipped;
+      onComplete(buildAnswers(a, t, s));
+    } else {
+      setCurrentIndex((i) => i + 1);
+    }
   };
 
   const handleSkip = () => {
-    setSkipped((prev) => new Set([...prev, currentQ.id]));
-    advance();
+    const newSkipped = new Set([...skipped, currentQ.id]);
+    setSkipped(newSkipped);
+    advance(answers, textValues, newSkipped);
   };
 
   // For single-choice: auto-advance after a short delay on click
   const handleSingleSelect = (oi: number) => {
+    const newAnswers = { ...answers, [currentQ.id]: [oi] };
     handleSelectOption(oi, "single");
-    setTimeout(() => advance(), 350);
+    setTimeout(() => advance(newAnswers, textValues, skipped), 350);
   };
 
   const answer = answers[currentQ.id];
@@ -126,7 +166,7 @@ export function MCQSection({ questions, onComplete }: MCQSectionProps) {
                 className="w-full rounded-lg border bg-background px-3 py-2 text-sm outline-none focus:border-primary/30 resize-none placeholder:text-muted-foreground/40 transition-colors"
               />
               {hasAnswer && (
-                <Button size="sm" onClick={advance} className="text-xs">
+                <Button size="sm" onClick={() => advance()} className="text-xs">
                   {isLast ? "Confirm & Search" : "Next"}
                   <ArrowRight className="w-3 h-3 ml-1" />
                 </Button>
@@ -167,7 +207,7 @@ export function MCQSection({ questions, onComplete }: MCQSectionProps) {
                 <div className="flex items-center gap-3">
                   <p className="text-[11px] text-muted-foreground/60">Select all that apply</p>
                   {hasAnswer && (
-                    <Button size="sm" onClick={advance} className="text-xs">
+                    <Button size="sm" onClick={() => advance()} className="text-xs">
                       {isLast ? "Confirm & Search" : "Next"}
                       <ArrowRight className="w-3 h-3 ml-1" />
                     </Button>

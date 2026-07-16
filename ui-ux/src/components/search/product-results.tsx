@@ -13,8 +13,28 @@ import {
   Loader2,
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { SourceBadge } from "@/components/search/source-badge";
 import { cn } from "@/lib/utils";
-import type { Product } from "@/lib/mock-data";
+export interface Product {
+  id: string;
+  name: string;
+  url: string;
+  price: number | null;
+  priceRange: string | null;
+  currency: string;
+  inStock: boolean;
+  matchScore: number;
+  matchReasoning: string;
+  specs: Record<string, string>;
+  sellerName: string;
+  sellerReliability: number | null;
+  sellerLocation: string | null;
+  sellerReviewCount: number;
+  sellerVerified: boolean;
+  description: string;
+  /** Which agent surfaced this result — see source-badge.tsx */
+  source?: string | null;
+}
 
 function MatchDot({ score }: { score: number }) {
   const color =
@@ -49,6 +69,7 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
                 <X className="w-2.5 h-2.5" /> Out of stock
               </span>
             )}
+            <SourceBadge source={product.source} className="ml-auto" />
           </div>
 
           <p className="text-sm font-semibold leading-snug">{product.name}</p>
@@ -56,14 +77,20 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
 
           {/* Seller */}
           <div className="flex items-center gap-3 mt-2 text-xs text-muted-foreground">
-            {product.sellerVerified ? (
-              <ShieldCheck className="w-3 h-3 text-emerald-500 shrink-0" />
-            ) : (
-              <ShieldAlert className="w-3 h-3 text-amber-400 shrink-0" />
+            <span title={product.sellerVerified ? "Verified seller" : "Unverified seller"} className="flex shrink-0">
+              {product.sellerVerified ? (
+                <ShieldCheck className="w-3 h-3 text-emerald-500" />
+              ) : (
+                <ShieldAlert className="w-3 h-3 text-amber-400" />
+              )}
+            </span>
+            {product.sellerName && (
+              <span className="font-medium text-foreground/70">{product.sellerName}</span>
             )}
-            <span className="font-medium text-foreground/70">{product.sellerName}</span>
-            <span>{product.sellerLocation}</span>
-            <span>{product.sellerReliability}% reliable</span>
+            {product.sellerLocation && <span>{product.sellerLocation}</span>}
+            {product.sellerReliability != null && (
+              <span>{product.sellerReliability}% reliable</span>
+            )}
           </div>
         </div>
 
@@ -147,9 +174,14 @@ export function ProductResults({ products, animated, onComplete }: ProductResult
     return () => clearTimeout(t);
   }, [animated, visibleCount, sorted.length, onComplete]);
 
+  // Once the reveal animation is over, `visibleCount` stops advancing — so show
+  // everything rather than clipping results (e.g. late Deep Research findings)
+  // that arrive after the animation finished.
+  const shown = animated ? sorted.slice(0, visibleCount) : sorted;
+
   return (
     <div>
-      {sorted.slice(0, visibleCount).map((product, i) => (
+      {shown.map((product, i) => (
         <ProductCard key={product.id} product={product} index={i} />
       ))}
       {animated && visibleCount < sorted.length && (

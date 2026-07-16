@@ -5,7 +5,13 @@ import { motion } from "framer-motion";
 import { ExternalLink, CheckCircle2, FileEdit, AlertCircle, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
-import type { FormFill } from "@/lib/mock-data";
+export interface FormFill {
+  id: string;
+  platform: string;
+  url: string;
+  status: "detected" | "filled" | "submitted";
+  fieldsCount: number;
+}
 
 function FormCard({ form, index }: { form: FormFill; index: number }) {
   const statusConfig = {

@@ -4,27 +4,58 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import {
   Send,
-  CheckCircle2,
   MessageSquare,
   Globe,
-  Phone,
   Mail,
   MapPin,
   Building2,
   Clock,
   Loader2,
+  ShieldCheck,
+  ShieldAlert,
+  AlertTriangle,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SourceBadge } from "@/components/search/source-badge";
 import { cn } from "@/lib/utils";
-import type { PotentialSeller } from "@/lib/mock-data";
+export interface PotentialSeller {
+  id: string;
+  name: string;
+  website: string | null;
+  email: string | null;
+  phone: string | null;
+  city: string;
+  country: string;
+  businessType: string;
+  /** 0-100, or null when no trust signal was found (rendered as "Unrated"). */
+  reliabilityScore: number | null;
+  yearsInBusiness: number;
+  positiveSignals: string[];
+  /** Independent verification verdict: true/false when judged, null when not run. */
+  verified: boolean | null;
+  verificationBasis: string | null;
+  verificationConcerns: string[];
+  inquiryStatus: "none" | "sent" | "responded";
+  /** Which agent surfaced this result — see source-badge.tsx */
+  source?: string | null;
+}
+
+/** Verified → reliability desc → name, so the most trustworthy sellers lead. */
+function byTrust(a: PotentialSeller, b: PotentialSeller): number {
+  const v = Number(b.verified === true) - Number(a.verified === true);
+  if (v !== 0) return v;
+  return (b.reliabilityScore ?? -1) - (a.reliabilityScore ?? -1);
+}
 
 function SellerCard({ seller, index }: { seller: PotentialSeller; index: number }) {
   const [inquirySent, setInquirySent] = useState(seller.inquiryStatus !== "none");
 
-  const reliabilityColor =
-    seller.reliabilityScore >= 80
+  const rated = seller.reliabilityScore != null;
+  const reliabilityColor = !rated
+    ? "text-muted-foreground"
+    : seller.reliabilityScore! >= 80
       ? "text-emerald-600"
-      : seller.reliabilityScore >= 60
+      : seller.reliabilityScore! >= 60
         ? "text-amber-500"
         : "text-red-500";
 
@@ -39,6 +70,22 @@ function SellerCard({ seller, index }: { seller: PotentialSeller; index: number 
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1 flex-wrap">
             <p className="text-sm font-semibold">{seller.name}</p>
+            {seller.verified === true && (
+              <span
+                className="text-[11px] text-emerald-600 flex items-center gap-0.5"
+                title={seller.verificationBasis ?? "Verified against research evidence"}
+              >
+                <ShieldCheck className="w-3 h-3" /> Verified
+              </span>
+            )}
+            {seller.verified === false && (
+              <span
+                className="text-[11px] text-amber-500 flex items-center gap-0.5"
+                title={seller.verificationBasis ?? "Could not be confirmed from the research report"}
+              >
+                <ShieldAlert className="w-3 h-3" /> Unverified
+              </span>
+            )}
             {seller.inquiryStatus === "responded" && (
               <span className="text-[11px] text-emerald-600 flex items-center gap-0.5">
                 <MessageSquare className="w-3 h-3" /> Responded
@@ -49,6 +96,7 @@ function SellerCard({ seller, index }: { seller: PotentialSeller; index: number 
                 <Send className="w-3 h-3" /> Inquiry sent
               </span>
             )}
+            <SourceBadge source={seller.source} className="ml-auto" />
           </div>
 
           <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted-foreground">
@@ -92,15 +140,33 @@ function SellerCard({ seller, index }: { seller: PotentialSeller; index: number 
                 {signal}
               </span>
             ))}
+            {seller.verificationConcerns.map((concern, i) => (
+              <span
+                key={`c-${i}`}
+                className="text-[10px] px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 flex items-center gap-0.5"
+              >
+                <AlertTriangle className="w-2.5 h-2.5" />
+                {concern}
+              </span>
+            ))}
           </div>
         </div>
 
         <div className="text-right shrink-0 space-y-2">
           <div>
-            <p className={cn("text-base font-bold", reliabilityColor)}>
-              {seller.reliabilityScore}%
-            </p>
-            <p className="text-[10px] text-muted-foreground">reliability</p>
+            {rated ? (
+              <>
+                <p className={cn("text-base font-bold", reliabilityColor)}>
+                  {seller.reliabilityScore}%
+                </p>
+                <p className="text-[10px] text-muted-foreground">reliability</p>
+              </>
+            ) : (
+              <>
+                <p className="text-sm font-medium text-muted-foreground">—</p>
+                <p className="text-[10px] text-muted-foreground">unrated</p>
+              </>
+            )}
           </div>
 
           {!inquirySent ? (
@@ -130,9 +196,12 @@ interface SellerResultsProps {
   onComplete?: () => void;
 }
 
-export function SellerResults({ sellers, animated, onComplete }: SellerResultsProps) {
+export function SellerResults({ sellers: sellersProp, animated, onComplete }: SellerResultsProps) {
+  // Rank most-trustworthy first — mirrors the backend ordering so late-arriving
+  // Deep Research sellers slot into the right place instead of appending at the end.
+  const sellers = [...sellersProp].sort(byTrust);
   const [visibleCount, setVisibleCount] = useState(animated ? 0 : sellers.length);
-  const allVisible = visibleCount >= sellers.length;
+  const allVisible = !animated || visibleCount >= sellers.length;
 
   useEffect(() => {
     if (!animated) return;
@@ -143,6 +212,10 @@ export function SellerResults({ sellers, animated, onComplete }: SellerResultsPr
     const t = setTimeout(() => setVisibleCount((c) => c + 1), 700);
     return () => clearTimeout(t);
   }, [animated, visibleCount, sellers.length, onComplete]);
+
+  // Once the reveal animation is over, `visibleCount` stops advancing — so show
+  // everything rather than clipping sellers that arrive later (Deep Research).
+  const shown = animated ? sellers.slice(0, visibleCount) : sellers;
 
   return (
     <div>
@@ -158,7 +231,7 @@ export function SellerResults({ sellers, animated, onComplete }: SellerResultsPr
         </div>
       )}
 
-      {sellers.slice(0, visibleCount).map((seller, i) => (
+      {shown.map((seller, i) => (
         <SellerCard key={seller.id} seller={seller} index={i} />
       ))}
 

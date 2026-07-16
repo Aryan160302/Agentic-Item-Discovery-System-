@@ -1,26 +1,50 @@
 "use client";
 
 import { motion } from "framer-motion";
-import type { StructuredSpecs } from "@/lib/mock-data";
+
+// Accepts both the camelCase frontend shape and the snake_case backend SSE shape.
+export interface StructuredSpecs {
+  // camelCase (mock / typed frontend)
+  partName?: string;
+  partNumber?: string;
+  oemBrand?: string;
+  machineModel?: string;
+  category?: string;
+  material?: string;
+  dimensions?: Record<string, string> | null;
+  qualityStandard?: string;
+  quantity?: number;
+  urgency?: string;
+  additionalSpecs?: Record<string, string> | null;
+  // snake_case (backend SSE)
+  part_name?: string;
+  part_number?: string;
+  oem_brand?: string;
+  machine_model?: string;
+  quality_standard?: string;
+  additional_specs?: Record<string, string> | null;
+}
 
 interface SpecsSummaryProps {
   specs: StructuredSpecs;
 }
 
 export function SpecsSummary({ specs }: SpecsSummaryProps) {
-  const specRows = [
-    ["Part Name", specs.partName],
-    ["Part Number", specs.partNumber],
-    ["OEM Brand", specs.oemBrand],
-    ["Machine", specs.machineModel],
-    ["Category", specs.category],
-    ["Material", specs.material],
-    ["Quality", specs.qualityStandard],
-    ["Quantity", String(specs.quantity)],
-    ["Urgency", specs.urgency],
-    ...Object.entries(specs.dimensions).map(([k, v]) => [k, v]),
-    ...Object.entries(specs.additionalSpecs).map(([k, v]) => [k, v]),
+  const s = specs;
+  const fixed: [string, string][] = [
+    ["Part Name",   s.partName    ?? s.part_name    ?? ""],
+    ["Part Number", s.partNumber  ?? s.part_number  ?? ""],
+    ["OEM Brand",   s.oemBrand    ?? s.oem_brand    ?? ""],
+    ["Machine",     s.machineModel ?? s.machine_model ?? ""],
+    ["Category",    s.category    ?? ""],
+    ["Material",    s.material    ?? ""],
+    ["Quality",     s.qualityStandard ?? s.quality_standard ?? ""],
+    ["Quantity",    String(s.quantity ?? "")],
+    ["Urgency",     s.urgency     ?? ""],
   ];
+  const dimEntries: [string, string][] = Object.entries(s.dimensions ?? {}).map(([k, v]) => [k, String(v)]);
+  const extraEntries: [string, string][] = Object.entries(s.additionalSpecs ?? s.additional_specs ?? {}).map(([k, v]) => [k, String(v)]);
+  const specRows = [...fixed, ...dimEntries, ...extraEntries].filter(([, v]) => v !== "");
 
   return (
     <motion.div

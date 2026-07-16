@@ -32,7 +32,7 @@ class DecodoAdapter(ScrapingAdapter):
                 "content-type": "application/json",
                 "authorization": f"Basic {api_key}"
             }
-            response = requests.post(api_url, json=payload, headers=headers)
+            response = requests.post(api_url, json=payload, headers=headers, timeout=25)
             response.raise_for_status()
             return response.json()
             
