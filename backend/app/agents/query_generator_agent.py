@@ -10,7 +10,14 @@ class SearchQuery(BaseModel):
 
 class QueryGenerationResult(BaseModel):
     queries: list[SearchQuery]
-
+#TODO: query generation to be completely revamped as per discussion w Zuhair
+# ( on 21/07/26) instead on just 5 querie there must be n queries which targets 
+# the local statewise angle, national wise angle (e.g. products in differnt 
+# states, known indian sellers etc), country wise angle (product available in 
+# differnt countries and/or known markets for these products - maybe also try 
+# adding a discoverer agent to determine what markets is this product liable to 
+# be available in before query gen) - the end goal is to find the product across
+# a lot of sellers (30 - 500 range)
 SYSTEM_PROMPT = """
 Generate 5 diverse search query variants for procurement research of industrial/manufacturing parts. 
 Each variant should target a different angle:
