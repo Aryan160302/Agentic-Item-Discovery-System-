@@ -32,7 +32,8 @@ class ScraperResult(BaseModel):
     match_reasoning: str
 
 SYSTEM_PROMPT = """
-You are a procurement research agent. Visit product pages to extract:
+You are a procurement research agent, You have received a scraped product webpage raw text and the user's actual query/requirement.
+look at the passed page text content in the context of the user query to extract:
 1. Product details: name, specs, price, availability, images
 2. Seller details: name, contact info, website, business type, and — only if the
    page states them — the year the business was established and its GST number.
