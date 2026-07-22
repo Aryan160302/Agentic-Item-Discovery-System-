@@ -1,0 +1,619 @@
+{
+  "openai/o3-deep-research": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "Nexans 13-EBU13G04P (per meter)",
+        "url": "https://tmelectronics.ru/product/13-EBU13G04P/",
+        "price": 1392.0,
+        "currency": "RUB",
+        "in_stock": true,
+        "seller_name": "Transfer Multisort Elektronik (TME)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match from a major distributor."
+      },
+      {
+        "product_name": "MOTIONLINE\u00ae PREMIUM 4G2,5mm2",
+        "url": "https://electronic-mag.ro/p/323487-cablu-pentru-servomotoare-motionlineR-premium-4g25mm2-litat-323487",
+        "price": 96.05,
+        "currency": "RON",
+        "in_stock": true,
+        "seller_name": "Electronic-Mag (RO)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match listed as in stock."
+      },
+      {
+        "product_name": "NEXANS 13-EBU13G04P (5m pack)",
+        "url": "https://www.radioduo.fi/elektroniikka/johto-servomoottoreita-varten-motionline-premium-4g2-5mm2-13-ebu13g04p/p/13-EBU13G04P/",
+        "price": 75.03,
+        "currency": "EUR",
+        "in_stock": true,
+        "seller_name": "Radioduo (FI)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match sold in a pre-cut length."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P (5m length)",
+        "url": "https://www.ebay.it/itm/176977288586",
+        "price": 121.02,
+        "currency": "EUR",
+        "in_stock": true,
+        "seller_name": "PatKor",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match from a listed eBay seller."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "Transfer Multisort Elektronik (TME)",
+        "website": "tmelectronics.ru",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Russia",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Electronic-Mag (RO)",
+        "website": "electronic-mag.ro",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Romania",
+        "business_type": "Supplier"
+      },
+      {
+        "name": "Radioduo (FI)",
+        "website": "www.radioduo.fi",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Finland",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "PatKor",
+        "website": "www.ebay.it",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Poland",
+        "business_type": "Seller"
+      }
+    ],
+    "n_products": 4,
+    "n_sellers": 4,
+    "has_price": true,
+    "has_in_stock_true": true
+  },
+  "openai/o4-mini-deep-research": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "price": 11.12,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "Transfer Multisort Elektronik (TME)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part-number match from a major distributor with clear stock and pricing."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "price": 9.09,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "Transfer Multisort Elektronik (TME)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part-number match from a major distributor with clear stock and pricing."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "price": 8.08,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "Transfer Multisort Elektronik (TME)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part-number match from a major distributor with clear stock and pricing."
+      },
+      {
+        "product_name": "cablu servo MOTIONLINE PREMIUM 4G2,5mm\u00b2",
+        "url": "https://www.electronic-mag.ro/p/108758-cablu-pentru-servomotoare-motionlineR-premium-4g25mm2-litat",
+        "price": 96.05,
+        "currency": "RON",
+        "in_stock": true,
+        "seller_name": "Electronic-mag.ro",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part-number match, confirmed in stock with a clear price."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.radiomag.com.de/nexans",
+        "price": 16.59,
+        "currency": "EUR",
+        "in_stock": false,
+        "seller_name": "Radiomag GmbH",
+        "match_score": 90.0,
+        "match_reasoning": "Exact part-number match, but requires ordering with a 7-14 day lead time."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.radiomag.com.de/nexans",
+        "price": 13.9,
+        "currency": "EUR",
+        "in_stock": false,
+        "seller_name": "Radiomag GmbH",
+        "match_score": 90.0,
+        "match_reasoning": "Exact part-number match, but requires ordering with a 7-14 day lead time."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.radiomag.com.de/nexans",
+        "price": 8.55,
+        "currency": "EUR",
+        "in_stock": false,
+        "seller_name": "Radiomag GmbH",
+        "match_score": 90.0,
+        "match_reasoning": "Exact part-number match, but requires ordering with a 7-14 day lead time."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "Transfer Multisort Elektronik (TME)",
+        "website": "www.tme.eu",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Electronic-mag.ro",
+        "website": "www.electronic-mag.ro",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Romania",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Radiomag GmbH",
+        "website": "www.radiomag.com.de",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Germany",
+        "business_type": "Electronics Supplier"
+      }
+    ],
+    "n_products": 7,
+    "n_sellers": 3,
+    "has_price": true,
+    "has_in_stock_true": true
+  },
+  "perplexity/sonar-deep-research:online": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu",
+        "url": "https://www.tme.hk/en/product/13-ebu13g04p",
+        "price": 7.09,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "Transfer Multisort Elektronik (TME)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match 13-EBU13G04P at a named seller with clear pricing and availability."
+      },
+      {
+        "product_name": "NEXANS MOTIONLINE PREMIUM P/N:13-EBU13G04P 4G2.5",
+        "url": null,
+        "price": 950.0,
+        "currency": "THB",
+        "in_stock": true,
+        "seller_name": "Klangic",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match 13-EBU13G04P at a named seller with clear pricing and stock information."
+      },
+      {
+        "product_name": "Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu NEXANS",
+        "url": null,
+        "price": 11.65,
+        "currency": "EUR",
+        "in_stock": false,
+        "seller_name": "Lemona",
+        "match_score": 95.0,
+        "match_reasoning": "Exact part number 13-EBU13G04P with pricing, but the item is not immediately in stock."
+      },
+      {
+        "product_name": "Vodi\u010d: pre servopohony; MOTIONLINE\u00ae PREMIUM; 4G2,5mm2; oran\u017eov\u00e1",
+        "url": "https://www.tme.eu/sk/katalog/p,nexans_1426/",
+        "price": null,
+        "currency": null,
+        "in_stock": false,
+        "seller_name": "Transfer Multisort Elektronik (TME)",
+        "match_score": 70.0,
+        "match_reasoning": "Correct part number at a major distributor, but price is missing and stock is not confirmed."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "Transfer Multisort Elektronik (TME)",
+        "website": "tme.hk",
+        "email": null,
+        "phone": null,
+        "city": "Hong Kong",
+        "country": "Hong Kong",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Lemona",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Estonia",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Klangic",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Thailand",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Lynx\u00e9o Group",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Europe",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Hardy-Schmitz",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Europe",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Nexans",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Global",
+        "business_type": "Manufacturer"
+      }
+    ],
+    "n_products": 4,
+    "n_sellers": 6,
+    "has_price": true,
+    "has_in_stock_true": true
+  },
+  "perplexity/sonar-pro-search": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "NEXANS 13-EBU13G04P \u2013 Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5 mm\u00b2",
+        "url": "https://www.tme.eu/us/en/details/13-ebu13g04p/servo-drive-cables/nexans/motionline-premium-4g25mm2-pur/",
+        "price": 11.14,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "TME (Transfer Multisort Elektronik)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match with clear per-meter pricing and stock availability."
+      },
+      {
+        "product_name": "Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu NEXANS (13-EBU13G04P)",
+        "url": "https://www.lemona.ee/shop/en/wire-servo-drive-motionline-premium-4g2-5mm2-orange-cu-nexans.html",
+        "price": null,
+        "currency": null,
+        "in_stock": true,
+        "seller_name": "Lemona",
+        "match_score": 90.0,
+        "match_reasoning": "Exact part number match and listed in stock, but price is not publicly available."
+      },
+      {
+        "product_name": "NEXANS 13-EBU13G04P \u2013 Wire: servo drive; SIEMENS\u00ae STANDARD 6FX8008 PLUS; 4G2,5mm2",
+        "url": "https://www.klangic.com/parts/13-EBU13G04P-NEXANS-22448408.html",
+        "price": null,
+        "currency": null,
+        "in_stock": true,
+        "seller_name": "Klangic",
+        "match_score": 90.0,
+        "match_reasoning": "Exact part number match with confirmed stock, but price requires a quote or login."
+      },
+      {
+        "product_name": "SADASERVO CHAIN CP PUR UR/CSA (equivalent to NEXANS 13-EBU13G04P)",
+        "url": "https://www.sadacavi.com/it-IT/prodotti/cavi-per-automazione/cavi-per-posa-mobile/cavo-servo-per-catena-cp-pur-ur-csa-schermato-arancio-per-azionamenti-siemens-detail",
+        "price": null,
+        "currency": null,
+        "in_stock": false,
+        "seller_name": "SADA CAVI",
+        "match_score": 60.0,
+        "match_reasoning": "References the correct part number as an equivalent, but is currently not in stock."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "TME (Transfer Multisort Elektronik)",
+        "website": "https://www.tme.eu/us/en/details/13-ebu13g04p/servo-drive-cables/nexans/motionline-premium-4g25mm2-pur/",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Lemona",
+        "website": "https://www.lemona.ee/shop/en/wire-servo-drive-motionline-premium-4g2-5mm2-orange-cu-nexans.html",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Estonia",
+        "business_type": "Electronics distributor"
+      },
+      {
+        "name": "Klangic",
+        "website": "https://www.klangic.com/parts/13-EBU13G04P-NEXANS-22448408.html",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Component trader"
+      },
+      {
+        "name": "SADA CAVI",
+        "website": "https://www.sadacavi.com/it-IT/prodotti/cavi-per-automazione/cavi-per-posa-mobile/cavo-servo-per-catena-cp-pur-ur-csa-schermato-arancio-per-azionamenti-siemens-detail",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Italy",
+        "business_type": "Cable distributor"
+      }
+    ],
+    "n_products": 4,
+    "n_sellers": 4,
+    "has_price": true,
+    "has_in_stock_true": true
+  },
+  "perplexity/sonar-pro:online": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "13-EBU13G04P \u2013 Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm\u00b2; orange; Cu; PUR",
+        "url": "https://www.tme.hk/en/product/13-ebu13g04p",
+        "price": 7.09,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "TME (Transfer Multisort Elektronik)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match with confirmed pricing and availability."
+      },
+      {
+        "product_name": "Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm\u00b2; orange; Cu",
+        "url": "https://www.lemona.ee/wire-servo-drive-siemensr-standard-6fx8008-plus-4g2-5mm2-pur.html",
+        "price": 11.65,
+        "currency": "EUR",
+        "in_stock": true,
+        "seller_name": "Lemona",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match with clear pricing and ordering information."
+      },
+      {
+        "product_name": "SERVO CABLES ACC. TO SIEMENS STANDARD 6FX8008 PLUS \u2013 13\u2011EBU (4G2,5)C",
+        "url": "https://www.lynxeogroup.com/en/products/industries/automation/servo-motor-cables/SERVO-CABL26445.html",
+        "price": null,
+        "currency": null,
+        "in_stock": true,
+        "seller_name": "Lynx E.O. Group",
+        "match_score": 90.0,
+        "match_reasoning": "Exact part number match, but pricing requires a quotation."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "TME (Transfer Multisort Elektronik)",
+        "website": "https://www.tme.eu/",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Lemona",
+        "website": "https://www.lemona.ee/wire-servo-drive-siemensr-standard-6fx8008-plus-4g2-5mm2-pur.html",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Estonia",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Lynx E.O. Group",
+        "website": "https://www.lynxeogroup.com/en/products/industries/automation/servo-motor-cables/SERVO-CABL26445.html",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Supplier"
+      }
+    ],
+    "n_products": 3,
+    "n_sellers": 3,
+    "has_price": true,
+    "has_in_stock_true": true
+  },
+  "perplexity/sonar-reasoning-pro:online": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "Nexans MOTIONLINE PREMIUM servo cable 13-EBU13G04P (per meter)",
+        "url": null,
+        "price": 11.14,
+        "currency": "USD",
+        "in_stock": false,
+        "seller_name": "TME Hong Kong / Asia",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match at a named seller with specific pricing."
+      },
+      {
+        "product_name": "Nexans MOTIONLINE PREMIUM 4G2.5 mm\u00b2 servo-drive cable 13-EBU13G04P (per meter)",
+        "url": null,
+        "price": 9.0,
+        "currency": "EUR",
+        "in_stock": false,
+        "seller_name": "Baltic/European regional reseller (e.g., RCL, Lemona)",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match from a regional reseller with a clear price."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "Transfer Multisort Elektronik (TME)",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "TME Hong Kong / Asia",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": "Hong Kong",
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "RCL",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Reseller"
+      },
+      {
+        "name": "Lemona",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Reseller"
+      },
+      {
+        "name": "Allied Wire & Cable",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Anixter",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "Houston Wire & Cable",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      },
+      {
+        "name": "IEWC",
+        "website": null,
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": null,
+        "business_type": "Distributor"
+      }
+    ],
+    "n_products": 2,
+    "n_sellers": 8,
+    "has_price": true,
+    "has_in_stock_true": false
+  },
+  "perplexity/sonar:online": {
+    "attempts_needed": 1,
+    "products": [
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.tme.hk/en/product/13-ebu13g04p",
+        "price": 11.14,
+        "currency": "USD",
+        "in_stock": true,
+        "seller_name": "TME Hong Kong",
+        "match_score": 100.0,
+        "match_reasoning": "Exact part number match from a seller with listed price and availability."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.tme.eu/at/katalog/kabel_38/p,nexans_1426/",
+        "price": null,
+        "currency": null,
+        "in_stock": true,
+        "seller_name": "TME Austria",
+        "match_score": 95.0,
+        "match_reasoning": "Exact part number listed as in stock, but pricing is not available."
+      },
+      {
+        "product_name": "Nexans 13-EBU13G04P",
+        "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "price": null,
+        "currency": null,
+        "in_stock": false,
+        "seller_name": "TME EU (Poland, UK, etc.)",
+        "match_score": 70.0,
+        "match_reasoning": "Exact part number, but listed as out of stock with no price on most EU sites."
+      }
+    ],
+    "sellers": [
+      {
+        "name": "Transfer Multisort Elektronik (TME)",
+        "website": "tme.eu",
+        "email": null,
+        "phone": null,
+        "city": null,
+        "country": "Poland",
+        "business_type": "Distributor"
+      },
+      {
+        "name": "AWC Wire",
+        "website": "https://www.awcwire.com/customersupport/partner/nexans",
+        "email": null,
+        "phone": "800-828-9473",
+        "city": null,
+        "country": "U.S.",
+        "business_type": "Distributor"
+      }
+    ],
+    "n_products": 3,
+    "n_sellers": 2,
+    "has_price": true,
+    "has_in_stock_true": true
+  }
+}

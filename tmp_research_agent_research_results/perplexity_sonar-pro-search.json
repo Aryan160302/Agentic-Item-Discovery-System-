@@ -1,0 +1,97 @@
+{
+  "model": "perplexity/sonar-pro-search",
+  "query": "Find sellers, distributors, pricing, and availability for the following procurement request. Cite sources with URLs.\n\nRequest: CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+  "status": "ok",
+  "elapsed_s": 26.5,
+  "content": "The part number **NEXANS 13-EBU13G04P** (CAVO 4G2,5 POSA MOBILE SCH PUR, \u00d8=10,6 mm, Tmax=1000 V, R=7,5\u00d7D, CE/UL/CSA) is a **servo drive cable MOTIONLINE\u00ae PREMIUM 4G2.5 mm\u00b2 PUR**, available from multiple distributors in Europe and Asia with typical MOQ of 5 m and tiered per\u2011meter pricing.[1][4][5][7]\n\nBelow are the main **sellers, distributors, pricing, and availability** as of now.\n\n---\n\n## 1. TME (Transfer Multisort Elektronik)\n\n**Product:** NEXANS 13-EBU13G04P \u2013 Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5 mm\u00b2; orange; PUR, shielded, 10.6 mm OD, 0.6/1 kV, UL/CSA.[1][2]\n\n- **URL:**  \n  TME product page for 13-EBU13G04P[1]\n\n- **Key technical match to your spec:**\n  - Cable structure: **4G2.5 mm\u00b2** (4 cores, 2.5 mm\u00b2)[1][2]\n  - External diameter: **10.6 mm**[1][2]\n  - Wire insulation material: **PUR** (polyurethane)[1][2]\n  - Shield structure: **tinned copper braid** (schermato / SCH)[1][2]\n  - Rated voltage: **0.6 kV / 1 kV**[1]\n  - Conforms to norm: **CSA FT1, UL 1581** (UL/CSA compliance)[1][2]\n  - Halogen free, flame resistant, oil resistant.[1][2]\n\n- **Pricing (USD, per meter, tiered):**[1]\n  - 5+ m: **USD 11.14 / m**[1]\n  - 25+ m: **USD 9.12 / m**[1]\n  - 50+ m: **USD 8.10 / m**[1]\n  - 100+ m: **USD 7.09 / m**[1]\n\n- **Availability:**\n  - Sold **by the meter**, with ordering multiple of 5 m indicated on Nexans group page.[3]\n  - Stock indicated as available; you can check current quantity and delivery from the catalog listing.[3]\n\n- **Notes:**\n  - Listed as **\u201cCable application: SIEMENS\u00ae STANDARD 6FX8008 PLUS\u201d** \u2013 matches typical servo/inverter cable use.[1][2]\n  - UL marking is on factory packaging only.[1][2]\n\n---\n\n## 2. Lemona (Estonia-based electronics distributor)\n\n**Product:** Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5 mm\u00b2; orange; Cu \u2013 **NEXANS 13-EBU13G04P**.[2]\n\n- **URL:**  \n  Lemona product page \u201cWire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu NEXANS\u201d (code 13-EBU13G04P)[2]\n\n- **Technical data:**[2]\n  - Cable external diameter: **10.6 mm**[2]\n  - Cable structure: **4G2.5 mm\u00b2**[2]\n  - Wire insulation: **PUR**, shielded with **tinned copper braid**[2]\n  - Rated voltage: **1 kV**[2]\n  - Conform to norm: **CSA FT1**, UL info in text[2]\n  - Halogen free, oil resistant, orange, Siemens 6FX8008 PLUS application[2]\n\n- **Availability:**\n  - Product ID **U-2246779**, listed in stock (warehouse code) on the page.[2]\n  - No explicit price in snippet; pricing shown after login / region selection.\n\n- **Use case:**\n  - Matches **posa mobile** (flexible servo chain) and **SCH PUR** specification for industrial automation.\n\n---\n\n## 3. TME Nexans catalog (Slovakia site)\n\nThis is another listing confirming availability from TME, used to verify stock and packaging.\n\n- **URL:**  \n  TME Nexans manufacturer catalog showing item **13-EBU13G04P** (\u201cVodi\u010d: pre servopohony; MOTIONLINE\u00ae PREMIUM; 4G2,5mm2; oran\u017eov\u00e1\u201d).[3]\n\n- **Details:**\n  - Shows manufacturer code **13-EBU13G04P**, Nexans, group \u201cVodi\u010d pre servopohony\u201d (servo drive cable).[3]\n  - States that the cable is **in stock** and sold by **meters**, multiple of 5.[3]\n\n---\n\n## 4. Klangic (Asian / international component trader)\n\n**Product:** NEXANS 13-EBU13G04P \u2013 \u201cWire: servo drive; SIEMENS\u00ae STANDARD 6FX8008 PLUS; 4G2,5mm2\u201d.[4]\n\n- **URL:**  \n  Klangic product page for 13-EBU13G04P[4]\n\n- **Commercial data:**[4]\n  - Brand: **NEXANS**[4]\n  - MOQ: **5** (likely meters)[4]\n  - Stock: **215 in stock** (foreign stock)[4]\n  - Estimated delivery: **7\u201312 business days** (import lead time).[4]\n\n- **Notes:**\n  - Category: **Cable, Wire & Cable Assemblies**.[4]\n  - Price not shown in snippet; typically provided upon RFQ or after login.\n\nThis source is useful for non\u2011EU procurement or where TME/Lemona do not serve directly.\n\n---\n\n## 5. LynxEo Group / Nexans servo cable overview\n\nThis page provides Nexans technical and packaging data for the exact construction type.\n\n- **Product ref.:** **13-EBU (4G2,5)C**  \n  Country ref.: **13-EBU13G04P**.[5]\n\n- **URL:**  \n  LynxEo Nexans servo cables per Siemens standard 6FX8008PLUS[5]\n\n- **Technical confirmation relevant to your spec:**[5]\n  - Construction type: **(4G2,5)C** (4 cores including PE, 2.5 mm\u00b2)[5]\n  - Nominal outer diameter: **10.6 mm**[5]\n  - Minimum dynamic operating bending radius: **7.5 \u00d7 D** (matches your R=7,5\u00d7D requirement)[5]\n  - Packaging: **cut to length (m)**[5]\n  - Halogen\u2011free design.[5]\n\n- **Standards:**  \n  The Nexans servo series is indicated as Siemens standard 6FX8008PLUS cables; detailed CE/UL/CSA markings are usually on datasheet and print, and partially on other distributors\u2019 pages.[1][2][5]\n\nThis is useful as a technical reference and to cross\u2011check the exact minimum bending radius, voltage, and construction.\n\n---\n\n## 6. SADA CAVI (Italian cable distributor / automation cables)\n\n**Product reference linking to Nexans:**  \n\u201cCAVO SERVO CHAIN CP PUR 4G2.5 1000V ARANCIO \u2026 UR/CSA POSA M. NEXANS INTERCABLO 13-EBU13G04P 10553094\u201d.[7]\n\n- **URL:**  \n  SADA CAVI e\u2011commerce page \u201cSADASERVO CHAIN CP PUR UR/CSA\u201d (article NI-SEP4G2.5).[7]\n\n- **Relevance:**\n  - Described as **servo chain cable CP PUR 4G2.5 1000 V, orange, UR/CSA, posa mobile**, explicitly referencing **NEXANS 13-EBU13G04P** as the Nexans equivalent / Intercablo code.[7]\n  - Confirms **1000 V** rating and *posa mobile* (drag chain use).[7]\n\n- **Availability:**\n  - The specific article NI-SEP4G2.5 is shown **\u201cNon disponibile\u201d** (not available) currently.[7]\n  - You can still **request an offer**, potentially for Nexans equivalent 13\u2011EBU13G04P as a substitute.[7]\n\nThis is useful if you prefer an Italian supplier or need UR/CSA certified servo chain cables referencing this Nexans part.\n\n---\n\n## 7. Summary of key technical compliance\n\nAcross the above distributors, the product consistently matches your request:\n\n- **Type:** Nexans **MOTIONLINE\u00ae PREMIUM servo drive cable** for Siemens 6FX8008 PLUS.[1][2][5]\n- **Structure:** **4G2.5 mm\u00b2**, stranded copper, PE conductor included (4G).[1][2][5]\n- **Insulation / jacket:** **PUR**, halogen\u2011free, orange, shielded with tinned copper braid (SCH).[1][2]\n- **Outer diameter:** **10.6 mm**.[1][2][5]\n- **Rated voltage:** **0.6/1 kV or 1 kV**, suitable for **1000 V** use.[1][2][7]\n- **Minimum dynamic bending radius:** **7.5 \u00d7 D**, exactly as specified.[5]\n- **Standards:** UL / CSA indicated (UL 1581, CSA FT1), CE conformity implied via EU distribution.[1][2][5][7]\n\n---\n\n## Practical procurement options\n\nBased on the above:\n\n- For **clear pricing and online order by the meter**, TME is currently the most straightforward option, with explicit USD tier pricing and EU\u2011wide shipping.[1][3]\n- For **Baltic / Nordic / Eastern EU** logistics, Lemona offers stock with regional pricing and specifications clearly matching the part.[2]\n- For **Asia or international trade with stock indication**, Klangic shows 215 units stock with 7\u201312 day delivery.[4]\n- For **Italy or UR/CSA\u2011focused chain applications**, SADA CAVI references the exact Nexans part, but current status is not available; you would need to request a quote.[7]\n\nIf you specify your target country, I can narrow down the most suitable distributor (including lead times and likely incoterms) using the same part number **13\u2011EBU13G04P**.",
+  "annotations": [
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P - Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2 ...",
+        "url": "https://www.tme.hk/en/product/13-ebu13g04p"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange",
+        "url": "https://www.lemona.ee/wire-servo-drive-siemensr-standard-6fx8008-plus-4g2-5mm2-pur.html"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "V\u00fdrobca: NEXANS | TME - Elektronick\u00e9 s\u00fa\u010diastky Slovensk\u00e1 Republika",
+        "url": "https://www.tme.eu/sk/katalog/p,nexans_1426/"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P",
+        "url": "https://klangic.com/product/7428649/"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "SERVO CABLES ACC. TO SIEMENS STANDARD 6FX8008PLUS",
+        "url": "https://www.lynxeogroup.com/en/products/industries/automation/servo-motor-cables/SERVO-CABL26445.html"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "EAN-Search",
+        "url": "https://www.ean-search.org/"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "SADASERVO CHAIN CP PUR UR/CSA - E-Commerce",
+        "url": "https://ecommerce.sadacavi.it/it/prodotti/cavi-per-automazione-industriale/cavi-per-inverter-emc-brushless/cavi-multipolari-per-servomotore-schermati-posa-mobile-resistenti-agli-oli-industriali-a-norme-ul-csa/sadaservo-chain-cp-pur-ur-csa/"
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 2295,
+    "prompt_tokens": 79,
+    "total_tokens": 2374,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.05266,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.05266,
+      "upstream_inference_prompt_cost": 0.000237,
+      "upstream_inference_completions_cost": 0.052423
+    }
+  }
+}

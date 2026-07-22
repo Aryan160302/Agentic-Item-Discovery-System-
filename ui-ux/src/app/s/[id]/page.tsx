@@ -130,6 +130,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
   // Research is still running, then closes on the DR terminal event.
   const drPendingRef = useRef(false);
   const streamDoneRef = useRef(false);
+  const mainDoneRef = useRef(false);
 
   const si = (s: Stage) => STAGE_ORDER.indexOf(s);
   const atOrPast = (s: Stage) => si(stage) >= si(s);
@@ -203,6 +204,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
     if (!sseActive) return;
 
     streamDoneRef.current = false;
+    mainDoneRef.current = false;
     const eventSource = new EventSource(`http://localhost:8080/api/v1/search/${id}/stream`);
 
     // Close from our side on the terminal event so the browser doesn't fire a
@@ -271,19 +273,21 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
           setDeepResearch({ status: "timeout" });
         }
 
-        // Terminal handling mirrors the backend: the DR terminal events always
-        // end the stream; "complete"/"error" only end it when no DR is pending.
+        // Terminal handling mirrors the backend: close only once the main
+        // pipeline is done AND Deep Research has either finished or was never
+        // pending — a DR terminal event alone must not drop the stream while
+        // scraping/classification is still running.
         const drTerminal =
           payload.stage === "deep-research-complete" ||
           payload.stage === "deep-research-failed" ||
           payload.stage === "deep-research-timeout";
         if (drTerminal) {
           drPendingRef.current = false;
-          closeCleanly();
-        } else if (
-          (payload.stage === "complete" || payload.stage === "error") &&
-          !drPendingRef.current
-        ) {
+        }
+        if (payload.stage === "complete" || payload.stage === "error") {
+          mainDoneRef.current = true;
+        }
+        if (mainDoneRef.current && (drTerminal || !drPendingRef.current)) {
           closeCleanly();
         }
       } catch (err) {

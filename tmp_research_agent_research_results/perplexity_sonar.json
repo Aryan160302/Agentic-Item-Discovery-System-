@@ -1,0 +1,138 @@
+{
+  "model": "perplexity/sonar:online",
+  "query": "Find sellers, distributors, pricing, and availability for the following procurement request. Cite sources with URLs.\n\nRequest: CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+  "status": "ok",
+  "elapsed_s": 11.7,
+  "content": "The part **13-EBU13G04P** (Nexans MOTIONLINE\u00ae PREMIUM servo drive wire, 4G2.5mm\u00b2, orange, PUR, 10.6mm diameter, 1kV rated) is available through **Transfer Multisort Elektronik (TME)** across multiple regional sites, with pricing and stock varying by location.\n\n### Sellers & Distributors\n- **Transfer Multisort Elektronik (TME)** is the primary listed seller, operating regional sites including:\n  - TME Poland (EU): [tme.eu](https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/)\n  - TME UK: [tme.eu/gb](https://www.tme.eu/gb/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/)\n  - TME Denmark: [tme.eu/dk](https://www.tme.eu/dk/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/)\n  - TME Germany: [tme.eu/de](https://www.tme.eu/de/details/13-ebu13g04p/kabel-fur-fuhrungsschienen-geschirmt/nexans/)\n  - TME Slovakia: [tme.eu/sk](https://www.tme.eu/sk/katalog/p,nexans_1426/)\n  - TME Austria: [tme.eu/at](https://www.tme.eu/at/katalog/kabel_38/p,nexans_1426/)\n  - TME Japan: [tme.com/jp](https://www.tme.com/jp/ja/katalog/keburu_38/p,nexans_1426/)\n  - TME Hong Kong: [tme.hk](https://www.tme.hk/en/product/13-ebu13g04p)\n\n- **AWC Wire** is an **authorized Nexans distributor** in the U.S. and can assist in locating this or similar Nexans products: [awcwire.com](https://www.awcwire.com/customersupport/partner/nexans)\n\n### Pricing (per meter, TME Hong Kong)\n| Quantity | Price (USD) |\n|----------|-------------|\n| 5+       | $11.14      |\n| 25+      | $9.12       |\n| 50+      | $8.10       |\n| 100+     | $7.09       |\n[tme.hk](https://www.tme.hk/en/product/13-ebu13g04p)\n\n> Note: TME EU sites (e.g., Poland, UK) show **\u201cnull in TME stock\u201d** and **\u201cno-prices\u201d** for this item, suggesting possible supply constraints or region-specific allocation.\n\n### Availability\n- **TME Hong Kong**: Listed with tiered pricing (stock assumed available based on price display) [tme.hk](https://www.tme.hk/en/product/13-ebu13g04p)\n- **TME EU (Poland, UK, Denmark, Germany, etc.)**: Currently marked **\u201cnull in TME stock\u201d** or **\u201cauf Lager\u201d** (in stock) for some SKUs, but **13-EBU13G04P specifically shows \u201cnull\u201d on most EU pages** [tme.eu/en](https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/), [tme.eu/de](https://www.tme.eu/de/details/13-ebu13g04p/kabel-fur-fuhrungsschienen-geschirmt/nexans/)\n- **TME Austria**: Shows **\u201cauf Lager\u201d** (in stock) for 13-EBU13G04P [tme.eu/at](https://www.tme.eu/at/katalog/kabel_38/p,nexans_1426/)\n\n### Recommendation\nFor procurement:\n- Contact **TME Hong Kong** or **TME Austria** for confirmed availability and pricing.\n- Reach out to **AWC Wire** (U.S.) at **800-828-9473** for North American sourcing support as an authorized Nexans distributor [awcwire.com](https://www.awcwire.com/customersupport/partner/nexans).\n\nThis cable meets **SIEMENS\u00ae STANDARD 6FX8008 PLUS**, is **halogen-free**, **PUR-insulated**, and compliant with **UL 1581**, **CSA FT1**, and rated for **-30\u00b0C to 80\u00b0C** [tme.eu/en](https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/).",
+  "annotations": [
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P NEXANS - Wire: servo drive | MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu | Transfer Multisort Elektronik",
+        "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "content": "| NEXANS |\n| --- |\n| servo drive |\n| MOTIONLINE\u00ae PREMIUM |\n| 4G2.5mm2 |\n| orange |\n| stranded |\n| Cu |\n| shielded, tinned copper braid |\n| PUR |\n| 10.6mm |\n| 4 |\n| 0.6kV/1kV |\n| 2.5mm2 |\n| black, numbered + ground wire |\n| yellow-green |\n| flame, most of oils |\n| SIEMENS\u00ae STANDARD 6FX8008 PLUS |\n| 6FX8008-1BB21 |\n| halogen free, no flame propagation |\n| CSA FT1 UL 1581 |\n| The UL Label and Mark on full factory packaging only |\n| -30...80\u00b0C |\n\nShow similar products(\n\n)\n\n[...]\n\nnull in TME stock\n\n[...]\n\n13-EBU13G04P\n\n[...]\n\nGross weight187.723 g\n\n[...]\n\nCheck availability\n\nAmount (Multiplicity: 5)\n\nTotal: no-prices\n\nAsk for price for larger quantity\n\n[...]\n\n# 13-EBU13G04P\n\n## Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu\n\n[...]\n\nPackaging method by the manufacturerReel = 1 000 m\n\n[...]\n\ndelivery\n\n[...]\n\nManufacturer: NEXANS"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu \u2022 Items \u2022 Prad\u017eia",
+        "url": "https://rcl.lt/en/products/13-ebu13g04p-13-ebu13g04p-cables-for-power-chains-shielded",
+        "content": "- Manufacturer NEXANS\n- ID code 13-EBU13G04P\n- Weight 187.72g\n\nE-shop price: 9,13 \u20ac\n\n| Amount: | 10+ | 15+ | 25+ |\n| --- | --- | --- | --- |\n| Price: | 9,06 | 8,99 | 8,84 |\n\nMinimum order: 5 Repeatability : 5\n\nAmount - + Make a request\n\n[...]\n\n# 13-EBU13G04P Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu\n\n[...]\n\n- Rated voltage \u2014 1kV\n- Operating temperature \u2014 -30\u00b0C\u202680\u00b0C\n- Number of cores \u2014 4\n- Kind of core \u2014 Cu\n- \u2014\n- Core structure \u2014 stranded\n- \u2014\n- \u2014\n- \u2014\n- \u2014\n- \u2014\n- Kind of wire \u2014 MOTIONLINE\u00ae PREMIUM\n- Manufacturer \u2014 NEXANS\n- \u2014\n- Wire insulation material \u2014 PUR\n- Resistance to \u2014 flame\n- \u2014\n- Shield structure \u2014 shielded\n- Insulation colour \u2014 orange\n- Cable external diameter \u2014 10.6mm\n- \u2014\n- Shield structure \u2014 tinned copper braid\n\n[...]\n\nCode 13-EBU13G04P\n\n[...]\n\n- \u2014\n- \u2014\n- Cable application \u2014 SIEMENS\u00ae STANDARD 6FX8008 PLUS\n- \u2014\n- \u2014\n- Resistance to \u2014 most of oils\n- \u2014\n- \u2014\n- Conform to the norm \u2014 UL 1581\n- Conform to the norm \u2014 CSA FT1\n\n[...]\n\n## Specification\n\n[...]\n\nReturn to search\n\nStart a new search with highlighted attributes\n\n[...]\n\nreceipt: 2026-07-15...2026-07-17\n\n[...]\n\nLatest order date:\n\n[...]\n\n2026-07-13 11:00:00 Predicted date"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P NEXANS - Wire: servo drive | MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu | Transfer Multisort Elektronik United Kingdom",
+        "url": "https://www.tme.eu/gb/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "content": "null in TME stock\n\n[...]\n\nCheck availability\n\n[...]\n\n| NEXANS |\n| --- |\n| servo drive |\n| MOTIONLINE\u00ae PREMIUM |\n| 4G2.5mm2 |\n| orange |\n| stranded |\n| Cu |\n| shielded, tinned copper braid |\n| PUR |\n| 10.6mm |\n| 4 |\n| 0.6kV/1kV |\n| 2.5mm2 |\n| black, numbered + ground wire |\n| yellow-green |\n| flame, most of oils |\n| SIEMENS\u00ae STANDARD 6FX8008 PLUS |\n| 6FX8008-1BB21 |\n| halogen free, no flame propagation |\n| CSA FT1 UL 1581 |\n| The UL Label and Mark on full factory packaging only |\n| -30...80\u00b0C |\n\n[...]\n\n13-EBU13G04P\n\n[...]\n\nAmount (Multiplicity: 5)\n\n[...]\n\nShow similar products(\n\n)\n\n[...]\n\n## Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu\n\n[...]\n\nTotal: no-prices\n\n[...]\n\n# 13-EBU13G04P\n\n[...]\n\nAsk for price for larger quantity\n\n[...]\n\nManufacturer: NEXANS\n\n[...]\n\nTME Symbol:"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P NEXANS - Wire: servo drive | MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu | Transfer Multisort Elektronik Denmark",
+        "url": "https://www.tme.eu/dk/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans/",
+        "content": "| NEXANS |\n| --- |\n| servo drive |\n| MOTIONLINE\u00ae PREMIUM |\n| 4G2.5mm2 |\n| orange |\n| stranded |\n| Cu |\n| shielded, tinned copper braid |\n| PUR |\n| 10.6mm |\n| 4 |\n| 0.6kV/1kV |\n| 2.5mm2 |\n| black, numbered + ground wire |\n| yellow-green |\n| flame, most of oils |\n| SIEMENS\u00ae STANDARD 6FX8008 PLUS |\n| 6FX8008-1BB21 |\n| halogen free, no flame propagation |\n| CSA FT1 UL 1581 |\n| The UL Label and Mark on full factory packaging only |\n| -30...80\u00b0C |\n\n[...]\n\nnull in TME stock\n\n[...]\n\nShow similar products(\n\n)\n\n[...]\n\nCheck availability\n\n[...]\n\n## Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu\n\n[...]\n\n# 13-EBU13G04P\n\n[...]\n\nAmount (Multiplicity: 5)\n\n[...]\n\n13-EBU13G04P\n\n[...]\n\nManufacturer: NEXANS\n\n[...]\n\nPackaging method by the manufacturerReel = 1 000 m\n\n[...]\n\nTotal: no-prices\n\nAsk for price for larger quantity\n\n[...]\n\nTME Symbol:\n\n[...]\n\n13-EBU13G04P\n\n[...]\n\n13-EBU13G04P\n\n[...]\n\n13-EBU13G04P NEXANS - Wire: servo drive | MOTIONLINE\u00ae PREMIUM; 4G2.5mm2; orange; Cu | Transfer Multisort Elektronik Denmark\n\n[...]\n\nManufacturer part number:"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P NEXANS - Leitungen: f\u00fcr Servoantriebe | MOTIONLINE\u00ae PREMIUM; 4G2,5mm2 | Transfer Multisort Elektronik Deutschland",
+        "url": "https://www.tme.eu/de/details/13-ebu13g04p/kabel-fur-fuhrungsschienen-geschirmt/nexans/",
+        "content": "null auf Lager bei TME\n\n[...]\n\n13-EBU13G04P\n\n[...]\n\nVerf\u00fcgbarkeit pr\u00fcfen\n\n[...]\n\n| NEXANS |\n| --- |\n| f\u00fcr Servoantriebe |\n| MOTIONLINE\u00ae PREMIUM |\n| 4G2,5mm2 |\n| orange |\n| Line |\n| Cu |\n| Geflecht aus verzinnt Kupferdr\u00e4hten, geschirmt |\n| PUR |\n| 10,6mm |\n| 4 |\n| 0,6kV/1kV |\n| 2,5mm2 |\n| schwarz nummeriert + Schutzader |\n| gelb-gr\u00fcn |\n| Flamme, Gro\u00dfteil der \u00d6le |\n| SIEMENS\u00ae STANDARD 6FX8008 PLUS |\n| 6FX8008-1BB21 |\n| halogenfrei, strahlungshemmend |\n| CSA FT1 UL 1581 |\n| UL-Kennzeichnung nur auf der vollst\u00e4ndigen Werksverpackung |\n| -30...80\u00b0C |\n\n[...]\n\n# 13-EBU13G04P\n\n[...]\n\n13-EBU13G04P NEXANS - Leitungen: f\u00fcr Servoantriebe | MOTIONLINE\u00ae PREMIUM; 4G2,5mm2 | Transfer Multisort Elektronik Deutschland\n\n[...]\n\n## Leitungen: f\u00fcr Servoantriebe; MOTIONLINE\u00ae PREMIUM; 4G2,5mm2\n\n[...]\n\nMenge (Vielfache: 5)\n\n[...]\n\nGesamt: no-prices\n\nDen Preis f\u00fcr eine gr\u00f6\u00dfere Menge anfragen"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "Supplier FAQs: Nexans",
+        "url": "https://www.awcwire.com/customersupport/partner/nexans"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "13-EBU13G04P - Wire: servo drive; MOTIONLINE\u00ae PREMIUM; 4G2 ...",
+        "url": "https://www.tme.hk/en/product/13-ebu13g04p"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "V\u00fdrobca: NEXANS | TME - Elektronick\u00e9 s\u00fa\u010diastky Slovensk\u00e1 Republika",
+        "url": "https://www.tme.eu/sk/katalog/p,nexans_1426/"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "NEXANS - \u30b1\u30fc\u30d6\u30eb | TME - \u96fb\u5b50\u90e8\u54c1 \u65e5\u672c",
+        "url": "https://www.tme.com/jp/ja/katalog/keburu_38/p,nexans_1426/"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "NEXANS - Cables | TME - Electronic components",
+        "url": "https://www.tme.eu/en/katalog/cables_38/p,nexans_1426/"
+      }
+    },
+    {
+      "type": "url_citation",
+      "url_citation": {
+        "end_index": 0,
+        "start_index": 0,
+        "title": "nexans in der Kategorie Kabel",
+        "url": "https://www.tme.eu/at/katalog/kabel_38/p,nexans_1426/"
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1067,
+    "prompt_tokens": 2265,
+    "total_tokens": 3332,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": null,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0.01333,
+    "is_byok": false,
+    "cost_details": {
+      "upstream_inference_cost": 0.00833,
+      "upstream_inference_prompt_cost": 0.002265,
+      "upstream_inference_completions_cost": 0.006065
+    }
+  }
+}

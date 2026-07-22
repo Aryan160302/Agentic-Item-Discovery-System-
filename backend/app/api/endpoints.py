@@ -139,6 +139,8 @@ async def stream_search_progress(session_id: str):
 
     async def event_generator():
         q = get_queue(session_id)
+        main_done = False
+        dr_done = False
         while True:
             msg = await q.get()
             yield f"data: {msg}\n\n"
@@ -147,8 +149,14 @@ async def stream_search_progress(session_id: str):
                 payload = json.loads(msg)
                 stage = payload.get("stage")
                 if stage in ("deep-research-complete", "deep-research-failed", "deep-research-timeout"):
-                    break
-                if stage in ("complete", "error") and not has_pending_deep_research(session_id):
+                    dr_done = True
+                if stage in ("complete", "error"):
+                    main_done = True
+                # Only close once the main pipeline is done AND Deep Research has
+                # either finished or was never launched — closing on DR's terminal
+                # event alone would drop the stream while scraping/classification
+                # (the main pipeline) is still running.
+                if main_done and (dr_done or not has_pending_deep_research(session_id)):
                     break
             except Exception:
                 pass

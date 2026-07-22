@@ -23,6 +23,7 @@ from app.utils.scoring import compute_reliability
 from app.core.config import settings
 from app.core.database import AsyncSessionLocal
 from app.core import db_ops
+from pydantic_ai.usage import RunUsage
 
 logger = logging.getLogger(__name__)
 
@@ -42,10 +43,29 @@ DEEP_RESEARCH_EXTRACT_TIMEOUT_S = 180
 # gets the same generous ceiling as extraction.
 VERIFICATION_TIMEOUT_S = 180
 
+# Per-session token usage accumulators (main pipeline + any Deep Research agent
+# calls sharing the same session_id). Cleared in cleanup_session().
+_session_usage: Dict[str, RunUsage] = {}
 
-async def _run_agent(agent, prompt: str, timeout: float = AGENT_TIMEOUT_S):
-    """Run a pydantic-ai agent with a hard timeout so it can never hang the pipeline."""
-    return await asyncio.wait_for(agent.run(prompt), timeout=timeout)
+
+def _usage_for(session_id: str) -> RunUsage:
+    return _session_usage.setdefault(session_id, RunUsage())
+
+
+def get_session_usage(session_id: str) -> RunUsage | None:
+    return _session_usage.get(session_id)
+
+
+async def _run_agent(agent, prompt: str, timeout: float = AGENT_TIMEOUT_S, session_id: str | None = None):
+    """Run a pydantic-ai agent with a hard timeout so it can never hang the pipeline.
+
+    When session_id is given, the call's token usage is accumulated into that
+    session's running total so it can be reported once the pipeline completes.
+    """
+    result = await asyncio.wait_for(agent.run(prompt), timeout=timeout)
+    if session_id is not None:
+        _usage_for(session_id).incr(result.usage)
+    return result
 
 # Global memory queue for SSE
 session_queues: Dict[str, asyncio.Queue] = {}
@@ -96,6 +116,7 @@ def cleanup_session(session_id: str) -> None:
     if task is not None and not task.done():
         task.cancel()
     session_queues.pop(session_id, None)
+    _session_usage.pop(session_id, None)
 
 
 def _launch_deep_research(session_id: str, prompt: str, specs: dict) -> None:
@@ -131,6 +152,7 @@ async def _verify_deep_research_sellers(
             f"Candidate sellers to verify:\n{seller_list}\n\n"
             f"Research Report:\n{report_text}",
             timeout=VERIFICATION_TIMEOUT_S,
+            session_id=session_id,
         )
     except Exception as exc:
         logger.warning("DeepResearch: verification failed for session=%s: %s", session_id, exc)
@@ -182,6 +204,7 @@ async def _run_deep_research(session_id: str, query: str, prompt: str) -> None:
             deep_research_extractor_agent,
             f"User Request: {prompt}\n\nResearch Report:\n{report_text}",
             timeout=DEEP_RESEARCH_EXTRACT_TIMEOUT_S,
+            session_id=session_id,
         )
         result = extraction.output
 
@@ -210,7 +233,19 @@ async def _run_deep_research(session_id: str, query: str, prompt: str) -> None:
     except Exception as exc:
         logger.warning("DeepResearch: extraction/persist failed for %s: %s", session_id, exc)
 
-    await push_event(session_id, "deep-research-complete", payload)
+    await push_event(session_id, "deep-research-complete", _with_usage(session_id, payload))
+
+
+def _with_usage(session_id: str, payload: dict) -> dict:
+    """Attach the session's cumulative token usage snapshot to a payload."""
+    usage = _usage_for(session_id)
+    payload["token_usage"] = {
+        "input_tokens": usage.input_tokens,
+        "output_tokens": usage.output_tokens,
+        "total_tokens": usage.total_tokens,
+        "requests": usage.requests,
+    }
+    return payload
 
 
 async def run_search_pipeline(session_id: str, prompt: str):
@@ -219,7 +254,7 @@ async def run_search_pipeline(session_id: str, prompt: str):
     try:
         # 1. Specs
         await push_event(session_id, "typing-specs")
-        req_result = await _run_agent(requirement_agent, prompt)
+        req_result = await _run_agent(requirement_agent, prompt, session_id=session_id)
         await asyncio.sleep(1)
         specs = req_result.output.model_dump()
         await push_event(session_id, "specs", specs)
@@ -238,7 +273,7 @@ async def run_search_pipeline(session_id: str, prompt: str):
 
         # 2. Searching — fan out all 5 queries to both providers concurrently
         await push_event(session_id, "searching")
-        query_result = await _run_agent(query_generator_agent, json.dumps(specs))
+        query_result = await _run_agent(query_generator_agent, json.dumps(specs), session_id=session_id)
 
         queries = [q.text for q in query_result.output.queries]
         serper = SerperProvider()
@@ -267,6 +302,7 @@ async def run_search_pipeline(session_id: str, prompt: str):
                     c = await _run_agent(
                         classifier_agent,
                         json.dumps({"url": sr.url, "title": sr.title, "snippet": sr.snippet}),
+                        session_id=session_id,
                     )
                     page_type = c.output.classified[0].result_type if c.output.classified else "unknown"
                     logger.info(f"Classified {sr.url} as {page_type}")
@@ -299,7 +335,7 @@ async def run_search_pipeline(session_id: str, prompt: str):
                             url, ctx=scrape_ctx, db=scrape_db, session_id=session_id
                         )
                     input_text = f"User Request: {prompt}\n\nPage Text: {page_content.text[:15000]}"
-                    extracted = await _run_agent(scraper_agent, input_text)
+                    extracted = await _run_agent(scraper_agent, input_text, session_id=session_id)
                     result_dict = extracted.output.model_dump()
                     # Update gate context with the match score for this product
                     score = result_dict.get("match_score") or 0.0
@@ -385,6 +421,7 @@ async def run_search_pipeline(session_id: str, prompt: str):
                     email_result = await _run_agent(
                         email_agent,
                         f"Seller: {sp['name']}\n\nRequirement:\n{req_summary}",
+                        session_id=session_id,
                     )
                     er = email_result.output
                     async with AsyncSessionLocal() as db:
@@ -419,6 +456,7 @@ async def run_search_pipeline(session_id: str, prompt: str):
                 form_analysis = await _run_agent(
                     form_agent,
                     f"URL: {form_url}\n\nRequirement:\n{json.dumps(specs)}",
+                    session_id=session_id,
                 )
                 fa = form_analysis.output
                 fill_result = None
@@ -454,10 +492,16 @@ async def run_search_pipeline(session_id: str, prompt: str):
 
         await push_event(session_id, "forms", form_results)
 
-        await push_event(session_id, "complete", {
+        usage = _usage_for(session_id)
+        logger.info(
+            "Pipeline token usage session=%s input=%d output=%d total=%d requests=%d",
+            session_id, usage.input_tokens, usage.output_tokens, usage.total_tokens, usage.requests,
+        )
+
+        await push_event(session_id, "complete", _with_usage(session_id, {
             "email_drafts": len(draft_threads),
             "form_submissions": len(form_results),
-        })
+        }))
 
         # Mark session complete (Item 1)
         try:

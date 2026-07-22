@@ -13,18 +13,18 @@ _WALL_CLOCK_SECS = 120
 
 _TOOL_DEFS = [
     {
-        "type": "computer_20241022",
+        "type": "computer_20251124",
         "name": "computer",
         "display_width_px": 1280,
         "display_height_px": 800,
         "display_number": 1,
     },
     {
-        "type": "text_editor_20241022",
-        "name": "str_replace_editor",
+        "type": "text_editor_20250728",
+        "name": "str_replace_based_edit_tool",
     },
     {
-        "type": "bash_20241022",
+        "type": "bash_20250124",
         "name": "bash",
     },
 ]
@@ -65,7 +65,7 @@ class ComputerUseAdapter(ScrapingAdapter):
                     system=_SYSTEM_PROMPT,
                     tools=_TOOL_DEFS,
                     messages=messages,
-                    betas=["computer-use-2024-10-22"],
+                    betas=["computer-use-2025-11-24"],
                 )
                 iterations += 1
 
@@ -183,7 +183,7 @@ async def _execute_tool(tool_name: str, tool_input: dict) -> str:
             action = tool_input.get("action", "unknown")
             return f"Computer action '{action}' acknowledged."
 
-        if tool_name == "str_replace_editor":
+        if tool_name == "str_replace_based_edit_tool":
             # Return current file content or acknowledge write
             path = tool_input.get("path", "")
             command = tool_input.get("command", "view")

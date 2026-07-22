@@ -9,43 +9,82 @@ from app.core.config import settings
 logger = logging.getLogger(__name__)
 
 
-def _bb_connect_url(api_key: str, session_id: str) -> str:
-    return f"wss://connect.browserbase.com?apiKey={api_key}&sessionId={session_id}"
-
-
 class BrowserBaseAdapter(ScrapingAdapter):
     """Cloud browser adapter using Browserbase. Good for JS-heavy sites."""
 
     def __init__(self):
         self.bb = Browserbase(api_key=settings.BROWSERBASE_API_KEY)
 
+    def _release_session(self, session_id: str) -> None:
+        """Best-effort session release — current SDK exposes this as an update()
+        call with status=REQUEST_RELEASE, not a dedicated complete() method."""
+        try:
+            self.bb.sessions.update(
+                session_id,
+                status="REQUEST_RELEASE",
+                project_id=settings.BROWSERBASE_PROJECT_ID,
+            )
+        except Exception as exc:
+            logger.debug("BrowserBaseAdapter: session release failed (non-fatal): %s", exc)
+
     async def scrape_page(self, url: str) -> PageContent:
         start = time.time()
 
-        def _sync_scrape():
-            session = self.bb.sessions.create(project_id=settings.BROWSERBASE_PROJECT_ID)
-            try:
-                result = self.bb.helpers.load(url, text_content=True, session_id=session.id)
-                return result
-            finally:
-                try:
-                    self.bb.sessions.complete(session.id)
-                except Exception:
-                    pass
+        try:
+            from playwright.async_api import async_playwright
+        except ImportError:
+            return PageContent(
+                url=url, html=None, text="", title="",
+                meta={"error": "playwright not installed", "adapter": "BrowserBaseAdapter"},
+                links=[], images=[], structured_data=None,
+                scrape_time_ms=int((time.time() - start) * 1000),
+            )
 
-        text = await asyncio.to_thread(_sync_scrape)
+        if not settings.BROWSERBASE_API_KEY or not settings.BROWSERBASE_PROJECT_ID:
+            return PageContent(
+                url=url, html=None, text="", title="",
+                meta={"error": "BrowserBase credentials not configured", "adapter": "BrowserBaseAdapter"},
+                links=[], images=[], structured_data=None,
+                scrape_time_ms=int((time.time() - start) * 1000),
+            )
 
-        return PageContent(
-            url=url,
-            html=None,
-            text=text or "",
-            title="",
-            meta={},
-            links=[],
-            images=[],
-            structured_data=None,
-            scrape_time_ms=int((time.time() - start) * 1000),
-        )
+        def _create_session():
+            return self.bb.sessions.create(project_id=settings.BROWSERBASE_PROJECT_ID)
+
+        session = await asyncio.to_thread(_create_session)
+
+        try:
+            async with async_playwright() as p:
+                browser = await p.chromium.connect_over_cdp(session.connect_url)
+                ctx = browser.contexts[0] if browser.contexts else await browser.new_context()
+                page = ctx.pages[0] if ctx.pages else await ctx.new_page()
+
+                await page.goto(url, wait_until="networkidle", timeout=30_000)
+                text = await page.inner_text("body")
+                title = await page.title()
+                await browser.close()
+
+                return PageContent(
+                    url=url,
+                    html=None,
+                    text=text or "",
+                    title=title or "",
+                    meta={},
+                    links=[],
+                    images=[],
+                    structured_data=None,
+                    scrape_time_ms=int((time.time() - start) * 1000),
+                )
+        except Exception as exc:
+            logger.error("BrowserBaseAdapter: error scraping %s: %s", url, exc)
+            return PageContent(
+                url=url, html=None, text="", title="",
+                meta={"error": str(exc), "adapter": "BrowserBaseAdapter"},
+                links=[], images=[], structured_data=None,
+                scrape_time_ms=int((time.time() - start) * 1000),
+            )
+        finally:
+            await asyncio.to_thread(self._release_session, session.id)
 
     async def fill_form(self, url: str, fields: dict) -> FormResult:
         try:
@@ -60,11 +99,10 @@ class BrowserBaseAdapter(ScrapingAdapter):
             return self.bb.sessions.create(project_id=settings.BROWSERBASE_PROJECT_ID)
 
         session = await asyncio.to_thread(_create_session)
-        connect_url = _bb_connect_url(settings.BROWSERBASE_API_KEY, session.id)
 
         try:
             async with async_playwright() as p:
-                browser = await p.chromium.connect_over_cdp(connect_url)
+                browser = await p.chromium.connect_over_cdp(session.connect_url)
                 ctx = browser.contexts[0] if browser.contexts else await browser.new_context()
                 page = ctx.pages[0] if ctx.pages else await ctx.new_page()
 
@@ -111,7 +149,7 @@ class BrowserBaseAdapter(ScrapingAdapter):
             logger.error("fill_form error for %s: %s", url, exc)
             return FormResult(success=False, screenshot=None, error=str(exc))
         finally:
-            await asyncio.to_thread(self.bb.sessions.complete, session.id)
+            await asyncio.to_thread(self._release_session, session.id)
 
     async def screenshot(self, url: str) -> bytes:
         try:
@@ -126,11 +164,10 @@ class BrowserBaseAdapter(ScrapingAdapter):
             return self.bb.sessions.create(project_id=settings.BROWSERBASE_PROJECT_ID)
 
         session = await asyncio.to_thread(_create_session)
-        connect_url = _bb_connect_url(settings.BROWSERBASE_API_KEY, session.id)
 
         try:
             async with async_playwright() as p:
-                browser = await p.chromium.connect_over_cdp(connect_url)
+                browser = await p.chromium.connect_over_cdp(session.connect_url)
                 ctx = browser.contexts[0] if browser.contexts else await browser.new_context()
                 page = ctx.pages[0] if ctx.pages else await ctx.new_page()
                 await page.goto(url, wait_until="networkidle", timeout=30_000)
@@ -138,4 +175,4 @@ class BrowserBaseAdapter(ScrapingAdapter):
                 await browser.close()
                 return data
         finally:
-            await asyncio.to_thread(self.bb.sessions.complete, session.id)
+            await asyncio.to_thread(self._release_session, session.id)
