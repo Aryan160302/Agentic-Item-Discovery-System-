@@ -54,6 +54,7 @@ class AdapterFactory:
         self.browserbase_adapter = BrowserBaseAdapter()
         self._cheap_adapters: list[ScrapingAdapter] = [
             Crawl4AIAdapter(),
+            self.browserbase_adapter,
             DecodoAdapter(),
         ]
         self._computer_use = ComputerUseAdapter()
