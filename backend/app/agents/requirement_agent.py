@@ -10,7 +10,7 @@ If information is not explicitly stated, leave it null rather than guessing.
 
 requirement_agent = create_agent(
     name="requirement_agent",
-    model_type="fast",
+    model_type="complex",
     system_prompt=SYSTEM_PROMPT,
     result_type=RequirementSchema
 )
