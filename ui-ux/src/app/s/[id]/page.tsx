@@ -144,6 +144,19 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
 
   // Bootstrap: read sessionStorage data written by the home page, or fetch persisted state
   useEffect(() => {
+    // Reset all state when the session ID changes so data from the previous session doesn't bleed over
+    setPromptStr("Looking for parts...");
+    setStage("prompt");
+    setActiveTab("products");
+    setSseActive(false);
+    setMcqQuestions([]);
+    setSpecs(null);
+    setDedupStats({ products: 0, sellers: 0, forms: 0 });
+    setProducts([]);
+    setSellers([]);
+    setForms([]);
+    setDeepResearch({ status: "idle" });
+
     const raw = sessionStorage.getItem(`session_init_${id}`);
     if (!raw) {
       // Direct nav / refresh — check DB first; only open SSE if session is still running

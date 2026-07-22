@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { Plus, Search, Loader2, CheckCircle2, Cog, MessageSquare, AlertCircle, Trash2, Check, X } from "lucide-react";
+import { Plus, Search, Loader2, CheckCircle2, Cog, MessageSquare, AlertCircle, Trash2, Check, X, Activity } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 
@@ -120,8 +120,19 @@ export function Sidebar() {
         </Link>
       </div>
 
-      {/* Communications nav */}
-      <div className="px-3 pt-1">
+      <div className="px-3 pt-1 space-y-1">
+        <Link
+          href="/history"
+          className={cn(
+            "flex items-center gap-2 px-3 py-2 rounded-lg text-sm transition-colors w-full",
+            pathname.startsWith("/history")
+              ? "bg-accent text-foreground"
+              : "text-muted-foreground hover:bg-accent/50 hover:text-foreground"
+          )}
+        >
+          <Activity className="w-4 h-4" />
+          Search History
+        </Link>
         <Link
           href="/communications"
           className={cn(
