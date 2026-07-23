@@ -3,6 +3,7 @@ from __future__ import annotations
 # Canonical tag shown in the UI for whichever agent surfaced a result.
 # Kept short so it fits Product.scrape_adapter / Seller.source (String(32)).
 DEEP_RESEARCH = "DeepResearch"
+PERPLEXITY_SONAR = "PerplexitySonar"
 
 
 def normalize_source(name: str | None) -> str | None:

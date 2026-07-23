@@ -14,12 +14,15 @@ export interface FormFill {
 }
 
 function FormCard({ form, index }: { form: FormFill; index: number }) {
-  const statusConfig = {
+  const statusConfig: Record<string, { label: string; color: string; icon: any }> = {
     detected: { label: "Detected", color: "text-amber-500", icon: AlertCircle },
     filled: { label: "Filled", color: "text-blue-500", icon: FileEdit },
     submitted: { label: "Submitted", color: "text-emerald-600", icon: CheckCircle2 },
+    skipped: { label: "Skipped", color: "text-muted-foreground", icon: AlertCircle },
+    failed: { label: "Failed", color: "text-red-500", icon: AlertCircle },
+    error: { label: "Error", color: "text-red-500", icon: AlertCircle },
   };
-  const sc = statusConfig[form.status];
+  const sc = statusConfig[form.status] || { label: form.status, color: "text-muted-foreground", icon: AlertCircle };
 
   return (
     <motion.div

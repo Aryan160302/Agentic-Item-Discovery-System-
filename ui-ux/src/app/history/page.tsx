@@ -3,10 +3,12 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { 
-  Search, Loader2, AlertCircle, ArrowRight, Package, Users, Activity, Trash2, Check, X, CheckCircle2, Clock
+  Search, Loader2, AlertCircle, ArrowRight, Package, Users, Activity, Trash2, Check, X, CheckCircle2, Clock, FileDown
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
+import { generateHtmlReport } from "@/lib/report-generator";
+import { normalizeProduct, normalizeSeller } from "@/app/s/[id]/page";
 
 interface SessionSummary {
   id: string;
@@ -31,6 +33,9 @@ export default function HistoryPage() {
   const [error, setError] = useState(false);
   const [confirmingId, setConfirmingId] = useState<string | null>(null);
   const [deletingId, setDeletingId] = useState<string | null>(null);
+  const [downloadingId, setDownloadingId] = useState<string | null>(null);
+  const [selectedSessions, setSelectedSessions] = useState<Set<string>>(new Set());
+  const [downloadingCombined, setDownloadingCombined] = useState(false);
 
   const fetchSessions = async () => {
     setLoading(true);
@@ -65,6 +70,101 @@ export default function HistoryPage() {
     }
   };
 
+  const handleToggleSession = (id: string) => {
+    setSelectedSessions(prev => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
+  const handleToggleAll = () => {
+    if (selectedSessions.size === sessions.filter(s => s.status === 'complete').length) {
+      setSelectedSessions(new Set());
+    } else {
+      setSelectedSessions(new Set(sessions.filter(s => s.status === 'complete').map(s => s.id)));
+    }
+  };
+
+  const handleDownloadCombined = async () => {
+    setDownloadingCombined(true);
+    try {
+      const combinedSessions = [];
+      
+      for (const id of Array.from(selectedSessions)) {
+        const res = await fetch(`http://localhost:8080/api/v1/sessions/${id}`);
+        if (res.ok) {
+          const data = await res.json();
+          combinedSessions.push({
+            id,
+            prompt: data.prompt,
+            specs: {},
+            date: new Date().toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }),
+            products: (data.products || []).map((p: any, i: number) => normalizeProduct(p, i)),
+            sellers: (data.sellers || []).map((s: any, i: number) => normalizeSeller(s, i)),
+          });
+        }
+      }
+      
+      const html = generateHtmlReport({
+        title: `Biesse Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
+        sessions: combinedSessions,
+      });
+      
+      const blob = new Blob([html], { type: "text/html" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `iesse-supplier-scout-combined-report-${Date.now()}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setDownloadingCombined(false);
+    }
+  };
+
+  const handleDownload = async (session: SessionSummary) => {
+    setDownloadingId(session.id);
+    try {
+      const res = await fetch(`http://localhost:8080/api/v1/sessions/${session.id}`);
+      if (!res.ok) throw new Error("Failed to fetch session details");
+      const data = await res.json();
+      
+      const html = generateHtmlReport({
+        title: `Biesse Supplier Scout — ${data.prompt}`,
+        sessions: [
+          {
+            id: session.id,
+            prompt: data.prompt,
+            specs: {},
+            date: formatDateFull(session.created_at),
+            products: (data.products || []).map((p: any, i: number) => normalizeProduct(p, i)),
+            sellers: (data.sellers || []).map((s: any, i: number) => normalizeSeller(s, i)),
+          }
+        ]
+      });
+      
+      const blob = new Blob([html], { type: "text/html" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `iesse-supplier-scout-report-${session.id.split('-')[0]}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setDownloadingId(null);
+    }
+  };
+
   return (
     <div className="h-full flex flex-col overflow-hidden bg-muted/20">
       <div className="border-b bg-background px-8 py-6 shrink-0">
@@ -78,7 +178,7 @@ export default function HistoryPage() {
       </div>
 
       <div className="flex-1 overflow-y-auto p-8">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-[1400px] mx-auto">
           {loading && (
             <div className="flex flex-col items-center justify-center py-20 text-muted-foreground">
               <Loader2 className="w-8 h-8 animate-spin mb-4" />
@@ -118,6 +218,14 @@ export default function HistoryPage() {
               <table className="w-full text-sm text-left">
                 <thead className="bg-muted/50 border-b">
                   <tr>
+                    <th className="px-6 py-4 font-medium text-muted-foreground w-[50px]">
+                      <input 
+                        type="checkbox" 
+                        className="rounded border-muted-foreground/30 text-primary focus:ring-primary h-4 w-4"
+                        checked={sessions.length > 0 && selectedSessions.size === sessions.filter(s => s.status === 'complete').length}
+                        onChange={handleToggleAll}
+                      />
+                    </th>
                     <th className="px-6 py-4 font-medium text-muted-foreground">Search Prompt</th>
                     <th className="px-6 py-4 font-medium text-muted-foreground">Status</th>
                     <th className="px-6 py-4 font-medium text-muted-foreground">Results Found</th>
@@ -133,7 +241,17 @@ export default function HistoryPage() {
                     const isDeleting = deletingId === session.id;
 
                     return (
-                      <tr key={session.id} className="hover:bg-muted/30 transition-colors group">
+                      <tr key={session.id} className={`hover:bg-muted/30 transition-colors group ${selectedSessions.has(session.id) ? 'bg-primary/5' : ''}`}>
+                        <td className="px-6 py-4">
+                          {isComplete && (
+                            <input 
+                              type="checkbox" 
+                              className="rounded border-muted-foreground/30 text-primary focus:ring-primary h-4 w-4"
+                              checked={selectedSessions.has(session.id)}
+                              onChange={() => handleToggleSession(session.id)}
+                            />
+                          )}
+                        </td>
                         <td className="px-6 py-4 max-w-[300px]">
                           <div className="font-medium text-foreground truncate" title={session.prompt}>
                             {session.prompt}
@@ -204,6 +322,21 @@ export default function HistoryPage() {
                                 >
                                   <Trash2 className="w-4 h-4" />
                                 </button>
+                                {isComplete && (
+                                  <button
+                                    onClick={() => handleDownload(session)}
+                                    disabled={downloadingId === session.id}
+                                    className="flex items-center gap-1.5 px-3 py-1.5 border border-primary/20 text-primary hover:bg-primary/5 rounded-md transition-colors text-xs font-medium disabled:opacity-50"
+                                    title="Download Report"
+                                  >
+                                    {downloadingId === session.id ? (
+                                      <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                                    ) : (
+                                      <FileDown className="w-3.5 h-3.5" />
+                                    )}
+                                    Download
+                                  </button>
+                                )}
                                 <Link href={`/s/${session.id}`}>
                                   <button className="flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 text-primary hover:bg-primary hover:text-primary-foreground rounded-md transition-colors text-xs font-medium">
                                     View <ArrowRight className="w-3.5 h-3.5" />
@@ -222,6 +355,30 @@ export default function HistoryPage() {
           )}
         </div>
       </div>
+
+      {/* Floating Action Bar for Selection */}
+      {selectedSessions.size > 0 && (
+        <div
+          className="absolute bottom-10 left-1/2 -translate-x-1/2 bg-foreground text-background px-5 py-3 rounded-full shadow-2xl flex items-center gap-6 z-50 animate-in slide-in-from-bottom-10 fade-in duration-300"
+        >
+          <div className="flex items-center gap-4 text-sm font-medium">
+            <div className="flex items-center gap-1.5">
+              <Package className="w-4 h-4 text-emerald-400" /> {selectedSessions.size} searches selected
+            </div>
+          </div>
+          
+          <div className="h-4 w-px bg-muted-foreground/30" />
+          
+          <button
+            onClick={handleDownloadCombined}
+            disabled={downloadingCombined}
+            className="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
+          >
+            {downloadingCombined ? <Loader2 className="w-4 h-4 animate-spin" /> : <FileDown className="w-4 h-4" />}
+            Download Combined Report
+          </button>
+        </div>
+      )}
     </div>
   );
 }

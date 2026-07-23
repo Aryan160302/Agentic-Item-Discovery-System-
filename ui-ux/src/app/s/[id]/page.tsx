@@ -15,10 +15,11 @@ import { SearchPipelineAnimated, SearchPipelineStatic } from "@/components/searc
 import { ProductResults } from "@/components/search/product-results";
 import { SellerResults } from "@/components/search/seller-results";
 import { FormResults } from "@/components/search/form-results";
+import { generateHtmlReport } from "@/lib/report-generator";
 import { cn } from "@/lib/utils";
 
 // Normalize raw backend product payload → shape expected by ProductResults
-function normalizeProduct(raw: any, idx: number) {
+export function normalizeProduct(raw: any, idx: number = 0) {
   return {
     id: raw.id ?? `p-${idx}`,
     name: raw.name ?? raw.title ?? "Unknown Product",
@@ -42,7 +43,7 @@ function normalizeProduct(raw: any, idx: number) {
 }
 
 // Normalize raw backend seller payload → shape expected by SellerResults
-function normalizeSeller(raw: any, idx: number) {
+export function normalizeSeller(raw: any, idx: number = 0) {
   return {
     id: raw.id ?? `s-${idx}`,
     name: raw.name ?? "Unknown Seller",
@@ -120,6 +121,9 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
   const [products, setProducts] = useState<any[]>([]);
   const [sellers, setSellers] = useState<any[]>([]);
   const [forms, setForms] = useState<any[]>([]);
+  const [searchQueries, setSearchQueries] = useState<any[]>([]);
+  const [selectedProductIds, setSelectedProductIds] = useState<Set<string>>(new Set());
+  const [selectedSellerIds, setSelectedSellerIds] = useState<Set<string>>(new Set());
   // Deep Research runs on its own timeline (minutes) alongside the rest of the
   // pipeline, so it is tracked outside the Stage/STAGE_ORDER state machine.
   const [deepResearch, setDeepResearch] = useState<DeepResearchState>({ status: "idle" });
@@ -155,6 +159,9 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
     setProducts([]);
     setSellers([]);
     setForms([]);
+    setSearchQueries([]);
+    setSelectedProductIds(new Set());
+    setSelectedSellerIds(new Set());
     setDeepResearch({ status: "idle" });
 
     const raw = sessionStorage.getItem(`session_init_${id}`);
@@ -240,6 +247,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
         if (payload.stage === "specs" && payload.data) setSpecs(payload.data);
         if (payload.stage === "mcq" && payload.data) setMcqQuestions(payload.data);
         if (payload.stage === "dedup" && payload.data) setDedupStats(payload.data);
+        if (payload.stage === "search-queries" && payload.data) setSearchQueries(payload.data.queries || []);
         if (payload.stage === "scraping-products" && payload.data) setProducts((payload.data as any[]).map(normalizeProduct));
         if (payload.stage === "sellers" && payload.data) setSellers((payload.data as any[]).map(normalizeSeller));
         if (payload.stage === "forms" && payload.data) setForms(payload.data);
@@ -353,8 +361,48 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
     setSseActive(true);
   }, [id]);
 
+  const handleToggleProduct = useCallback((pid: string) => {
+    setSelectedProductIds(prev => {
+      const next = new Set(prev);
+      if (next.has(pid)) next.delete(pid);
+      else next.add(pid);
+      return next;
+    });
+  }, []);
+
+  const handleToggleSeller = useCallback((sid: string) => {
+    setSelectedSellerIds(prev => {
+      const next = new Set(prev);
+      if (next.has(sid)) next.delete(sid);
+      else next.add(sid);
+      return next;
+    });
+  }, []);
+
+  const handleDownloadReport = () => {
+    const selectedProductsData = products.filter(p => selectedProductIds.has(p.id));
+    const selectedSellersData = sellers.filter(s => selectedSellerIds.has(s.id));
+    
+    const html = generateHtmlReport({
+      prompt: promptStr,
+      specs: specs || {},
+      selectedProducts: selectedProductsData,
+      selectedSellers: selectedSellersData,
+    });
+    
+    const blob = new Blob([html], { type: "text/html" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `iesse-supplier-scout-report-${Date.now()}.html`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+  };
+
   return (
-    <div className="h-full flex flex-col">
+    <div className="h-full flex flex-col relative">
 
       {/* Main content area — left chat + right results panel */}
       <div className="flex-1 flex overflow-hidden">
@@ -467,7 +515,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
                     <p className="text-sm text-muted-foreground mb-3">
                       {stage === "searching" ? "Searching across the internet..." : "Search complete."}
                     </p>
-                    <SearchPipelineAnimated onComplete={() => {}} />
+                    <SearchPipelineAnimated onComplete={() => {}} queries={searchQueries} />
                   </div>
                 </motion.div>
               )}
@@ -490,7 +538,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
                       </Badge>
                     }
                   >
-                    <SearchPipelineStatic />
+                    <SearchPipelineStatic queries={searchQueries} />
                   </CollapsibleSection>
                 </motion.div>
               )}
@@ -646,6 +694,8 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
                       products={products}
                       animated={stage === "scraping-products"}
                       onComplete={() => {}}
+                      selectedIds={selectedProductIds}
+                      onToggleProduct={handleToggleProduct}
                     />
                   </TabsContent>
 
@@ -655,6 +705,8 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
                         sellers={sellers}
                         animated={stage === "sellers"}
                         onComplete={() => {}}
+                        selectedIds={selectedSellerIds}
+                        onToggleSeller={handleToggleSeller}
                       />
                     )}
                   </TabsContent>
@@ -686,6 +738,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
         <div className="max-w-3xl mx-auto relative">
           <input
             type="text"
+            suppressHydrationWarning
             placeholder={
               stage === "complete"
                 ? "Ask a follow-up question or refine your search..."
@@ -702,6 +755,36 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
           </button>
         </div>
       </div>
+
+      {/* Floating Action Bar for Selection */}
+      <AnimatePresence>
+        {(selectedProductIds.size > 0 || selectedSellerIds.size > 0) && (
+          <motion.div
+            initial={{ y: 100, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: 100, opacity: 0 }}
+            className="absolute bottom-20 left-1/2 -translate-x-1/2 bg-foreground text-background px-5 py-3 rounded-full shadow-2xl flex items-center gap-6 z-50"
+          >
+            <div className="flex items-center gap-4 text-sm font-medium">
+              {selectedProductIds.size > 0 && (
+                <div className="flex items-center gap-1.5"><Package className="w-4 h-4 text-emerald-400" /> {selectedProductIds.size}</div>
+              )}
+              {selectedSellerIds.size > 0 && (
+                <div className="flex items-center gap-1.5"><Users className="w-4 h-4 text-blue-400" /> {selectedSellerIds.size}</div>
+              )}
+            </div>
+            
+            <div className="h-4 w-px bg-muted-foreground/30" />
+            
+            <button
+              onClick={handleDownloadReport}
+              className="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1.5 whitespace-nowrap"
+            >
+              <FileText className="w-4 h-4" /> Download Report
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

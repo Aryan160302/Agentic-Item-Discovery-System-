@@ -43,9 +43,10 @@ class AdapterFactory:
     """Tries adapters in priority order with a quality gate before ComputerUse."""
 
     def __init__(self):
+        from app.scraping.adapters.httpx_adapter import HttpxAdapter
         from app.scraping.adapters.crawl4ai_adapter import Crawl4AIAdapter
         from app.scraping.adapters.browserbase_adapter import BrowserBaseAdapter
-        from app.scraping.adapters.computer_use_adapter import ComputerUseAdapter
+        from app.scraping.adapters.gemini_adapter import GeminiAdapter
         from app.scraping.adapters.decodo_adapter import DecodoAdapter
 
         # BrowserBase is intentionally NOT in the scrape fallback chain: its API is
@@ -53,11 +54,12 @@ class AdapterFactory:
         # which stalls the pipeline. It is retained only for interactive form filling.
         self.browserbase_adapter = BrowserBaseAdapter()
         self._cheap_adapters: list[ScrapingAdapter] = [
+            HttpxAdapter(),
             Crawl4AIAdapter(),
             self.browserbase_adapter,
             DecodoAdapter(),
         ]
-        self._computer_use = ComputerUseAdapter()
+        self._gemini_adapter = GeminiAdapter()
 
     async def scrape(
         self,
@@ -131,20 +133,20 @@ class AdapterFactory:
         # --- quality gate ---
         if ctx is not None and ctx.high_score_count >= _HIGH_SCORE_MIN_COUNT:
             logger.info(
-                "scrape url=%s: ComputerUse gate blocked — session already has %d high-score products",
+                "scrape url=%s: Gemini gate blocked — session already has %d high-score products",
                 url, ctx.high_score_count,
             )
             if best_content:
                 return best_content, "BestPartial"
-            raise ScrapingError(f"All cheap adapters failed and ComputerUse gated for {url}")
+            raise ScrapingError(f"All cheap adapters failed and Gemini gated for {url}")
 
-        # --- ComputerUse ---
-        cu_name = self._computer_use.__class__.__name__
+        # --- Gemini Fallback ---
+        cu_name = self._gemini_adapter.__class__.__name__
         t0 = time.time()
         try:
-            logger.info("scrape url=%s adapter=%s: escalating to ComputerUse", url, cu_name)
+            logger.info("scrape url=%s adapter=%s: escalating to GeminiAdapter", url, cu_name)
             content = await asyncio.wait_for(
-                self._computer_use.scrape_page(url), timeout=_COMPUTER_USE_TIMEOUT_S
+                self._gemini_adapter.scrape_page(url), timeout=_COMPUTER_USE_TIMEOUT_S
             )
             latency_ms = int((time.time() - t0) * 1000)
             text_len = len(content.text) if content.text else 0
@@ -192,7 +194,7 @@ class AdapterFactory:
             except Exception as exc:
                 return name, f"Error: {exc}"
 
-        tasks = [run_adapter(a) for a in [*self._cheap_adapters, self._computer_use]]
+        tasks = [run_adapter(a) for a in [*self._cheap_adapters, self._gemini_adapter]]
         completed = await asyncio.gather(*tasks)
         for name, result in completed:
             results[name] = result

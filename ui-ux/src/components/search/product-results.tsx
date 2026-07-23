@@ -42,7 +42,7 @@ function MatchDot({ score }: { score: number }) {
   return <span className={cn("inline-block w-1.5 h-1.5 rounded-full mr-1", color)} />;
 }
 
-function ProductCard({ product, index }: { product: Product; index: number }) {
+function ProductCard({ product, index, selected, onToggle }: { product: Product; index: number; selected?: boolean; onToggle?: () => void }) {
   const [expanded, setExpanded] = useState(false);
 
   return (
@@ -50,13 +50,24 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: index * 0.04, duration: 0.25 }}
-      className="py-3 border-b last:border-b-0"
+      className={cn("py-3 border-b last:border-b-0 transition-colors", selected && "bg-muted/30 px-3 -mx-3 rounded-md border-transparent")}
     >
       <div className="flex items-start justify-between gap-4">
-        <div className="flex-1 min-w-0">
-          {/* Name + badges */}
-          <div className="flex items-center gap-2 mb-1 flex-wrap">
-            <span className="text-xs font-medium text-muted-foreground">
+        <div className="flex-1 min-w-0 flex items-start gap-4">
+          {onToggle && (
+            <div className="pt-0.5 shrink-0">
+              <input
+                type="checkbox"
+                checked={selected}
+                onChange={onToggle}
+                className="w-4 h-4 rounded border-input cursor-pointer mt-0.5 accent-primary"
+              />
+            </div>
+          )}
+          <div className="flex-1 min-w-0">
+            {/* Name + badges */}
+            <div className="flex items-center gap-2 mb-1 flex-wrap">
+              <span className="text-xs font-medium text-muted-foreground">
               <MatchDot score={product.matchScore} />
               {product.matchScore}% match
             </span>
@@ -92,6 +103,7 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
               <span>{product.sellerReliability}% reliable</span>
             )}
           </div>
+        </div>
         </div>
 
         {/* Price */}
@@ -158,9 +170,11 @@ interface ProductResultsProps {
   products: Product[];
   animated?: boolean;
   onComplete?: () => void;
+  selectedIds?: Set<string>;
+  onToggleProduct?: (id: string) => void;
 }
 
-export function ProductResults({ products, animated, onComplete }: ProductResultsProps) {
+export function ProductResults({ products, animated, onComplete, selectedIds, onToggleProduct }: ProductResultsProps) {
   const sorted = [...products].sort((a, b) => b.matchScore - a.matchScore);
   const [visibleCount, setVisibleCount] = useState(animated ? 0 : sorted.length);
 
@@ -182,7 +196,13 @@ export function ProductResults({ products, animated, onComplete }: ProductResult
   return (
     <div>
       {shown.map((product, i) => (
-        <ProductCard key={product.id} product={product} index={i} />
+        <ProductCard 
+          key={product.id} 
+          product={product} 
+          index={i} 
+          selected={selectedIds?.has(product.id)}
+          onToggle={onToggleProduct ? () => onToggleProduct(product.id) : undefined}
+        />
       ))}
       {animated && visibleCount < sorted.length && (
         <div className="flex items-center gap-2 text-xs text-muted-foreground py-3">

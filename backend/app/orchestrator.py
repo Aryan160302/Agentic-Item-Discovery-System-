@@ -17,7 +17,8 @@ from app.scraping.adapter_factory import AdapterFactory, SessionScrapeContext
 from app.search.serper_provider import SerperProvider
 from app.search.tavily_provider import TavilyProvider
 from app.research.deep_research_provider import DeepResearchProvider
-from app.utils.source_labels import DEEP_RESEARCH, normalize_source
+from app.research.perplexity_sonar_provider import PerplexitySonarProvider
+from app.utils.source_labels import DEEP_RESEARCH, PERPLEXITY_SONAR, normalize_source
 from app.utils.url_utils import deduplicate_results
 from app.utils.scoring import compute_reliability
 from app.core.config import settings
@@ -27,9 +28,9 @@ from pydantic_ai.usage import RunUsage
 
 logger = logging.getLogger(__name__)
 
-# Cap the candidate set before the (LLM-backed) classify + scrape stages so a broad
-# search (often 80+ deduped hits) doesn't turn into minutes of sequential work.
-MAX_RESULTS_TO_CLASSIFY = 20
+# Cap the candidate set before the (LLM-backed) classify + scrape stages.
+# Increased to 500 to support finding 30-500 sellers across multiple markets.
+MAX_RESULTS_TO_CLASSIFY = 500
 # Bounded concurrency for classification — keeps Gemini calls parallel but polite.
 CLASSIFY_CONCURRENCY = 8
 # Hard ceiling for any single LLM agent call. Without this a hung Gemini/Anthropic
@@ -99,10 +100,17 @@ async def push_event(session_id: str, stage: str, data: dict = None):
 # on "complete"/"error" while a report is still being synthesized.
 _deep_research_tasks: Dict[str, asyncio.Task] = {}
 
+# Perplexity Sonar Pro research tasks (similar to Deep Research)
+_perplexity_sonar_tasks: Dict[str, asyncio.Task] = {}
+
 
 def has_pending_deep_research(session_id: str) -> bool:
-    task = _deep_research_tasks.get(session_id)
-    return task is not None and not task.done()
+    deep_research_task = _deep_research_tasks.get(session_id)
+    perplexity_task = _perplexity_sonar_tasks.get(session_id)
+    return (
+        (deep_research_task is not None and not deep_research_task.done()) or
+        (perplexity_task is not None and not perplexity_task.done())
+    )
 
 
 def cleanup_session(session_id: str) -> None:
@@ -112,9 +120,14 @@ def cleanup_session(session_id: str) -> None:
     the pipeline finished, so it must be cancelled or it would keep running (and
     keep pushing events onto a queue nobody reads) after the session is gone.
     """
-    task = _deep_research_tasks.pop(session_id, None)
-    if task is not None and not task.done():
-        task.cancel()
+    deep_research_task = _deep_research_tasks.pop(session_id, None)
+    if deep_research_task is not None and not deep_research_task.done():
+        deep_research_task.cancel()
+    
+    perplexity_task = _perplexity_sonar_tasks.pop(session_id, None)
+    if perplexity_task is not None and not perplexity_task.done():
+        perplexity_task.cancel()
+    
     session_queues.pop(session_id, None)
     _session_usage.pop(session_id, None)
 
@@ -128,6 +141,18 @@ def _launch_deep_research(session_id: str, prompt: str, specs: dict) -> None:
     task = asyncio.create_task(_run_deep_research(session_id, query, prompt))
     _deep_research_tasks[session_id] = task
     task.add_done_callback(lambda t: _deep_research_tasks.pop(session_id, None))
+
+
+def _launch_perplexity_sonar(session_id: str, prompt: str, specs: dict) -> None:
+    """Launch Perplexity Sonar Pro research as primary deep research method."""
+    query = (
+        f"Find suppliers, distributors, and vendors for the following procurement request "
+        f"across LOCAL (Indian states), NATIONAL (India), and INTERNATIONAL markets.\n\n"
+        f"Request: {prompt}\n\nExtracted specs: {json.dumps(specs)}"
+    )
+    task = asyncio.create_task(_run_perplexity_sonar(session_id, query, prompt, specs))
+    _perplexity_sonar_tasks[session_id] = task
+    task.add_done_callback(lambda t: _perplexity_sonar_tasks.pop(session_id, None))
 
 
 async def _verify_deep_research_sellers(
@@ -236,6 +261,67 @@ async def _run_deep_research(session_id: str, query: str, prompt: str) -> None:
     await push_event(session_id, "deep-research-complete", _with_usage(session_id, payload))
 
 
+async def _run_perplexity_sonar(session_id: str, query: str, prompt: str, specs: dict) -> None:
+    """Runs Perplexity Sonar Pro research, extracts structured findings, and emits SSE events.
+
+    This is the PRIMARY deep research method, with Gemini as fallback.
+    Never raises — this runs detached from the main pipeline coroutine.
+    """
+    sid = uuid.UUID(session_id)
+    await push_event(session_id, "deep-research-started")
+    try:
+        report = await PerplexitySonarProvider().research(query, prompt, specs)
+    except Exception as exc:
+        logger.error("PerplexitySonar: unhandled error for session=%s: %s", session_id, exc)
+        await push_event(session_id, "deep-research-failed", {"error": str(exc)})
+        return
+
+    if report.status != "completed":
+        stage = "deep-research-timeout" if report.status == "timeout" else "deep-research-failed"
+        await push_event(session_id, stage, report.model_dump())
+        return
+
+    payload = report.model_dump()
+    payload["products"] = []
+    payload["sellers"] = []
+
+    # Extract structured findings from the Perplexity report
+    try:
+        report_text = (report.report_text or "")[:30000]
+        extraction = await _run_agent(
+            deep_research_extractor_agent,
+            f"User Request: {prompt}\n\nResearch Report:\n{report_text}",
+            timeout=DEEP_RESEARCH_EXTRACT_TIMEOUT_S,
+            session_id=session_id,
+        )
+        result = extraction.output
+
+        # Verify extracted sellers against the report
+        verdicts_by_name = await _verify_deep_research_sellers(
+            session_id, prompt, report_text, result.sellers
+        )
+
+        async with AsyncSessionLocal() as db:
+            products, sellers = await db_ops.persist_deep_research_findings(
+                db,
+                sid,
+                [p.model_dump() for p in result.products],
+                [s.model_dump() for s in result.sellers],
+                source=PERPLEXITY_SONAR,
+                verdicts_by_name=verdicts_by_name,
+            )
+        payload["products"] = products
+        payload["sellers"] = sellers
+        logger.info(
+            "PerplexitySonar: extracted %d products, %d sellers for session=%s",
+            len(products), len(sellers), session_id,
+        )
+    except Exception as exc:
+        logger.warning("PerplexitySonar: extraction/persist failed for %s: %s", session_id, exc)
+
+    await push_event(session_id, "deep-research-complete", _with_usage(session_id, payload))
+
+
 def _with_usage(session_id: str, payload: dict) -> dict:
     """Attach the session's cumulative token usage snapshot to a payload."""
     usage = _usage_for(session_id)
@@ -251,7 +337,17 @@ def _with_usage(session_id: str, payload: dict) -> dict:
 async def run_search_pipeline(session_id: str, prompt: str):
     """Executes the full multi-agent search pipeline and emits SSE events."""
     sid = uuid.UUID(session_id)
+    search_log_id = None
     try:
+        # Create search log entry
+        try:
+            async with AsyncSessionLocal() as db:
+                search_log_id = await db_ops.create_search_log(
+                    db, sid, prompt, search_method="standard_pipeline"
+                )
+        except Exception as e:
+            logger.warning("Failed to create search log: %s", e)
+        
         # 1. Specs
         await push_event(session_id, "typing-specs")
         req_result = await _run_agent(requirement_agent, prompt, session_id=session_id)
@@ -266,16 +362,36 @@ async def run_search_pipeline(session_id: str, prompt: str):
         except Exception as e:
             logger.warning("Failed to persist requirement: %s", e)
 
-        # Kick off Gemini Deep Research in the background — runs in parallel with
+        # Kick off deep research in the background — runs in parallel with
         # the rest of the pipeline (minutes-long) rather than blocking any stage.
-        if settings.GEMINI_DEEP_RESEARCH_API_KEY or settings.GEMINI_API_KEY:
+        # Perplexity Sonar Pro is PRIMARY, Gemini Deep Research is FALLBACK
+        if settings.OPENROUTER_API_KEY:
+            _launch_perplexity_sonar(session_id, prompt, specs)
+        elif settings.GEMINI_DEEP_RESEARCH_API_KEY or settings.GEMINI_API_KEY:
             _launch_deep_research(session_id, prompt, specs)
 
-        # 2. Searching — fan out all 5 queries to both providers concurrently
+        # 2. Searching — fan out all queries to both providers concurrently
         await push_event(session_id, "searching")
         query_result = await _run_agent(query_generator_agent, json.dumps(specs), session_id=session_id)
 
         queries = [q.text for q in query_result.output.queries]
+        generated_queries = [q.model_dump() for q in query_result.output.queries]
+        
+        # Update search log with generated queries
+        if search_log_id:
+            try:
+                async with AsyncSessionLocal() as db:
+                    await db_ops.update_search_log(
+                        db, search_log_id,
+                        status="running",
+                        queries_generated=len(queries),
+                        generated_queries=generated_queries
+                    )
+            except Exception as e:
+                logger.warning("Failed to update search log with queries: %s", e)
+        
+        await push_event(session_id, "search-queries", {"queries": generated_queries})
+        
         serper = SerperProvider()
         tavily = TavilyProvider()
         search_tasks = [
@@ -398,6 +514,23 @@ async def run_search_pipeline(session_id: str, prompt: str):
                     "email": sel["email"],
                 })
 
+        # --- Uniqueness and Accuracy Filter Layer ---
+        unique_products = {}
+        for p in final_products:
+            url = p["url"]
+            # Deduplicate by URL, keeping the one with the highest match score
+            if url not in unique_products or p["matchScore"] > unique_products[url]["matchScore"]:
+                # Calculate accuracy percentage based on match score and seller reliability
+                base_accuracy = float(p.get("matchScore") or 0.0)
+                # Add "accuracy" field for the UI
+                p["accuracy"] = f"{int(base_accuracy)}%"
+                unique_products[url] = p
+        
+        # Convert back to list and sort by accuracy (matchScore) descending
+        final_products = list(unique_products.values())
+        final_products.sort(key=lambda x: x.get("matchScore", 0.0), reverse=True)
+        # --------------------------------------------
+
         await push_event(session_id, "scraping-products", final_products)
 
         # 5. Sellers — load from persisted rows so the event reflects DB state
@@ -509,6 +642,25 @@ async def run_search_pipeline(session_id: str, prompt: str):
                 await db_ops.update_session_status(db, sid, "complete")
         except Exception as e:
             logger.warning("Failed to update session status: %s", e)
+        
+        # Update search log with final results
+        if search_log_id:
+            try:
+                async with AsyncSessionLocal() as db:
+                    # Get final counts
+                    product_links = [p["url"] for p in final_products if p.get("url")]
+                    seller_links = [s["url"] for s in final_sellers if s.get("url")]
+                    
+                    await db_ops.update_search_log(
+                        db, search_log_id,
+                        status="complete",
+                        products_found=len(final_products),
+                        sellers_found=len(final_sellers),
+                        product_links=product_links,
+                        seller_links=seller_links
+                    )
+            except Exception as e:
+                logger.warning("Failed to update search log with final results: %s", e)
 
     except Exception as e:
         logger.error("Pipeline error: %s", e)
@@ -518,3 +670,11 @@ async def run_search_pipeline(session_id: str, prompt: str):
                 await db_ops.update_session_status(db, sid, "error")
         except Exception:
             pass
+        
+        # Update search log on error
+        if search_log_id:
+            try:
+                async with AsyncSessionLocal() as db:
+                    await db_ops.update_search_log(db, search_log_id, status="error")
+            except Exception:
+                pass

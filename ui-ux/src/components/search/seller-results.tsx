@@ -47,7 +47,7 @@ function byTrust(a: PotentialSeller, b: PotentialSeller): number {
   return (b.reliabilityScore ?? -1) - (a.reliabilityScore ?? -1);
 }
 
-function SellerCard({ seller, index }: { seller: PotentialSeller; index: number }) {
+function SellerCard({ seller, index, selected, onToggle }: { seller: PotentialSeller; index: number; selected?: boolean; onToggle?: () => void }) {
   const [inquirySent, setInquirySent] = useState(seller.inquiryStatus !== "none");
 
   const rated = seller.reliabilityScore != null;
@@ -64,9 +64,19 @@ function SellerCard({ seller, index }: { seller: PotentialSeller; index: number 
       initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: index * 0.04, duration: 0.25 }}
-      className="py-3 border-b last:border-b-0"
+      className={cn("py-3 border-b last:border-b-0 transition-colors", selected && "bg-muted/30 px-3 -mx-3 rounded-md border-transparent")}
     >
       <div className="flex items-start gap-4">
+        {onToggle && (
+          <div className="pt-0.5">
+            <input
+              type="checkbox"
+              checked={selected}
+              onChange={onToggle}
+              className="w-4 h-4 rounded border-input cursor-pointer mt-0.5 accent-primary"
+            />
+          </div>
+        )}
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1 flex-wrap">
             <p className="text-sm font-semibold">{seller.name}</p>
@@ -194,9 +204,11 @@ interface SellerResultsProps {
   sellers: PotentialSeller[];
   animated?: boolean;
   onComplete?: () => void;
+  selectedIds?: Set<string>;
+  onToggleSeller?: (id: string) => void;
 }
 
-export function SellerResults({ sellers: sellersProp, animated, onComplete }: SellerResultsProps) {
+export function SellerResults({ sellers: sellersProp, animated, onComplete, selectedIds, onToggleSeller }: SellerResultsProps) {
   // Rank most-trustworthy first — mirrors the backend ordering so late-arriving
   // Deep Research sellers slot into the right place instead of appending at the end.
   const sellers = [...sellersProp].sort(byTrust);
@@ -232,7 +244,13 @@ export function SellerResults({ sellers: sellersProp, animated, onComplete }: Se
       )}
 
       {shown.map((seller, i) => (
-        <SellerCard key={seller.id} seller={seller} index={i} />
+        <SellerCard 
+          key={seller.id} 
+          seller={seller} 
+          index={i} 
+          selected={selectedIds?.has(seller.id)}
+          onToggle={onToggleSeller ? () => onToggleSeller(seller.id) : undefined}
+        />
       ))}
 
       {animated && !allVisible && (

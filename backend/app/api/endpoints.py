@@ -527,3 +527,42 @@ async def evaluate_scraping(request: EvaluateRequest):
         return {"url": request.url, "comparison": formatted}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+
+@router.get("/logs")
+async def get_logs(
+    limit: int = Query(100, ge=1, le=1000),
+    db: AsyncSession = Depends(get_db)
+):
+    """Get all search logs for analytics and audit."""
+    try:
+        logs = await db_ops.get_all_search_logs(db, limit=limit)
+        return {"logs": logs, "total": len(logs)}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@router.get("/logs/download")
+async def download_logs(
+    limit: int = Query(100, ge=1, le=1000),
+    db: AsyncSession = Depends(get_db)
+):
+    """Download search logs as JSON file."""
+    try:
+        logs = await db_ops.get_all_search_logs(db, limit=limit)
+        
+        # Create formatted JSON response
+        import json
+        from fastapi.responses import Response
+        
+        json_content = json.dumps({"logs": logs, "exported_at": datetime.now(timezone.utc).isoformat()}, indent=2)
+        
+        return Response(
+            content=json_content,
+            media_type="application/json",
+            headers={
+                "Content-Disposition": f"attachment; filename=search_logs_{datetime.now(timezone.utc).strftime('%Y%m%d_%H%M%S')}.json"
+            }
+        )
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))

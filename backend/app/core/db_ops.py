@@ -363,3 +363,98 @@ def _domain(url: str | None) -> str | None:
         return urlparse(url).netloc.lower().lstrip("www.") or None
     except Exception:
         return None
+
+
+# ============================================================================
+# Search Logging Functions
+# ============================================================================
+
+async def create_search_log(
+    db: AsyncSession,
+    session_id: uuid.UUID,
+    query: str,
+    search_method: str = "standard_pipeline"
+) -> uuid.UUID:
+    """Create a new search log entry."""
+    from app.models.search_log import SearchLog
+    
+    log = SearchLog(
+        session_id=session_id,
+        query=query,
+        status="initiated",
+        search_method=search_method,
+    )
+    db.add(log)
+    await db.commit()
+    await db.refresh(log)
+    return log.id
+
+
+async def update_search_log(
+    db: AsyncSession,
+    log_id: uuid.UUID,
+    status: str | None = None,
+    products_found: int | None = None,
+    sellers_found: int | None = None,
+    queries_generated: int | None = None,
+    generated_queries: list | None = None,
+    product_links: list | None = None,
+    seller_links: list | None = None,
+) -> None:
+    """Update an existing search log with results."""
+    from app.models.search_log import SearchLog
+    
+    log = await db.get(SearchLog, log_id)
+    if not log:
+        logger.warning(f"Search log {log_id} not found for update")
+        return
+    
+    if status:
+        log.status = status
+        if status in ("complete", "error"):
+            log.completed_at = datetime.now(timezone.utc)
+    
+    if products_found is not None:
+        log.products_found = products_found
+    if sellers_found is not None:
+        log.sellers_found = sellers_found
+    if queries_generated is not None:
+        log.queries_generated = queries_generated
+    if generated_queries is not None:
+        log.generated_queries = generated_queries
+    if product_links is not None:
+        log.product_links = product_links
+    if seller_links is not None:
+        log.seller_links = seller_links
+    
+    await db.commit()
+
+
+async def get_all_search_logs(db: AsyncSession, limit: int = 100) -> list:
+    """Get all search logs for the logs page."""
+    from app.models.search_log import SearchLog
+    
+    logs = (await db.execute(
+        select(SearchLog)
+        .order_by(SearchLog.created_at.desc())
+        .limit(limit)
+    )).scalars().all()
+    
+    return [
+        {
+            "id": str(log.id),
+            "session_id": str(log.session_id) if log.session_id else None,
+            "query": log.query,
+            "status": log.status,
+            "products_found": log.products_found,
+            "sellers_found": log.sellers_found,
+            "queries_generated": log.queries_generated,
+            "generated_queries": log.generated_queries,
+            "product_links": log.product_links,
+            "seller_links": log.seller_links,
+            "created_at": log.created_at.isoformat(),
+            "completed_at": log.completed_at.isoformat() if log.completed_at else None,
+            "search_method": log.search_method,
+        }
+        for log in logs
+    ]
