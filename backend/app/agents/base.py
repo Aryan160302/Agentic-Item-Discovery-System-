@@ -13,8 +13,8 @@ from app.core.config import settings
 #   through OpenRouter, so it stays on the direct anthropic client)
 _provider = OpenRouterProvider(api_key=settings.OPENROUTER_API_KEY or "")
 
-fast_model = OpenRouterModel('google/gemini-2.5-flash', provider=_provider)
-complex_model = OpenRouterModel('google/gemini-2.5-pro', provider=_provider)
+fast_model = OpenRouterModel('google/gemini-3.6-flash-lite', provider=_provider)
+complex_model = OpenRouterModel('google/gemini-3.6-flash-lite', provider=_provider)
 
 # Factory function to create agents with consistent dependencies
 def create_agent(name: str, model_type: str = "fast", system_prompt: str = "", result_type=str) -> Agent:

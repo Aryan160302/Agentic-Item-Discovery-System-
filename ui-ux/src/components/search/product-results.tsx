@@ -42,8 +42,19 @@ function MatchDot({ score }: { score: number }) {
   return <span className={cn("inline-block w-1.5 h-1.5 rounded-full mr-1", color)} />;
 }
 
+export function ensureAbsoluteUrl(url: string | null | undefined): string {
+  if (!url) return "";
+  const trimmed = url.trim();
+  if (!trimmed || trimmed === "#") return "";
+  if (/^(f|ht)tps?:\/\//i.test(trimmed)) {
+    return trimmed;
+  }
+  return `https://${trimmed}`;
+}
+
 function ProductCard({ product, index, selected, onToggle }: { product: Product; index: number; selected?: boolean; onToggle?: () => void }) {
   const [expanded, setExpanded] = useState(false);
+  const finalUrl = ensureAbsoluteUrl(product.url);
 
   return (
     <motion.div
@@ -83,7 +94,19 @@ function ProductCard({ product, index, selected, onToggle }: { product: Product;
             <SourceBadge source={product.source} className="ml-auto" />
           </div>
 
-          <p className="text-sm font-semibold leading-snug">{product.name}</p>
+          {finalUrl ? (
+            <a
+              href={finalUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-semibold leading-snug text-foreground hover:text-primary hover:underline inline-flex items-center gap-1.5 group"
+            >
+              <span>{product.name}</span>
+              <ExternalLink className="w-3.5 h-3.5 text-muted-foreground group-hover:text-primary shrink-0" />
+            </a>
+          ) : (
+            <p className="text-sm font-semibold leading-snug">{product.name}</p>
+          )}
           <p className="text-xs text-muted-foreground mt-0.5 line-clamp-1">{product.description}</p>
 
           {/* Seller */}
@@ -149,15 +172,17 @@ function ProductCard({ product, index, selected, onToggle }: { product: Product;
                 ))}
               </div>
               <p className="text-xs text-muted-foreground leading-relaxed">{product.matchReasoning}</p>
-              <a
-                href={product.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs text-primary hover:underline"
-              >
-                <ExternalLink className="w-3 h-3" />
-                View on seller website
-              </a>
+              {finalUrl && (
+                <a
+                  href={finalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs text-primary hover:underline"
+                >
+                  <ExternalLink className="w-3 h-3" />
+                  View on seller website
+                </a>
+              )}
             </div>
           </motion.div>
         )}

@@ -1,0 +1,3973 @@
+{
+  "sessions": [
+    {
+      "id": "d89922a4-6c00-4985-9540-25423acfa5cb",
+      "prompt": "\t\nMOTOR 63-4P-B14-0,25kW-IE2-S1-230/400V-50Hz-IP55-F",
+      "status": "complete",
+      "created_at": "2026-07-23T15:30:47.908946",
+      "product_count": 5,
+      "seller_count": 29
+    },
+    {
+      "id": "6ac4f0f3-5afd-4180-b9fb-0d185f43a81f",
+      "prompt": "Release agent spraying unit LPZ/II - Riepe",
+      "status": "complete",
+      "created_at": "2026-07-23T15:30:27.052806",
+      "product_count": 30,
+      "seller_count": 40
+    },
+    {
+      "id": "cca11151-c6b3-4889-9650-ee4e0babac4e",
+      "prompt": "DEVICE NET CHAIN CABLE ((1X2X22AWG)+(1X2X24AWG)) Characteristic impedance 120 Ohm",
+      "status": "complete",
+      "created_at": "2026-07-23T15:30:06.719704",
+      "product_count": 12,
+      "seller_count": 20
+    },
+    {
+      "id": "c31b4c2a-4f5a-4f43-a3ef-ef36d5347595",
+      "prompt": "VALVOLA DOSATRICE - 33VIM5020 DROPSA",
+      "status": "complete",
+      "created_at": "2026-07-23T15:29:09.034683",
+      "product_count": 19,
+      "seller_count": 45
+    },
+    {
+      "id": "e3485219-4eee-417b-b134-8e0cd3575dd5",
+      "prompt": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+      "status": "complete",
+      "created_at": "2026-07-23T14:18:32.205786",
+      "product_count": 36,
+      "seller_count": 71
+    },
+    {
+      "id": "f01361f9-45fa-4d02-aaf8-846b964488fd",
+      "prompt": "RAIL 15x140 (10/2x60/10) - Mounting from above - Plastic mounting hole plugs - RIF. BOSCH-REXROTH: 1605-103-31 L= 140",
+      "status": "complete",
+      "created_at": "2026-07-23T14:17:41.861759",
+      "product_count": 40,
+      "seller_count": 69
+    },
+    {
+      "id": "157b051b-a310-4d34-bd60-439e0f4dac51",
+      "prompt": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+      "status": "complete",
+      "created_at": "2026-07-23T13:24:41.142385",
+      "product_count": 20,
+      "seller_count": 51
+    }
+  ],
+  "full": {
+    "d89922a4-6c00-4985-9540-25423acfa5cb": {
+      "id": "d89922a4-6c00-4985-9540-25423acfa5cb",
+      "prompt": "\t\nMOTOR 63-4P-B14-0,25kW-IE2-S1-230/400V-50Hz-IP55-F",
+      "status": "complete",
+      "created_at": "2026-07-23T15:30:47.908946",
+      "products": [
+        {
+          "title": "IEC 63 4-pole B14 0.25kW IE2 Motor",
+          "url": "mmintercom.com",
+          "price": "INR",
+          "matchScore": 80.0,
+          "matchReason": "Seller stocks the correct motor family (IEC63, 4-pole, B14, IE2), but the exact 0.25kW power rating and price are not explicitly listed."
+        },
+        {
+          "title": "Three-phase IEC electric motor IEC63 B14 0.25kW IE2",
+          "url": "js-technik.co.uk",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "Specialist motor seller advertises compatible IEC motors from stock, covering the required IE2 efficiency and B14 mounting."
+        },
+        {
+          "title": "ELECTRIC MOTOR IE2 63C 4P 0,25KW 230/400V B14",
+          "url": "https://diogene.satispa.com/en-us/electric-motor-ie2-63c-4p-0-25kw-230-3-400v-b14-m20630254b14",
+          "price": "INR",
+          "matchScore": 80.0,
+          "matchReason": "The product matches most key specifications like power, voltage, and size, but a few technical details, price, and availability are missing."
+        },
+        {
+          "title": "Siemens IE2 Motors",
+          "url": "https://www.indianelectric.com/siemens-ie2-motors.html",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The seller is a dealer of the correct brand and motor type (Siemens IE2), but the specific part number is not listed and key specifications like frame size and voltage do not match the standard offerings on the page; price and stock are also missing."
+        },
+        {
+          "title": "Standard three phase motor SM/I 230/400V 50Hz 0.25kW ca. 1400 rpm size 71 model B5 efficiency class IE2",
+          "url": "https://maedlernorthamerica.com/partshop/standard-three-phase-motor-sm-i-230-400v-50hz-0-25kw-ca-1400-rpm-size-71-model-b5-efficiency-class-ie2-for-operating-instructions-please-visit-the-download-area-of-our-website-www-ma",
+          "price": "287.48 USD",
+          "matchScore": 60.0,
+          "matchReason": "The product matches the power and electrical specs, but not the requested frame size or mounting type."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "59b74310-208c-4e8f-8f40-3f8102d935f3",
+          "name": "MM Intercom",
+          "url": "mmintercom.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a8c7c120-0185-40e9-8875-9a34fdaccaaa",
+          "name": "JS-Technik GmbH",
+          "url": "js-technik.co.uk",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "21d01b8f-8133-4229-8888-ea5b243f9a1c",
+          "name": "ABB India Ltd.",
+          "url": "abb.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "fc010a39-a641-464d-868a-5ec2593f5ac9",
+          "name": "Bharat Bijlee Ltd.",
+          "url": "bharatbijlee.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "47cd37ce-ee46-4039-a333-51a9fbc1d9fe",
+          "name": "Crompton Greaves (CG Power & Industrial Solutions)",
+          "url": "cgglobal.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0793a214-232f-4507-a444-c57e68f59d40",
+          "name": "Hindustan Motors (Hindustan Electrical Motors)",
+          "url": "hindustanmotors.in",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d2a1671a-4c7d-4635-82ac-09638faed6bf",
+          "name": "Havells / Standard",
+          "url": "havells.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ca6a5421-69f0-4ff5-a6c3-69c57dfc4bbd",
+          "name": "IndiaMART",
+          "url": "indiamart.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a8943dd2-bf76-4dad-a371-df5c43106237",
+          "name": "TradeIndia",
+          "url": "tradeindia.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "6ec83a6d-eff7-4d4f-89e2-1700567f3ee5",
+          "name": "ExportersIndia",
+          "url": "exportersindia.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4eab1441-db4b-4126-b0aa-722c1bd8b492",
+          "name": "IndustryBuying",
+          "url": "industrybuying.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "db59f2f7-54fb-42d0-b8c6-6047e7f2dfd2",
+          "name": "Moglix",
+          "url": "moglix.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b979c38d-213f-4757-854c-d7208cefa526",
+          "name": "Zhejiang Xinxin Motor Co., Ltd.",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ce8c4a78-38ee-4e08-b3fc-03e8bcbeb5cd",
+          "name": "Zhejiang Yongan Motor",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "99f1f1ca-7b1d-4f00-a732-f1c8f561145c",
+          "name": "Alibaba.com",
+          "url": "alibaba.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "1af9056d-205f-4891-aae7-37e7e3df8bc3",
+          "name": "Made-in-China.com",
+          "url": "made-in-china.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7f82c782-4018-4d56-baad-8a4de1ea7758",
+          "name": "GlobalSources.com",
+          "url": "globalsources.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "295ed125-b26e-4270-a700-cee6b65b6aaa",
+          "name": "TECO (Teco Electric & Machinery)",
+          "url": "teco.com.tw",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "3b1002c0-b3c9-4617-a2c7-61843919d3df",
+          "name": "Siemens Low-Voltage Motors",
+          "url": "siemens.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ec385201-69c1-485a-adf0-f6eadf5b8f48",
+          "name": "WEG Europe",
+          "url": "weg.net",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "744e9ad5-da85-4c72-a288-58ac70cbc85c",
+          "name": "SEW-Eurodrive",
+          "url": "sew-eurodrive.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "31266025-677b-40ef-8d96-32426d4a0656",
+          "name": "Bonfiglioli",
+          "url": "bonfiglioli.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8503f8a9-8e47-4cd8-abe9-4a910ed90dad",
+          "name": "NORD Drivesystems",
+          "url": "nord.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0e554420-9956-4346-9769-d416408efdc6",
+          "name": "Motion Industries",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "170eabce-4203-4bee-987d-f7308c7b29eb",
+          "name": "Grainger",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "e066d165-5c4c-4ac3-b507-7c6cbbbbc632",
+          "name": "Indian Electric Co.",
+          "url": "www.indianelectric.com",
+          "email": "sales@indianelectric.com",
+          "phone": "+918956339127"
+        },
+        {
+          "id": "ef56fd8b-13dc-4b33-a770-0845163baa03",
+          "name": "Sati Spa / Ammega Italia S.p.A.",
+          "url": "https://diogene.satispa.com/en-us/electric-motor-ie2-63c-4p-0-25kw-230-3-400v-b14-m20630254b14",
+          "email": null,
+          "phone": "+39 051.6721611"
+        },
+        {
+          "id": "f932b233-dc2b-4d36-b8ab-85adf23c0837",
+          "name": "NIDEC CORPORATION",
+          "url": "https://www.nidec.com/en/technology/motor/basic/00001",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "4e622a7c-4c95-4491-a76f-01d5f194e29f",
+          "name": "Maedler North America",
+          "url": "MaedlerNorthAmerica.com",
+          "email": "sales@maedlernorthamerica.com",
+          "phone": "941.803.0160"
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "5e672ff2-183c-4e3b-8787-9789b1fc6515",
+          "to_email": "sales@indianelectric.com",
+          "seller_name": "Indian Electric Co.",
+          "status": "draft",
+          "created_at": "2026-07-23T15:43:08.605806"
+        },
+        {
+          "id": "0bfa79f1-df0d-4c58-9304-0a63b2e53a39",
+          "to_email": "sales@maedlernorthamerica.com",
+          "seller_name": "Maedler North America",
+          "status": "draft",
+          "created_at": "2026-07-23T15:43:11.687770"
+        }
+      ],
+      "forms": []
+    },
+    "6ac4f0f3-5afd-4180-b9fb-0d185f43a81f": {
+      "id": "6ac4f0f3-5afd-4180-b9fb-0d185f43a81f",
+      "prompt": "Release agent spraying unit LPZ/II - Riepe",
+      "status": "complete",
+      "created_at": "2026-07-23T15:30:27.052806",
+      "products": [
+        {
+          "title": "RIEPE RELEASE AGT LPZ/II 30L",
+          "url": "https://shop.au.surteco.com/riepe-release-agt-lpz-ii-30l-275010.html",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "Exact part-number match, listed as 'In Stock' at a named distributor's web shop."
+        },
+        {
+          "title": "Release Agent LPZ/II",
+          "url": "https://www.riepe.eu",
+          "price": "INR",
+          "matchScore": 95.0,
+          "matchReason": "This is the official manufacturer of the exact part, ensuring authenticity."
+        },
+        {
+          "title": "Release Agent LPZ/II",
+          "url": "https://www.omniakoll.com/en/partner/riepe",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "The seller is the exclusive national distributor for Riepe, making availability highly likely."
+        },
+        {
+          "title": "Release Agent LPZ/II",
+          "url": "https://www.scosarg.com",
+          "price": "INR",
+          "matchScore": 80.0,
+          "matchReason": "A credible Riepe dealer who hosts official documentation and can supply the product on request."
+        },
+        {
+          "title": "Release Agent LPZ/II",
+          "url": "https://woodzon.com/product-category/materials-2/chemicals/cleaning-agents/",
+          "price": "INR",
+          "matchScore": 75.0,
+          "matchReason": "An Indian reseller of other Riepe chemicals, making it a strong local lead to source the product."
+        },
+        {
+          "title": "RIEPE® Release Agent LPZ/II",
+          "url": "https://capitalwoodsmachinery.com/products/riepe%C2%AE-release-agent-lpz-ii",
+          "price": "USD",
+          "matchScore": 30.0,
+          "matchReason": "The product is a release agent, not the spraying unit requested by the user, and the price is missing."
+        },
+        {
+          "title": "Riepe LPZ/11 Release Agent",
+          "url": "https://m.indiamart.com/proddetail/riepe-lpz-11-release-agent-2858185606012.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The product is a release agent liquid (LPZ/11), not the requested spraying unit (LPZ/II), and the price is not specified."
+        },
+        {
+          "title": "RIEPE RELEASE AGENT, LPZ/II, 30 LITER",
+          "url": "https://wurthbaersupply.com/product/751804/RIEPE-RELEASE-AGENT-LPZ-II-30-LITER-91625-30K",
+          "price": "Contact for price",
+          "matchScore": 50.0,
+          "matchReason": "The product is the release agent consumable, not the spraying unit requested, and the price is not specified."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://normand.ca/ca_en/release-agent-riepe-lpz-ii.html",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The provided text indicates a scraping error, so no information could be extracted."
+        },
+        {
+          "title": "RIEPE LPZ/II - Release Agent",
+          "url": "https://m.indiamart.com/proddetail/riepe-lpz-ii-release-agent-26632448330.html",
+          "price": "800.0 INR",
+          "matchScore": 30.0,
+          "matchReason": "The product is the release agent liquid, not the spraying unit requested by the user."
+        },
+        {
+          "title": "Riepe LPZ/11 Release Agent",
+          "url": "https://m.indiamart.com/shreepal-green-futures/release-agent.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "This page describes the release agent liquid (LPZ/11), not the requested spraying unit (LPZ/II), and no price is available."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.vipratechblr.com/release-agent.html",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "Scraping failed, so the page content is not available."
+        },
+        {
+          "title": "Release Agent LPZ/II®",
+          "url": "https://www.riepe.eu/en/product-category/chemicals/release-agents",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The page shows the release agent chemical, not the requested spraying unit."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "/goto?url=CAESrwEB7keqTYW2cRbpf4PaBjlUPfNQs_5G5ylyN7y8CUfJR95--V2F51u2tApo9dkP9zkSBydvw62NHzIzPEWFeHm5Mt20UvOWb3QEyhdOVlIvz6DB4EqewX3Qar7tCMB7OPrBSgHwebFZm_oLrXf2-cqdimR1PU553T6doXCnf2HpyV-JaV-IsiswXQuXKjm84HOUd1wIeb0zAXJwAzrrevk2UMNTaoi8b-Id8UZa9-97",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The web page was empty or could not be scraped."
+        },
+        {
+          "title": "RIEPE® Release Agent LPZ/II",
+          "url": "https://capitalwoodsmachinery.com/collections/original-riepe%C2%AE-chemical-products",
+          "price": "USD",
+          "matchScore": 60.0,
+          "matchReason": "The page lists the release agent LPZ/II but not the spraying unit, and is missing price and availability."
+        },
+        {
+          "title": "Riepe Release Agent LPZ/II 10L (2.64 gal.)",
+          "url": "https://adwood.com/product/reipe-release-agent-lpz-ii-2",
+          "price": "145.0 $",
+          "matchScore": 30.0,
+          "matchReason": "The page offers the release agent liquid, but the user requested the spraying unit."
+        },
+        {
+          "title": "Riepe LPZ 11 Release Agent",
+          "url": "https://m.indiamart.com/proddetail/riepe-lpz-11-release-agent-23346402888.html",
+          "price": "850.0 INR",
+          "matchScore": 20.0,
+          "matchReason": "The product is a release agent, not the requested spraying unit, and the model number does not match."
+        },
+        {
+          "title": "Riepe LPZ/11 Release Agent",
+          "url": "https://www.indiamart.com/shreepal-green-futures/release-agent.html",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The page describes the release agent liquid (LPZ/11), not the requested spraying unit (LPZ/II), and essential details like price are missing."
+        },
+        {
+          "title": "Release agent spraying unit LPZ/II - Riepe",
+          "url": "/goto?url=CAESxQEB7keqTeUN8ygzofZrmts9K76mis-1cxDJpIutTb8V97dTugQC2ELBUzJ1GjOFveWKG4nGWWD-7g5pnFNZojrUDv_1hzolcTVduN4ewAoFf3pRZOQpwfQQPlL4_XA6ar0tWELXnu2Pk7dvIDoaULCTDOwq1_TPaSnoMDvJXPG8n1F2nVIICyZQwxcjp0B7kxLVzb3pRprMWvoqLB_Uf3bz4Llkkd9QZp8HCU1oXMyRxoQSs9wITwaAt2gpEGcP5yTdrKew2w%3D%3D",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "An error occurred while scraping the page, so no information could be extracted."
+        },
+        {
+          "title": "Riepe Release Agent LPZ/II, 10L Canister, 2.64 G",
+          "url": "https://www.wurthbaermachinery.com/Riepe-Release-Agent-LPZ-II-10L-Canister-2.64-G.html",
+          "price": "185.0 USD",
+          "matchScore": 30.0,
+          "matchReason": "The product is the release agent fluid, not the spraying unit the user requested."
+        },
+        {
+          "title": "Riepe Release Agent LPZ/II 30L (7.92 gal.)",
+          "url": "https://adwood.com/product/reipe-release-agent-lpz-ii",
+          "price": "398.0 USD",
+          "matchScore": 40.0,
+          "matchReason": "The page offers the release agent liquid (LPZ/II), but not the 'spraying unit' the user requested."
+        },
+        {
+          "title": "Riepe LPZ 11 Release Agent, 30 L",
+          "url": "https://www.indiamart.com/proddetail/riepe-lpz-11-release-agent-23346402888.html",
+          "price": "850.0 INR",
+          "matchScore": 30.0,
+          "matchReason": "The product is a release agent, not the requested spraying unit."
+        },
+        {
+          "title": "Riepe Release Agent LPZ/II - 7.92 Gallons (30L)",
+          "url": "https://www.wsimachinery.com/products/riepe-release-agent-lpz-ii",
+          "price": "USD",
+          "matchScore": 30.0,
+          "matchReason": "The product is the release agent liquid only, not the spraying unit as requested by the user."
+        },
+        {
+          "title": "Release Agent LPZ/II®",
+          "url": "https://www.riepe.eu/en/products/service-products/tools/filling-station",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The page lists the requested release agent but does not mention a spraying unit with the same model number, and no price or availability is provided."
+        },
+        {
+          "title": "RIEPE LPZ/II RELEASE AGENT",
+          "url": "https://ectadhesives.com/product/riepe-lpz-ii",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The user is looking for a spraying unit but the page is for a release agent, which is a consumable for the unit."
+        },
+        {
+          "title": "Phenylpiperazine",
+          "url": "https://dir.indiamart.com/impcat/phenylpiperazine.html?biz=10",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The webpage lists chemical suppliers in India, not the requested release agent spraying unit."
+        },
+        {
+          "title": "Riepe Release Agent, 2.64 Gallon",
+          "url": "https://www.wurthmachinery.com/Riepe-Release-Agent-264-Gallon.html",
+          "price": "Contact for price",
+          "matchScore": 20.0,
+          "matchReason": "The page is for Riepe release agent fluid, not the requested LPZ/II spraying unit."
+        },
+        {
+          "title": "RIEPE LPZ/II - Release Agent",
+          "url": "https://www.indiamart.com/proddetail/riepe-lpz-ii-release-agent-26632448330.html",
+          "price": "800.0 INR",
+          "matchScore": 30.0,
+          "matchReason": "The page lists the Riepe LPZ/II release agent liquid, not the spraying unit requested."
+        },
+        {
+          "title": "Release agent spraying unit LPZ/II - Riepe",
+          "url": "/goto?url=CAESygEB7keqTcKxekulqlvKJ5c1vrGGoS2MFhMudncSgkoIip_oSfgHxnAgIX5A8RQnFqlPYJlTrLMWLSIvAm32o3M_Yq4jtoOtvTk2h3w7nO5a7K9B4yTR7zPAhxYWjzdHSxW1S9M-6ZprQRbj1sQuhgVIOVwmc27si0REJ4BRlHg_gAfQgDh-F9LaOoeu5YqmFrxTFz0Ik8A2G-Puf-DXXh4MQQcl1lYo4t_rgNTwV4odtvoDQScB_phifl9FuhLbgwZdHafBmQgn4ZhA",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "A scrape error occurred, so no information is available."
+        },
+        {
+          "title": "Release Agent LPZ/II®",
+          "url": "https://www.riepe.eu/en/products/chemicals/release-agents/release-agent-lpzii",
+          "price": "EUR",
+          "matchScore": 20.0,
+          "matchReason": "This page is for the release agent liquid only, not the spraying unit."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "f1dee3e2-d8b9-4845-8d0c-f1ff45703ef7",
+          "name": "Riepe GmbH & Co. KG",
+          "url": "https://www.riepe.eu",
+          "email": "info@riepe.eu",
+          "phone": "+49 (0) 5223 687407-0"
+        },
+        {
+          "id": "e586eb0c-21d2-43b9-a3d7-886fbeec54f0",
+          "name": "Surteco Australia",
+          "url": "https://shop.au.surteco.com/riepe-release-agt-lpz-ii-30l-275010.html",
+          "email": "sales-au@surteco.com",
+          "phone": null
+        },
+        {
+          "id": "978d1e99-1609-42f6-a82b-2c21b80d6dd9",
+          "name": "Omnia Koll S.r.l.",
+          "url": "https://www.omniakoll.com/en/partner/riepe",
+          "email": "info@omniakoll.com",
+          "phone": null
+        },
+        {
+          "id": "965d5686-6745-4ee0-a8c5-ef61407fad9a",
+          "name": "Scott+Sargeant Woodworking Machinery Ltd",
+          "url": "https://www.scosarg.com",
+          "email": "sales@scosarg.com",
+          "phone": null
+        },
+        {
+          "id": "6f5df824-8160-4632-b74b-efd8c4ab12e1",
+          "name": "Homag Group North America Service & Parts",
+          "url": "https://www.homag.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "98624d8d-61a2-49d2-b750-713430814d5c",
+          "name": "Biesse America",
+          "url": "https://www.biesse.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d40a25d2-d281-4df8-8849-fc3fcf6a6a21",
+          "name": "Biesse Canada",
+          "url": "https://www.biesse.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "65ed53ea-fbd5-4e77-98eb-0ace7b82f73b",
+          "name": "Woodzon",
+          "url": "https://woodzon.com/product-category/materials-2/chemicals/cleaning-agents/",
+          "email": "info@woodzon.com",
+          "phone": null
+        },
+        {
+          "id": "389e1780-f5c5-455a-8c16-56890f92cf7c",
+          "name": "Biesse India",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "aa756685-0196-470c-811a-1d547c90dfb1",
+          "name": "SCM Group India",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "84019da9-4735-4aba-b3e4-9aa4728a74e4",
+          "name": "Homag India",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0e41d84e-393e-42c1-bcd9-3eb4fe181602",
+          "name": "Würth Baer Supply Company",
+          "url": "https://wurthbaersupply.com/product/751804/RIEPE-RELEASE-AGENT-LPZ-II-30-LITER-91625-30K",
+          "email": "",
+          "phone": "(800) 289-2237"
+        },
+        {
+          "id": "0d980299-6f9f-4e8a-834d-c91758930d64",
+          "name": "Wurth Baer Machinery",
+          "url": "https://www.wurthbaermachinery.com/Riepe-Release-Agent-LPZ-II-10L-Canister-2.64-G.html",
+          "email": "support@wurthbaermachinery.com",
+          "phone": "(800) 932-4825"
+        },
+        {
+          "id": "2f949bcf-9da3-4105-bd2f-a15a17cf7ac4",
+          "name": "Adwood Machinery",
+          "url": "https://adwood.com/product/reipe-release-agent-lpz-ii",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "128f8da5-66b4-491d-a05b-0fe2555995c6",
+          "name": "Vipra Tech Solutions",
+          "url": "https://www.vipratechblr.com",
+          "email": null,
+          "phone": "07949343416"
+        },
+        {
+          "id": "e6d4b8c3-6dd9-4660-933a-090f653c9825",
+          "name": "Capital Woods Machinery",
+          "url": "https://capitalwoodsmachinery.com/products/riepe%C2%AE-release-agent-lpz-ii",
+          "email": null,
+          "phone": "+1(855)466-2600"
+        },
+        {
+          "id": "40cd77a4-3483-4a6e-9957-e95f30c41a96",
+          "name": "Shreepal Green Futures Private Limited",
+          "url": "https://www.indiamart.com/shreepal-green-futures",
+          "email": null,
+          "phone": "07942558057"
+        },
+        {
+          "id": "3489defb-8e07-431c-9405-2c91583e237a",
+          "name": "Riepe",
+          "url": "https://normand.ca/ca_en/release-agent-riepe-lpz-ii.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "1cf7da23-a3d2-4519-8b43-8467c247da02",
+          "name": "Shreepal Green Futures Private Limited",
+          "url": "https://m.indiamart.com/shreepal-green-futures/release-agent.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "9c1f5443-d0cc-4be3-9678-32804a524262",
+          "name": "Adwood Machinery",
+          "url": "https://adwood.com/product/reipe-release-agent-lpz-ii-2",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "e686201b-aea1-46c7-bfba-ecdb0a8f4130",
+          "name": "ECT Adhesives",
+          "url": "https://ectadhesives.com/product/riepe-lpz-ii",
+          "email": "info@ect.ie",
+          "phone": "+353 1 885 0000"
+        },
+        {
+          "id": "7b5d21e8-ba60-4c5d-976c-4d3d36fcae4d",
+          "name": "Vipra Tech Solutions",
+          "url": "https://www.vipratechblr.com",
+          "email": null,
+          "phone": "07949343416"
+        },
+        {
+          "id": "4ca266b1-c033-4ed7-848f-8525c91b0968",
+          "name": "Release",
+          "url": "release.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "39b02f4b-50aa-4b32-959d-b086f9140bac",
+          "name": "RIEPE GmbH & Co. KG",
+          "url": "riepe.eu",
+          "email": "info@riepe.eu",
+          "phone": "+49 (0) 52 23 / 68 74 07-0"
+        },
+        {
+          "id": "095dad59-6c5f-4edb-9577-823f2505ecfb",
+          "name": "Shreepal Green Futures Private Limited",
+          "url": "https://www.indiamart.com/shreepal-green-futures/release-agent.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "6e76b170-fcc5-4e5d-a38f-55c2638069d7",
+          "name": "Supra Interchem",
+          "url": "https://dir.indiamart.com/impcat/phenylpiperazine.html?biz=10",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f566549d-9bca-42cb-a883-e31d1d4b38fa",
+          "name": "the page was not found",
+          "url": "/goto?url=CAESrwEB7keqTYW2cRbpf4PaBjlUPfNQs_5G5ylyN7y8CUfJR95--V2F51u2tApo9dkP9zkSBydvw62NHzIzPEWFeHm5Mt20UvOWb3QEyhdOVlIvz6DB4EqewX3Qar7tCMB7OPrBSgHwebFZm_oLrXf2-cqdimR1PU553T6doXCnf2HpyV-JaV-IsiswXQuXKjm84HOUd1wIeb0zAXJwAzrrevk2UMNTaoi8b-Id8UZa9-97",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5feae3f1-dae6-4435-afa2-ff4aa94a1d0c",
+          "name": "Vipra Tech Solutions",
+          "url": "https://www.vipratechblr.com",
+          "email": null,
+          "phone": "07949343416"
+        },
+        {
+          "id": "f65bc154-d828-40d2-9da1-3d65d94e2e0c",
+          "name": "Adwood Machinery",
+          "url": "https://www.wurthmachinery.com/Riepe-Release-Agent-264-Gallon.html",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "7c792e5b-7a4f-4929-9e50-f6c1de3e0b9d",
+          "name": "Vipra Tech Solutions",
+          "url": "https//www.vipratechblr.com",
+          "email": null,
+          "phone": "07949343416"
+        },
+        {
+          "id": "9bbfa1fb-345c-4ae3-8fbf-a51104f8d291",
+          "name": "Riepe",
+          "url": "/goto?url=CAESygEB7keqTcKxekulqlvKJ5c1vrGGoS2MFhMudncSgkoIip_oSfgHxnAgIX5A8RQnFqlPYJlTrLMWLSIvAm32o3M_Yq4jtoOtvTk2h3w7nO5a7K9B4yTR7zPAhxYWjzdHSxW1S9M-6ZprQRbj1sQuhgVIOVwmc27si0REJ4BRlHg_gAfQgDh-F9LaOoeu5YqmFrxTFz0Ik8A2G-Puf-DXXh4MQQcl1lYo4t_rgNTwV4odtvoDQScB_phifl9FuhLbgwZdHafBmQgn4ZhA",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "65d2fa7b-14ef-4854-bdf2-d36561081c1f",
+          "name": "Omnia Koll",
+          "url": "omniakoll.com",
+          "email": "info@omniakoll.com",
+          "phone": "+39 0721 202375"
+        },
+        {
+          "id": "dc4ca31d-509b-4081-86ee-768b8d06b8ce",
+          "name": "RIEPE GmbH & Co. KG",
+          "url": "riepe.eu",
+          "email": "info@riepe.eu",
+          "phone": "+49 (0) 52 23 / 68 74 07-0"
+        },
+        {
+          "id": "b52c2774-8d9c-45d3-b1f5-15d88906448c",
+          "name": "Riepe",
+          "url": "/goto?url=CAESxQEB7keqTeUN8ygzofZrmts9K76mis-1cxDJpIutTb8V97dTugQC2ELBUzJ1GjOFveWKG4nGWWD-7g5pnFNZojrUDv_1hzolcTVduN4ewAoFf3pRZOQpwfQQPlL4_XA6ar0tWELXnu2Pk7dvIDoaULCTDOwq1_TPaSnoMDvJXPG8n1F2nVIICyZQwxcjp0B7kxLVzb3pRprMWvoqLB_Uf3bz4Llkkd9QZp8HCU1oXMyRxoQSs9wITwaAt2gpEGcP5yTdrKew2w%3D%3D",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "13b41b51-a391-485f-81c0-7f6f93a295f1",
+          "name": "Riepe GmbH & Co. KG",
+          "url": "https://processing-wood.com/manufacturers/riepe",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "10d26478-304a-4045-91b7-f4bff384a72a",
+          "name": "WSI Machinery",
+          "url": "wsomachinery.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "452076fb-ba8e-43aa-ae70-27192521c1bd",
+          "name": "RIEPE GmbH & Co. KG",
+          "url": "riepe.eu",
+          "email": "info@riepe.eu",
+          "phone": "+49 (0) 52 23 / 68 74 07-0"
+        },
+        {
+          "id": "e3ecadac-d10f-4e6e-a037-f3cd12647b38",
+          "name": "RIEPE GmbH & Co. KG",
+          "url": "riepe.eu",
+          "email": "info@riepe.eu",
+          "phone": "+49 (0) 52 23 / 68 74 07-0"
+        },
+        {
+          "id": "d0059d17-5f74-4e2b-8cbc-0d6eeb85400f",
+          "name": "RUPES S.p.A.",
+          "url": "rupes.it",
+          "email": "info_rupes@rupes.it",
+          "phone": "+39 02946941"
+        },
+        {
+          "id": "a59c4328-6a1f-4046-bb46-c7b592486ce2",
+          "name": "Capital Woods Machinery",
+          "url": "https://capitalwoodsmachinery.com/collections/original-riepe%C2%AE-chemical-products",
+          "email": "",
+          "phone": "+1(855)466-2600"
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "e58ce0e2-fac3-424b-9354-ff726295be29",
+          "to_email": "support@wurthbaermachinery.com",
+          "seller_name": "Wurth Baer Machinery",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:37.624472"
+        },
+        {
+          "id": "6f5521e6-3704-4b6a-b8ad-1f6df2281645",
+          "to_email": "info@ect.ie",
+          "seller_name": "ECT Adhesives",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:41.309214"
+        },
+        {
+          "id": "f3f7b7a1-dc20-451f-a2a0-644ee694b6ad",
+          "to_email": "info@riepe.eu",
+          "seller_name": "RIEPE GmbH & Co. KG",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:43.540455"
+        },
+        {
+          "id": "79666512-6526-475f-b20e-cab4c9634329",
+          "to_email": "info@riepe.eu",
+          "seller_name": "RIEPE GmbH & Co. KG",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:46.528476"
+        },
+        {
+          "id": "a1a99070-f301-411e-adac-20ec6ba260c8",
+          "to_email": "info@omniakoll.com",
+          "seller_name": "Omnia Koll",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:48.923480"
+        },
+        {
+          "id": "f48afc4b-afe4-488b-92c0-0e1b4f2d935a",
+          "to_email": "info@riepe.eu",
+          "seller_name": "RIEPE GmbH & Co. KG",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:52.224241"
+        },
+        {
+          "id": "a97a5e98-55eb-4bca-8447-4491b4a47bfc",
+          "to_email": "info_rupes@rupes.it",
+          "seller_name": "RUPES S.p.A.",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:55.874312"
+        },
+        {
+          "id": "f39bfda9-fd87-4867-b0bc-c49e37adb997",
+          "to_email": "info@riepe.eu",
+          "seller_name": "RIEPE GmbH & Co. KG",
+          "status": "draft",
+          "created_at": "2026-07-23T15:34:59.088589"
+        }
+      ],
+      "forms": []
+    },
+    "cca11151-c6b3-4889-9650-ee4e0babac4e": {
+      "id": "cca11151-c6b3-4889-9650-ee4e0babac4e",
+      "prompt": "DEVICE NET CHAIN CABLE ((1X2X22AWG)+(1X2X24AWG)) Characteristic impedance 120 Ohm",
+      "status": "complete",
+      "created_at": "2026-07-23T15:30:06.719704",
+      "products": [
+        {
+          "title": "HELUKABEL DeviceNet cable 1x2x22AWG + 1x2x24AWG",
+          "url": "",
+          "price": "INR",
+          "matchScore": 80.0,
+          "matchReason": "The product is an exact part number match but the price and availability are unconfirmed."
+        },
+        {
+          "title": "Belden Devicenet Cable, For Networking, Shielded",
+          "url": "https://www.indiamart.com/proddetail/belden-devicenet-cable-23060739288.html",
+          "price": "80.0 INR",
+          "matchScore": 60.0,
+          "matchReason": "The product is a Devicenet cable but the page doesn't mention the specific AWG and impedance details from the user's query."
+        },
+        {
+          "title": "Veriflex DeviceNet LSZH SWB Cable",
+          "url": "https://www.elandcables.com/cables/devicenet-cable",
+          "price": "Contact for price",
+          "matchScore": 70.0,
+          "matchReason": "The cable's wire gauges match the requested specification, but the characteristic impedance is not stated, and there is no price or availability information."
+        },
+        {
+          "title": "LOROM DeviceNet Cable",
+          "url": "https://www.lorom.com/product/bulk-cable/factory-automation-cables/devicenet",
+          "price": "Contact for price",
+          "matchScore": 50.0,
+          "matchReason": "The product page confirms the availability of DeviceNet cables, including a 22AWG option, but it does not specify the exact configuration of ((1X2X22AWG)+(1X2X24AWG)) or the 120 Ohm characteristic impedance. Price and availability are also not listed."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.belden.com/products/cable/fieldbus-cable/devicenet",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "Web scraping failed, no information available."
+        },
+        {
+          "title": "DeviceNet Cable",
+          "url": "https://www.amissiontech.com/products-category/devicenet.html",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The page mentions 'DeviceNet Cable' but does not list the specific AWG or impedance required, nor is there a price or any seller contact information."
+        },
+        {
+          "title": "DeviceNet Cable Combo Type",
+          "url": "https://www.aipuwaton.com/devicenet-cable",
+          "price": "Contact for price",
+          "matchScore": 50.0,
+          "matchReason": "The product is a DeviceNet combo cable, but the specific wire gauges and impedance are not listed, and no price is available."
+        },
+        {
+          "title": "Belden Devicenet Cable, For Networking, Shielded",
+          "url": "https://m.indiamart.com/proddetail/belden-devicenet-cable-23060739288.html",
+          "price": "80.0 INR",
+          "matchScore": 60.0,
+          "matchReason": "The product is a DeviceNet cable, but the page lacks the specific AWG and impedance details from the user's request."
+        },
+        {
+          "title": "DeviceNet™ Cable",
+          "url": "https://shop.helu.com/cl-en/cables-for-industrial-and-machinery-sectors/industrial-ethernet-bus-cables/devicenettm",
+          "price": "null",
+          "matchScore": 30.0,
+          "matchReason": "The page mentions the correct product type, but does not list the specific AWG size or impedance, and no price or availability is mentioned."
+        },
+        {
+          "title": "readycable® harnessed DeviceNet cable with binder cable connector M12 a-coded",
+          "url": "https://www.igus.in/harnessing-and-connectors/cable-harnessing/types/devicenet-binder-m12-a-coded",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The page is for a harnessed DeviceNet cable, but it lacks the specific AWG, impedance, price, and availability information requested."
+        },
+        {
+          "title": "DeviceNet Cable",
+          "url": "https://www.indiamart.com/proddetail/devicenet-cable-19886279855.html",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The seller offers various DeviceNet cables, but the page doesn't confirm if the specific AWG configuration is available, and the price is not listed."
+        },
+        {
+          "title": "DeviceNet Cable",
+          "url": "https://m.indiamart.com/proddetail/devicenet-cable-19886279855.html",
+          "price": "Contact for price",
+          "matchScore": 50.0,
+          "matchReason": "The product is a general DeviceNet cable, but the page does not confirm the specific conductor size, configuration, or impedance required, and no price is listed."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "007b87ec-4b7f-4a5c-beed-4bed5e01daaf",
+          "name": "HELUKABEL",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8b2ee40e-3f75-44f0-a88e-a304482d009f",
+          "name": "TME",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "bbaa66fb-5cd8-4d48-8d0e-5d1f6deba5be",
+          "name": "Lorom Industrial Co., Ltd.",
+          "url": "Lisconn.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "47ec3a78-35fc-40fc-83e8-0e8c5ac24a8a",
+          "name": "SR Indus Electro SYS Pvt. Ltd.",
+          "url": "https://www.srindus.com/authorized-distributor/tkd-india-bangalore",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "60201053-9a8e-483d-b399-d7eed87e96fc",
+          "name": "Rockwell Automation",
+          "url": "rockwellautomation.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "aca0973f-f6cb-4852-9776-facb8d67cd18",
+          "name": "Trufen",
+          "url": "https://www.indiamart.com/trufen",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "63ec4102-6a77-4f68-96b3-8e46604dee64",
+          "name": "HELUKABEL",
+          "url": "helukabel.cl",
+          "email": "enzo.grez@helukabel.cl",
+          "phone": "+ 569 5638 0414"
+        },
+        {
+          "id": "b30519cc-b182-45c3-a9e8-22890debeb74",
+          "name": "igus India",
+          "url": "www.igus.in",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "345d3219-9fc3-4f14-8707-3f6ef1ef68d1",
+          "name": "Orris Overseas Private Limited",
+          "url": "https://www.indiamart.com/orrisoverseas",
+          "email": null,
+          "phone": "08047671730"
+        },
+        {
+          "id": "e657d229-1145-45c8-9814-7bb12da13c15",
+          "name": "Amissiontech",
+          "url": "https://www.amissiontech.com/products-category/devicenet.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a6968e80-d986-4692-aa25-a6808d179833",
+          "name": "AIPU",
+          "url": "aipu-waton.com",
+          "email": "export@aipu-waton.com",
+          "phone": "+86-21-38134888"
+        },
+        {
+          "id": "75693dae-2914-4a16-a14f-916294711981",
+          "name": "Orris Overseas Private Limited",
+          "url": "https://www.indiamart.com/orrisoverseas",
+          "email": null,
+          "phone": "08047671730"
+        },
+        {
+          "id": "a73fdbad-d9b0-4404-af19-2fb8018bec42",
+          "name": "Wire & Cable India",
+          "url": "https://www.wirecable.in/top-cable-companies-in-india",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "662b3039-de45-47bd-afa0-dfcaf2283891",
+          "name": "Mega Link Chains India Ltd",
+          "url": "megalinkchains.com",
+          "email": "info@megalinkchains.com",
+          "phone": "+ 91 8100244446"
+        },
+        {
+          "id": "babd03f9-e8ce-47ce-a67c-225ff074484e",
+          "name": "Trufen",
+          "url": "https://www.indiamart.com/trufen",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c45adbb8-5bee-4d0b-a4ef-fefa1465118d",
+          "name": "Zhejiang Chatnow New Material Technology Co., Ltd.",
+          "url": "https://www.chatnow-cable.com/bus-cable/devicenet-cable",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a980afd5-141c-4fb8-8642-d95e256989b1",
+          "name": "Eland Cables",
+          "url": "elandcables.com",
+          "email": "sales@elandcables.com",
+          "phone": "020 7241 8787"
+        },
+        {
+          "id": "4aea9870-c866-4e44-a48d-4777d37d09d4",
+          "name": "HELUKABEL",
+          "url": "helukabel.com",
+          "email": "sales@helukabel.com",
+          "phone": "+1 847 930 5118"
+        },
+        {
+          "id": "cd16c837-991d-4a2b-b15d-9b46664bfe65",
+          "name": "TE Connectivity",
+          "url": "www.te.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c54a7a31-e705-4d7d-9d63-9cc3eacc0a07",
+          "name": "Mitool Equipment",
+          "url": "www.mitoolIndia.com",
+          "email": "response@mitoolequip.com",
+          "phone": "(+91) 8484978205 / (+91) 7028555104 / (+91) 9175559149"
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "4499c5c1-def9-41f6-898e-b7bac6184659",
+          "to_email": "sales@elandcables.com",
+          "seller_name": "Eland Cables",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:48.650802"
+        },
+        {
+          "id": "5cb5fa1c-e357-4ad3-b604-f0ee4f7d6bdf",
+          "to_email": "info@megalinkchains.com",
+          "seller_name": "Mega Link Chains India Ltd",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:51.952040"
+        },
+        {
+          "id": "33d2fe1e-e6a8-4513-854d-2eb4c3866381",
+          "to_email": "sales@helukabel.com",
+          "seller_name": "HELUKABEL",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:54.517588"
+        },
+        {
+          "id": "029a9f06-dd56-4269-8cb2-69ce6588eef3",
+          "to_email": "enzo.grez@helukabel.cl",
+          "seller_name": "HELUKABEL",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:57.562228"
+        },
+        {
+          "id": "1cde3f49-3691-4901-92ba-114b645cd335",
+          "to_email": "export@aipu-waton.com",
+          "seller_name": "AIPU",
+          "status": "draft",
+          "created_at": "2026-07-23T15:40:01.004083"
+        },
+        {
+          "id": "c6d1b12e-520c-4d4e-8f12-9b387907333d",
+          "to_email": "response@mitoolequip.com",
+          "seller_name": "Mitool Equipment",
+          "status": "draft",
+          "created_at": "2026-07-23T15:40:04.136711"
+        }
+      ],
+      "forms": []
+    },
+    "c31b4c2a-4f5a-4f43-a3ef-ef36d5347595": {
+      "id": "c31b4c2a-4f5a-4f43-a3ef-ef36d5347595",
+      "prompt": "VALVOLA DOSATRICE - 33VIM5020 DROPSA",
+      "status": "complete",
+      "created_at": "2026-07-23T15:29:09.034683",
+      "products": [
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020",
+          "url": "https://www.dropsa.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "This is the Original Equipment Manufacturer for the exact part number requested; procurement is via RFQ."
+        },
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020",
+          "url": "https://www.dropsa.com/contact",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "This is the authorized OEM branch in India, offering the exact part on request (RFQ)."
+        },
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020",
+          "url": "https://www.indiamart.com",
+          "price": "INR",
+          "matchScore": 75.0,
+          "matchReason": "A marketplace where multiple sellers can source the exact part on RFQ, but requires seller vetting."
+        },
+        {
+          "title": "DropsA System 33V Components",
+          "url": "https://www.dropsana.com",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "This is the official regional branch for North America and can supply the exact part."
+        },
+        {
+          "title": "DropsA System 33V Dosing Valves",
+          "url": "https://dropsa.com.br/produtos/",
+          "price": "INR",
+          "matchScore": 85.0,
+          "matchReason": "This is an official regional branch that can supply the exact part, though geographically distant."
+        },
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020 DROPSA",
+          "url": "https://www.dropsa.com/it/tipi-di-lubrificazione/lubrificazione-totale-a-perdere/valvole-dosatrici-linea-singola-33v",
+          "price": "INR",
+          "matchScore": 80.0,
+          "matchReason": "The product is listed on the manufacturer's page, but price and availability are not specified."
+        },
+        {
+          "title": "Valvole 33V-M10",
+          "url": "https://www.dropsa.com/it/33v/M10",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The product belongs to the correct series (Dropsa 33V), but the exact part number is not listed, and price and availability information is missing."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.dropsa.com/flex/cm/pages/ServeAttachment.php/L/EN/D/7%252F7%252Fc%252FD.8b0744aa82797ae09c3f/P/BLOB%3AID%3D1091/E/pdf?mode=download",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "Web page failed to load"
+        },
+        {
+          "title": "Valvole dosatrici ZV",
+          "url": "https://www.dropsa.com/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/2468",
+          "price": "Contact for price",
+          "matchScore": 70.0,
+          "matchReason": "The page describes the correct product family (Valvole dosatrici), but does not confirm the specific part number (33VIM5020), price, or availability."
+        },
+        {
+          "title": "Valvole Dosatrici Serie AG6",
+          "url": "https://www.dropsa.com/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/897",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The requested part number was not found; the page shows a related product series but lacks price and availability."
+        },
+        {
+          "title": "Solid Dosing Valves",
+          "url": "https://www.valfitengineers.com/solid-dosing-valves.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The page describes a similar product type (dosing valve) but does not mention the requested brand (Dropsa) or part number (33VIM5020)."
+        },
+        {
+          "title": "Dropsa 33V Injector, Part No. 33VIM5020",
+          "url": "https://www.dropsa.com/en/injectors-and-restrictors/v33-injector-series",
+          "price": "INR",
+          "matchScore": 85.0,
+          "matchReason": "The exact part number is listed on the manufacturer page, but price and availability are not specified."
+        },
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020 DROPSA",
+          "url": "https://www.dropsa.com/en/valves",
+          "price": "Contact for price",
+          "matchScore": 20.0,
+          "matchReason": "The page is from the manufacturer Dropsa and mentions the product category, but it does not list the specific part number, specs, price, or availability."
+        },
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020",
+          "url": "https://dropsa.com.ua/files/downloads/7175290%20WK%2021-01.pdf",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "Found an exact match for the product and part number, but price is not available."
+        },
+        {
+          "title": "Dropsa 33V-M10x1-1/8 0.2CC",
+          "url": "https://www.dropsa.com/en/33v/M10",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "The page lists a product with a very similar part number (33VM020 vs. 33VIM5020) and description (Dosing Valve), but price and availability are not mentioned."
+        },
+        {
+          "title": "RELIEF VALVE",
+          "url": "https://www.dropsa.com/en/valves/pressure-vent-valve/release-valves",
+          "price": "INR",
+          "matchScore": 10.0,
+          "matchReason": "The requested part number does not match the one on the page, and the product is a different type of valve."
+        },
+        {
+          "title": "Mixing valve",
+          "url": "https://www.dropsa.com/air-oil-and-mql/mixing-valve",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The requested brand was found, but the specific part number was not; a potentially related product is offered without price or availability."
+        },
+        {
+          "title": "VALVOLA DOSATRICE - 33VIM5020 DROPSA",
+          "url": "https://www.dropsavet.com/wp-content/uploads/2024/05/DropsaVET-Parts-catalog-V.51024.pdf",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "Error scraping the page"
+        },
+        {
+          "title": "Valvola dosatrice da 20 mm",
+          "url": "https://www.aerosol-valve.com/it/20mm-Metering-Valve-pl3532686.html",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The requested brand and part number are not on the page; this is a generic substitute with no price or detailed specifications."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "e13f96ca-fadc-4535-8cac-bdd567511da5",
+          "name": "DropsA S.p.A",
+          "url": "https://www.dropsa.com",
+          "email": "sales@dropsa.com",
+          "phone": null
+        },
+        {
+          "id": "047de3fd-9f66-4079-bce1-f50b7892f8e2",
+          "name": "DropsA India",
+          "url": "https://www.dropsa.com/contact",
+          "email": "sales@dropsa.com",
+          "phone": null
+        },
+        {
+          "id": "69a59cd4-d190-48d5-8d6a-f218dc9a4e9d",
+          "name": "IndiaMart",
+          "url": "https://www.indiamart.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d3b33d75-9671-4cf5-86c1-5b0be3303abf",
+          "name": "TradeIndia",
+          "url": "https://www.tradeindia.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "35a50327-490d-4d65-a7bf-cc610371c27d",
+          "name": "ExportersIndia",
+          "url": "https://www.exportersindia.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "dd145e23-6834-4309-8fce-a025441b6e0f",
+          "name": "RS Group",
+          "url": "https://www.rs-online.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "2547fc12-4d78-41a5-b1ec-922d541ec7b1",
+          "name": "DropsA North America",
+          "url": "https://www.dropsana.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4f7a7bab-01dd-4d60-97a6-978bcfec571c",
+          "name": "DropsA Brasil",
+          "url": "https://dropsa.com.br/produtos/",
+          "email": "vendas@dropsa.com.br",
+          "phone": "+55 11 5631-0007"
+        },
+        {
+          "id": "ab92f004-09b2-42ba-aa89-a2c7c98eee24",
+          "name": "DropsA UAE / Middle East Distributors",
+          "url": "https://www.dropsa.com/contact",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "27d03a94-af76-4c0e-a58a-49794b14dfc2",
+          "name": "DropsA China Distributors",
+          "url": "https://www.dropsa.com/contact",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d31c66d3-6881-4ba7-989e-1c43e7a55fc6",
+          "name": "Dropsa",
+          "url": "https://www.dropsa.com/it/tipi-di-lubrificazione/lubrificazione-totale-a-perdere/valvole-dosatrici-linea-singola-33v",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ba7bd44d-b4ff-43f3-8587-9cf5c737cbdc",
+          "name": "Dropsa",
+          "url": "www.dropsa.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "92d7e23a-95fe-4a30-9dd0-a8f3b0ee8a77",
+          "name": "Dropsa S.p.A.",
+          "url": "www.dropsa.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "edca4a46-551b-41c1-8cd3-313b4b3c75f4",
+          "name": "Normex Valves Pvt. Ltd.",
+          "url": "https://www.normexvalves.com/index.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d677f45b-e28e-4fb9-aeb9-2021c42674e7",
+          "name": "DropsA S.p.A.",
+          "url": "dropsa.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "23c368ae-fd53-4e62-a7e5-77f93e7f9f07",
+          "name": "DropsA S.p.A.",
+          "url": "www.dropsa.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "89b83832-cf9e-4728-b403-e6864c229f4e",
+          "name": "Spraytech Automation India Pvt. Ltd.",
+          "url": "https://www.spraytechvalves.com",
+          "email": "sales@spraytechautomation.com",
+          "phone": "+91 9987584555 | 9920830555 | 9920568555"
+        },
+        {
+          "id": "a26fffaf-2e2c-432a-96fe-be23410ef521",
+          "name": "MAHAVAS PRECISION CONTROLS Pvt. Ltd.",
+          "url": "https://www.precisioncontrolsindia.com/index.html",
+          "email": null,
+          "phone": "+91-94050 34183 / +91-98230 80746"
+        },
+        {
+          "id": "4999aed3-977e-4a77-9ed8-94416ed9d918",
+          "name": "Valfit Engineers",
+          "url": "www.valfitengineers.com",
+          "email": "valfitengineers@gmail.com",
+          "phone": "+91-9860562444 | +91-9860556401"
+        },
+        {
+          "id": "4dad766e-37e6-4379-addb-22b477af3f5b",
+          "name": "DROPSA SPICELUBE INDIA PVT. LTD.",
+          "url": "dropsa.com",
+          "email": "info.in@dropsa.com",
+          "phone": "+91 80 46805747"
+        },
+        {
+          "id": "078bfd89-aa17-4ffb-a05f-e817a0225a38",
+          "name": "Dropsa",
+          "url": "dropsa.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "568f4e0b-ffde-474b-83a9-8ea1c2f717c8",
+          "name": "RPR Oleodinamica S.r.l.",
+          "url": "www.oleodinamica-rpr.com",
+          "email": "info@oleodinamica-rpr.com",
+          "phone": "+39 051.62.58.113"
+        },
+        {
+          "id": "a97963b8-bd56-4911-b3e8-0abb2185b6c1",
+          "name": "DropsA S.p.A.",
+          "url": "dropsa.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "03e1b110-221c-48d2-b23a-7337e2ba00c1",
+          "name": "DropsA S.p.A.",
+          "url": "https://www.dropsa.com/en/valves/pressure-vent-valve/release-valves",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5e34f737-c0af-45ed-a456-d582c2407a66",
+          "name": "Sesto Valves Srl",
+          "url": "https://sestovalves.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "ae292a9f-921f-4d91-8244-cef66f617ea9",
+          "name": "valvez.net",
+          "url": "https://valvez.net/manufacturers/valves/dosing-valves/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f1e81447-011a-4a28-ad47-2d89f0006e0d",
+          "name": "MotionSource1",
+          "url": "https://motionsource1.com",
+          "email": null,
+          "phone": "888-963-6686"
+        },
+        {
+          "id": "8dfab860-d6a2-453b-9fdc-1ab0898bdaaa",
+          "name": "DropsA S.p.A.",
+          "url": "dropsa.com",
+          "email": null,
+          "phone": "+39 02 250 79 1"
+        },
+        {
+          "id": "4822695b-984d-4fac-bbd3-dafbbd8c5afd",
+          "name": "Dropsa",
+          "url": "dropsa.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b14f403d-6458-4653-9253-64ba94de0530",
+          "name": "FG Valvole",
+          "url": "https://www.fgvalvole.com",
+          "email": null,
+          "phone": "+390354541160"
+        },
+        {
+          "id": "55fd112b-8570-4dbb-b9ce-110f07ba641e",
+          "name": "chemeurope.com",
+          "url": "chemeurope.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b50ef7d0-f401-4130-854a-389f87cbe5b3",
+          "name": "Dropsa",
+          "url": "https://www.dropsa.com/en/find-distributor",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "baacc4ca-340f-4356-b516-44a9169b6760",
+          "name": "Dropsa S.p.A.",
+          "url": "https://www.dropsa.com/automatic-lubrication.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "431376ca-e70f-4ce0-88d0-1ba1b15a8be5",
+          "name": "Valvitalia",
+          "url": "https://www.valvitalia.com/en/gruppo/brand/valvitalia.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7a69ae6c-ae77-4963-a192-b176e8999e38",
+          "name": "NOVAL Valves and Services GmbH",
+          "url": "https://noval.de/en",
+          "email": null,
+          "phone": "+49-391-40-555-22"
+        },
+        {
+          "id": "29c08e14-f49f-4d43-9414-ab911bb16cd6",
+          "name": "DropsA S.p.A.",
+          "url": "https://www.dropsa.com/en/valves",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "fffe30d7-e75f-4ac8-9d6f-adf85ca4f6e0",
+          "name": "Dropsa",
+          "url": "www.dropsa.com",
+          "email": "sales@dropsa.com",
+          "phone": "+39 02-250791"
+        },
+        {
+          "id": "f8837c34-f44e-4352-9878-f60025c8c932",
+          "name": "Vimec Group Italia Srl",
+          "url": "https://www.vimecvalves.it",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f52863a5-fcd0-4dff-a678-e1fd4826f18f",
+          "name": "VIR Valvoindustria Ing. Rizzio S.p.A.",
+          "url": "vironline.com",
+          "email": "info@vironline.com",
+          "phone": "(+39) 0163 47891"
+        },
+        {
+          "id": "658b6e87-f7b7-40b8-8966-42f963445323",
+          "name": "VALVOLA Group",
+          "url": "https://valvolagroup.com.my",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d40575d4-8677-4f1a-9080-789bb74f16b9",
+          "name": "Dropsa S.p.A.",
+          "url": "https://www.dropsa.com/en",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "911644c1-5da8-432b-9bdb-7b18e4780144",
+          "name": "DropsA S.p.A.",
+          "url": "https://www.dropsa.com/en/33v/M10",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4c51eea7-2c36-42d3-ae51-78654f1a6ec8",
+          "name": "Mayur (Valves) System Private Limited",
+          "url": "https://mvsvalves.com/italy",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "9baf70f0-ab31-4a12-bfa9-15a7c626500b",
+          "name": "Hebei Jincheng information technology co. Ltd",
+          "url": "https://www.aerosol-valve.com/it/20mm-Metering-Valve-pl3532686.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "1c2e2a38-a38c-43da-9942-ba8215876dd2",
+          "name": "GSR VENTILTECHNIK GMBH & CO. KG",
+          "url": "https://www.gsrvalves.com",
+          "email": null,
+          "phone": null
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "1c066c65-8b54-4b64-8fa3-a800be3d0538",
+          "to_email": "sales@spraytechautomation.com",
+          "seller_name": "Spraytech Automation India Pvt. Ltd.",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:04.434884"
+        },
+        {
+          "id": "4cb44e07-31d3-436f-a197-fc885393d06a",
+          "to_email": "valfitengineers@gmail.com",
+          "seller_name": "Valfit Engineers",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:08.343975"
+        },
+        {
+          "id": "9885742c-18d2-4252-bbc9-eb7b6d3d8fde",
+          "to_email": "info.in@dropsa.com",
+          "seller_name": "DROPSA SPICELUBE INDIA PVT. LTD.",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:11.195248"
+        },
+        {
+          "id": "8dc055d5-b788-4a6c-9179-ce86e285e064",
+          "to_email": "info@oleodinamica-rpr.com",
+          "seller_name": "RPR Oleodinamica S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:14.610140"
+        },
+        {
+          "id": "8a275388-291b-4083-9dad-893c629cac6a",
+          "to_email": "sales@dropsa.com",
+          "seller_name": "Dropsa",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:18.010745"
+        },
+        {
+          "id": "a00cc445-5f3b-487a-9e9b-4e8c7abf6d2a",
+          "to_email": "info@vironline.com",
+          "seller_name": "VIR Valvoindustria Ing. Rizzio S.p.A.",
+          "status": "draft",
+          "created_at": "2026-07-23T15:39:23.926767"
+        }
+      ],
+      "forms": []
+    },
+    "e3485219-4eee-417b-b134-8e0cd3575dd5": {
+      "id": "e3485219-4eee-417b-b134-8e0cd3575dd5",
+      "prompt": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+      "status": "complete",
+      "created_at": "2026-07-23T14:18:32.205786",
+      "products": [
+        {
+          "title": "KAWEFLEX 6130 SK-PUR UL/CSA 4G2,5 (AWG14) - JZ, GREY RAL 7001",
+          "url": "https://shop.tkd-kabel.de/en/KAWEFLEX-6130-SK-PUR-UL-CSA-4G2-5-AWG14-JZ-GREY-RAL-7001/1504696",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "This is a substitute product from a different brand (KAWEFLEX, not NEXANS) but with similar core electrical and mechanical specifications, though the exact outer diameter is not specified."
+        },
+        {
+          "title": "Silicone Cable SiHF UL/CSA 4G2,5",
+          "url": "https://www.lemu.dk/en/product/silicone-cable-sihf-ul-csa-4g2-5-id-5732207383",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The product has the same conductor size but is from a different manufacturer, has a different jacket material (Silicone instead of PUR), and lacks key specifications like voltage rating and diameter, as well as price and availability."
+        },
+        {
+          "title": "Nexans LINEAX 4G2.5",
+          "url": "https://www.nexans.be/en/products/Energy-up-to-1kV/Rubber/Flexible-power-cables/H07RN-F-LI4998/product~10008949~.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The conductor size and voltage match, but this is a rubber (H07RN-F) cable, not the requested PUR cable, and the part number is different."
+        },
+        {
+          "title": "Nexans - H07RN-F 4G2.5 cut to length",
+          "url": "https://www.nexans.fr/en/products/Building/Industrial/Flexibles-cables/H07RN-F-4943/product~10056137~.html",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The product has the correct core count and gauge, but it is a different product line (H07RN-F vs. the requested PUR cable) with a non-matching part number and missing specifications."
+        },
+        {
+          "title": "Nexans CAT6 U/UTP Cable",
+          "url": "https://www.nexans.com.br/en/products/StructuredCablingSystem/Copper.LAN.Systems/Category.6/Essential34055.html",
+          "price": "INR",
+          "matchScore": 10.0,
+          "matchReason": "The page is from the correct manufacturer, but it features Category 6 data cables and does not contain the requested 1000V power cable (Ref. 13-EBU13G04P)."
+        },
+        {
+          "title": "Scraping failed",
+          "url": "https://www.tme.com/in/en/details/13-drs26p04p-v1/industrial-ethernet-cables/nexans",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The web page scraping failed, so no product information could be extracted."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "Could not scrape the page due to a timeout error."
+        },
+        {
+          "title": "Nexans H07RN-F TITANEX Flexible Cable",
+          "url": "https://www.nexans.fr/en/products/Building/Industrial/Flexibles-cables/TITANEX®---TITANEX®-H07RN-F.html",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The page shows a different product line (elastomer sheath) from the same brand; the required part number, price, and availability are missing."
+        },
+        {
+          "title": "Pur kabel H07 BQ-F (NGMH11YOE) 4G2,5",
+          "url": "https://shop.lemu.dk/da/produkt/pur-kabel-h07-bq-f-ngmh11yoe-4g2-5-afmaal-id-5732126846",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The product is a PUR 4G2.5 cable, but from a different manufacturer (Helukabel not Nexans), and lacks key technical specifications and commercial details."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+          "url": "https://www.europages.it/it/company/rm2m-20589975/products/enrouleur-de-cable-a-ressort-tambour-ouvert-cable-4g25-2628-m-35859758",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The page content is a human verification page, not a product page."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.emmebistore.com/cavi-elettrici-fg16or-fg16om-e-ftg18/cavo-fg16or16-4g25-mmq-guaina-grigia-con-giallo-verde-13374.html",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The webpage is a Cloudflare block page and does not contain any product information."
+        },
+        {
+          "title": "Multiflexkabel PUR-512 4G2,5 HF",
+          "url": "https://shop.lemu.dk/da/produkt/multiflexkabel-pur-512-4g2-5-hf-id-0434100288",
+          "price": "Contact for price",
+          "matchScore": 40.0,
+          "matchReason": "The product shares the '4G2,5' specification, but it is a different brand and part number, and is missing key technical specifications, price, and availability."
+        },
+        {
+          "title": "ÖLFLEX® SERVO FD 7TCE 4 G 2.5",
+          "url": "http://lappitalia.lappgroup.com/prodotti/catalogo/cavi-di-controllo-e-comando/impiego-in-catene-portacavi/applicazioni-servo-sistemi-di-movimentazione-approvato/oelflex-servo-fd-7tce.html",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "This is a substitute product with a TPE sheath (not PUR as requested) and a slightly different diameter; price and availability are not specified."
+        },
+        {
+          "title": "ÖLFLEX® SERVO 7TCE 4G2,5",
+          "url": "https://lappitalia.lappgroup.com/prodotti/catalogo/cavi-di-controllo-e-comando/applicazioni-servo/guaina-in-tpe-certificato/oelflex-servo-7tce.html",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The product is a substitute from a different manufacturer with different bending radius and sheath material."
+        },
+        {
+          "title": "ÖLFLEX VFD 2XL 4G2,5",
+          "url": "https://lappitalia.lappgroup.com/artno=700712?emcs0=178&emcs1=Prodotti%2FCatalogo%2FCavi+di+controllo+e+comando%2FApplicazioni+SERVO%2FGuaina+in+TPE%2C+Certificato%2F%C3%96LFLEX%C2%AE+SERVO+7TCE+%5B996822%5D&emcs2=PRO-356682&emcs3=PRO-302488",
+          "price": "EUR",
+          "matchScore": 40.0,
+          "matchReason": "This is a potential substitute from a different brand; while voltage and certifications match, the sheath material is TPE not PUR, the diameter is larger, and price is not available."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://nuovaelva.it/store/it/shop/brands/CAV/items/FROR164G25",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The provided text is an error message, not a valid product page."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR",
+          "url": "https://www.ebay.it/itm/124643434450",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The provided page text does not contain any parsable product information, it only contains CSS code."
+        },
+        {
+          "title": "CAVO ECOFLEX HEPR0,6 1KV 4G2,5MMQ",
+          "url": "https://www.si-parts.com/en/cables/61882-cavo-ecoflex-hepr06-1kv-4g25mmq.html",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The product is a cable with the same conductor size (4G2,5) and voltage (1kV), but the specific type, certifications, and reference number do not match the request."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.manomano.it/marca/nexans-776",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The web page failed to load, so no information could be extracted."
+        },
+        {
+          "title": "Nexans H07RN-F TITANEX 4G2.5",
+          "url": "https://www.nexans.nl/en/products/Flexible-cables/Industrial/TITANEX-95023.html",
+          "price": "Contact for price",
+          "matchScore": 40.0,
+          "matchReason": "Product matches brand, cores, and conductor size, but is a rubber cable, not PUR, and key specs like outer diameter and reference number do not match."
+        },
+        {
+          "title": "Cavo Glow Oil",
+          "url": "https://trycavo.com",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The user is looking for an industrial cable, but the webpage is for a cosmetic skincare oil."
+        },
+        {
+          "title": "ÖLFLEX CLASSIC 110 4G2,5",
+          "url": "https://industry-plaza.com/vde-registered-oil-resistant-pvc-control-p332336449.html",
+          "price": "INR",
+          "matchScore": 25.0,
+          "matchReason": "This is a substitute product with a different brand, voltage rating, and material."
+        },
+        {
+          "title": "4G2,5+2x1 Pirelli Cavi Cable SERVO-FD 755 CP MCS 0.6/1K Volt 4G2.5+2x1",
+          "url": "https://levante.europrocurement.com/p/pirelli-cavi-4g2-5-2x1/44099",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The product is a substitute from a different manufacturer and lacks price and availability information."
+        },
+        {
+          "title": "YSLY-JB/OB",
+          "url": "https://www.baldassaricavi.it/en/provenienza-prodotto/germany",
+          "price": "INR",
+          "matchScore": 10.0,
+          "matchReason": "The requested brand and product were not found on this page, which lists different products from a different manufacturer."
+        },
+        {
+          "title": "Nexans H07RN-F TITANEX 4G2,5 500m",
+          "url": "https://www.nexans.lv/lt/products/Specialty-LV-cables-and-flexible-cords/TITANEX-5023.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The product has the correct conductor configuration (4G2.5), but it is a rubber cable (H07RN-F) instead of the requested PUR, and the part number, dimensions, and some certifications do not match."
+        },
+        {
+          "title": "Nexans Cavo in Neoprene Titanex, Nero",
+          "url": "https://www.highlite.com/it/90204-titanex-neoprene-cable-black.html",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The product is from the correct brand (Nexans), but is a different type (Neoprene instead of PUR) and does not feature the requested specifications."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://www.trovaprezzi.it/prezzo_elettronica-elettricita_cavo_fg16or16.aspx",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "Error scraping page"
+        },
+        {
+          "title": "Cavo Multipolare FG7OR 4G2,5B",
+          "url": "https://www.vemaslift.it/cavi-piatti-e-conduttori-elettrici/cavo-multipolare-fg7or-4g25b.html",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The product is a substitute with different technical specifications, including voltage, diameter, and sheath material."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+          "url": "https://www.prysmian.com/sites/default/files/atoms/files/Draka_Elevator_EMEA_Catalog_2020_web_FINAL_2019_1015.pdf",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The provided URL could not be accessed, and no product information could be retrieved."
+        },
+        {
+          "title": "Nexans H07RN-F TITANEX 4G2,5 500m",
+          "url": "https://www.nexans.ee/lt/products/Specialty-LV-cables-and-flexible-cords/TITANEX-5023.html",
+          "price": "Contact for price",
+          "matchScore": 40.0,
+          "matchReason": "The product is a 4-core, 2.5mm² cable from the correct manufacturer, but it is a different product line with a rubber sheath instead of PUR, a lower voltage rating for mobile use, and a different outer diameter."
+        },
+        {
+          "title": "CAVO Candles",
+          "url": "https://shopcavo.com",
+          "price": "USD",
+          "matchScore": 0.0,
+          "matchReason": "The seller CAVO sells candles and lifestyle products, not the requested industrial cable."
+        },
+        {
+          "title": "KabelDirekt Banana Plugs - 5 Pairs Banana Plugs for Speakers up to 6mm², Flexible Connection for Hi-Fi Speakers, Amplifiers, Receivers, Stereo Systems, Screw-on, Gold",
+          "url": "https://www.amazon.it/-/en/KabelDirekt-Banana-Plugs-Connection-Screw/dp/B078PN5GR6",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The requested product is a specific cable from nexans, but the scraped page is for a completely different product (banana plugs)."
+        },
+        {
+          "title": "Lapp 0026171 ÖLFLEX CLASSIC FD 810 Control Cable 4 x 2.5 mm²",
+          "url": "https://www.amazon.it/-/en/Lapp-Protection-Conductor-Flexible-Connection/dp/B0CNH64VPS",
+          "price": "EUR",
+          "matchScore": 30.0,
+          "matchReason": "This is a potential substitute from a different brand (Lapp instead of Nexans) with a different material (PVC instead of PUR) and a lower voltage rating (500V instead of 1000V); price and availability are also missing."
+        },
+        {
+          "title": "Nexans H07RN-F TITANEX 4G2,5",
+          "url": "https://www.nexans.lt/lt/products/Specialty-LV-cables-and-flexible-cords/TITANEX-5023.html",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The product has the correct core configuration but is a rubber (H07RN-F) substitute, not the requested PUR cable, and key specs like part number and diameter do not match."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR",
+          "url": "https://www.elettronicaconduttori.com/prodotti/cavi-pe-pur-2",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The product is a similar type from a different manufacturer, but key specifications like outer diameter, voltage, and bending radius do not match the request, and price/availability are missing."
+        },
+        {
+          "title": "Control cable JZ602-CY 4G2,5 ul/csa",
+          "url": "https://www.lemu.dk/en/product/control-cable-jz602-cy-4g2-5-ul-csa-id-5734411915",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The product is a substitute with a lower voltage rating and from a different manufacturer."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "a101f127-6779-4d67-a04f-eff47a65bd59",
+          "name": "Nexans India",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "e258bbb7-d284-46d3-9801-21c66461ce17",
+          "name": "IndiaMART",
+          "url": "www.indiamart.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5f1aae3f-4503-4bdf-a0d7-760684531fd1",
+          "name": "TradeIndia",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f158e672-376b-4f7b-b976-cd08f3e3af92",
+          "name": "ExportersIndia",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5951c27b-ffb9-4326-99d2-99dc99b13926",
+          "name": "Alibaba",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0d2814f8-2fcd-4c4d-9017-208ea26979c1",
+          "name": "Made-in-China",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f8f2c656-f6d7-4215-b2db-8328fded2a99",
+          "name": "GlobalSources",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c2742b84-3773-4e52-87d7-c801ce981a05",
+          "name": "Nexans Colombia",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f9f10b06-5a23-442c-a4a4-27eedcf7c24f",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "23acfd18-cd1c-4fbb-9f46-de473b1ebdfa",
+          "name": "Nexans Colombia",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8b9a852e-fd19-428b-ac17-99454c1ef108",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7955908e-5424-451b-ad70-73cfdea9f262",
+          "name": "Nexans",
+          "url": "https://www.linkedin.com/company/nexans",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "6f797462-8544-4c38-8910-0013361b13e5",
+          "name": "E-Tech Components",
+          "url": "https://etechcomponents.com/brands/nexans",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "2b6899fa-ab2f-4b64-8a1b-31cf947cf0f3",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a3b38cdd-d96d-434b-a21a-dabf957b93a7",
+          "name": "Arrow Electronics, Inc.",
+          "url": "arrow.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "cf7440c0-5174-423f-8a7c-485e1ba1d81a",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "205b5db3-4b58-43f0-a9c0-87790bf2859e",
+          "name": "Jobarco",
+          "url": "https://shop.tkd-kabel.de/en/KAWEFLEX-6130-SK-PUR-UL-CSA-4G2-5-AWG14-JZ-GREY-RAL-7001/1504696",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "db99e0b2-85ff-4276-970b-b83c44fc568d",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c5df72f4-ef11-4ec1-9fd1-8225d3956a20",
+          "name": "Nexan Cables",
+          "url": "https://m.indiamart.com/nexan-cables",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d88470c4-9eb3-4751-9a2a-0c8e885a40e7",
+          "name": "Lemvigh-Müller",
+          "url": "https://shop.lemu.dk/da/produkt/pur-kabel-h07-bq-f-ngmh11yoe-4g2-5-afmaal-id-5732126846",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8f71f6d9-6154-4721-9339-6281a6eb4056",
+          "name": "Transfer Multisort Elektronik",
+          "url": "www.tme.eu",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "905a5852-d258-42bb-819e-bb18743b9235",
+          "name": "scraper-api.decodo.com",
+          "url": "https://nuovaelva.it/store/it/shop/brands/CAV/items/FROR164G25",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "01faa500-d425-4836-93b6-d39cfd4628a2",
+          "name": "KabelDirekt",
+          "url": "Amazon.it",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "77c25741-5741-4c4b-bd21-c931ec08ba8e",
+          "name": "Amazon.it",
+          "url": "Amazon.it",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c6ae0429-ca49-4030-97af-5f1bbec738c6",
+          "name": "General Cavi S.p.A.",
+          "url": "https://www.generalcavi.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "bde179f5-8183-4c81-b932-86d5d558290c",
+          "name": "Cleveland Cable Trading FZCO",
+          "url": "https://www.clevelandcable.ae",
+          "email": "[email protected]",
+          "phone": "+971 48806185"
+        },
+        {
+          "id": "b94f421c-d3f4-4c64-8fb1-cf5679c035ec",
+          "name": "Qorvo",
+          "url": "qorvo.com",
+          "email": "privacy@qorvo.com",
+          "phone": "+1.336.664.1233"
+        },
+        {
+          "id": "85edd666-1127-4d9c-84a0-54eb797bbaa8",
+          "name": "Nexans South East Asia",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "9d837f6d-1f8b-43dc-afac-2683e04112f3",
+          "name": "Nexan Cables",
+          "url": "https://www.indiamart.com/nexan-cables",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8812e36d-c951-4753-8a36-3a6a6c9d4466",
+          "name": "HELUKABEL DANMARK ApS",
+          "url": "https://www.lemu.dk/en/product/silicone-cable-sihf-ul-csa-4g2-5-id-5732207383",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0b9c4170-3aa8-4ede-a8df-03f7846cedd3",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "690746c8-f0dc-4e4d-8d6b-ff04eaad8259",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b3842ed3-a940-4c3b-8ee5-c7cd9137f893",
+          "name": "emmebistore.com",
+          "url": "emmebistore.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "3d1c1c37-b640-4a0e-a2c0-9e0784c7ad7f",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "ea108e05-e29b-4736-b672-886e7ce16643",
+          "name": "LAPP FRANCE",
+          "url": "industry-plaza.com",
+          "email": null,
+          "phone": "+33 (0) 1 79 06 79 00"
+        },
+        {
+          "id": "9418fc87-29b9-41e1-85ef-cfdd5417e68d",
+          "name": "UNITEC D High-Tech-Industrieprodukte-Vertriebs GmbH",
+          "url": "europrocurement.com",
+          "email": "info@unitecd.com",
+          "phone": "+49 (0)821 247960"
+        },
+        {
+          "id": "4e97ddfe-f01a-4852-8231-6e90bed752f0",
+          "name": "Bruno Baldassari & Fratelli Spa",
+          "url": "https://www.baldassaricavi.it/en/provenienza-prodotto/germany",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "6ba80c09-1f1e-4680-b610-f0ce40d65ea6",
+          "name": "Red Cavi S.r.l.",
+          "url": "redcavi.it",
+          "email": "commerciale@redcavi.it",
+          "phone": "(+39) 02.250.25.76 / 02.250.09.23"
+        },
+        {
+          "id": "24d0dd1a-c086-43f5-b650-3cd3f1100b42",
+          "name": "Not available",
+          "url": "Not available",
+          "email": "Not available",
+          "phone": "Not available"
+        },
+        {
+          "id": "44cd7883-a803-4a83-a0bf-2bb740b84a74",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "20999ee3-41fb-4d06-b261-60daa5a1545b",
+          "name": "element14 India",
+          "url": "https://in.element14.com/b/nexans",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "3751bf3e-f3b9-4f55-abea-f318c37b44b3",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d4cc4be1-3ccd-40e5-ac78-5df7c4297e0e",
+          "name": "Nexans",
+          "url": "https://www.nexans.fr/en/products/Building/Industrial/Flexibles-cables/TITANEX®---TITANEX®-H07RN-F.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c97f7059-ce4c-460d-a649-5f33a7816923",
+          "name": "Lemvigh-Müller",
+          "url": "https://www.lemu.dk",
+          "email": "kundeservice@lemu.dk",
+          "phone": "+4536955101"
+        },
+        {
+          "id": "bad51508-2906-4307-851d-f2f85f2ed156",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "3f6b810a-a571-4521-9686-04555d40df3c",
+          "name": "Scraper API",
+          "url": "scraper-api.decodo.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "93e223ec-8714-4b37-8ded-308129e5339c",
+          "name": "Vemaslift",
+          "url": "https://www.vemaslift.it/cavi-piatti-e-conduttori-elettrici/cavo-multipolare-fg7or-4g25b.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ed2340e9-fda7-45fa-82e7-03a21e9d41cf",
+          "name": "Silver Waves",
+          "url": "https://silverwavesuae.com/products",
+          "email": "sales@silverwaves.ae",
+          "phone": "(971) 024456339, +971 054195561, +971 02 2465628"
+        },
+        {
+          "id": "2a241a7d-c124-42a6-aeae-c2fd0cb3f186",
+          "name": "CIMCO Trading Co. LLC.",
+          "url": "cimcotrading.com",
+          "email": "sales@cimcotrading.com",
+          "phone": "+(971)-6-5673013"
+        },
+        {
+          "id": "7cbe4e19-a233-42f8-a5c3-55ce81a7112a",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f6c1ecbe-b74f-4800-95cb-f068066ed573",
+          "name": "X-ON",
+          "url": "https://www.xonelec.com/manufacturer/nexans/products",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5f62b55f-509d-4360-86ae-c46b285cf969",
+          "name": "Nexans",
+          "url": "https://www.nexans.com/group/locations",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a18d2475-a7c8-4c55-a2ae-4e2d27aa18c3",
+          "name": "Electric Way",
+          "url": "https://electricway.sa/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4923c6f3-b7aa-43f4-b0af-b02ba5928d04",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "35ad2fdd-9804-41f3-9b71-982131e264c0",
+          "name": "scraper-api.decodo.com",
+          "url": "https://www.tme.eu/en/details/13-ebu13g04p/cables-for-power-chains-shielded/nexans",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d2162598-fcef-4589-bed4-45a6317caf30",
+          "name": "N/A",
+          "url": "https://www.europages.it/it/company/rm2m-20589975/products/enrouleur-de-cable-a-ressort-tambour-ouvert-cable-4g25-2628-m-35859758",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "805045ae-40a7-4369-92c2-e3bbb16ae127",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "9990f9ed-b2c7-4aa4-808f-7e71ab0d6325",
+          "name": "Si-Parts S.r.l.",
+          "url": "www.si-parts.com",
+          "email": "info@si-parts.com",
+          "phone": "+39 030 23 30 088"
+        },
+        {
+          "id": "40e5a359-5acc-491f-91d7-bcde5ff4e43e",
+          "name": "N/A",
+          "url": "https://www.aristoncavi.com/wp-content/uploads/2019/02/ARISTONCAVI_catalogo-acqua_2016_imps_bassa-ris-1.pdf",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "69ba9e6b-3e13-42d2-91e5-5e3ed7b85a7d",
+          "name": "Specialcavi Baldassari Srl",
+          "url": "specialcavi.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "8a363548-9245-4694-96e8-510b82f540b9",
+          "name": "CAVO Egypt",
+          "url": "cavoegypt.com",
+          "email": "Marketing@cavoegypt.com",
+          "phone": "+2 01019138652"
+        },
+        {
+          "id": "c1e4ca43-2e51-4ecb-a0d8-6e198f42bff4",
+          "name": "Nexans",
+          "url": "https://www.nexans.nl/en/products/Flexible-cables/Industrial/TITANEX-95023.html",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "7698a8d8-059c-4fe9-8e51-4c813afd94a6",
+          "name": "Cavo",
+          "url": "https://trycavo.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d89309b5-0352-4f92-a5aa-2bc0bb2eaa77",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4797764d-b11e-4418-ac02-8d901b75a9c9",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "fff34d11-1b5f-4ea7-8e07-7de0bc1871cd",
+          "name": "Highlite",
+          "url": "https://www.highlite.com/it/90204-titanex-neoprene-cable-black.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "313ff624-e993-4b75-948a-4aee96843316",
+          "name": "Unknown",
+          "url": "Unknown",
+          "email": "Unknown",
+          "phone": "Unknown"
+        },
+        {
+          "id": "8a2db7c6-4d00-46a4-aa45-4b32fa025ad8",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ff723782-bb34-482e-9e06-3b6436480ba5",
+          "name": "Elettronica Conduttori",
+          "url": "https://www.elettronicaconduttori.com/prodotti/cavi-pe-pur-2",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7d12c817-7196-49d7-bc0a-1c9c265e02fb",
+          "name": "HELUKABEL DANMARK ApS",
+          "url": "https://www.lemu.dk/en/product/control-cable-jz602-cy-4g2-5-ul-csa-id-5734411915",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5065597e-12cd-4bed-b335-19c83e5c8201",
+          "name": "CAVO",
+          "url": "https://shopcavo.com",
+          "email": null,
+          "phone": null
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "71cd5df0-302d-4aed-aed7-b9534ed7a547",
+          "to_email": "kundeservice@lemu.dk",
+          "seller_name": "Lemvigh-Müller",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:28.934734"
+        },
+        {
+          "id": "5d37847a-a718-46d6-a094-7a93d562cf1d",
+          "to_email": "info@si-parts.com",
+          "seller_name": "Si-Parts S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:30.942613"
+        },
+        {
+          "id": "2daa2753-93f0-45f7-b200-13602d74bea0",
+          "to_email": "info@unitecd.com",
+          "seller_name": "UNITEC D High-Tech-Industrieprodukte-Vertriebs GmbH",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:33.343191"
+        },
+        {
+          "id": "1c4227b2-5190-47f5-83f3-35f99df3b320",
+          "to_email": "commerciale@redcavi.it",
+          "seller_name": "Red Cavi S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:36.478357"
+        },
+        {
+          "id": "538f51a9-3eff-4279-8c2e-c148edc5688f",
+          "to_email": "sales@silverwaves.ae",
+          "seller_name": "Silver Waves",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:38.771658"
+        },
+        {
+          "id": "0b9d069e-ae30-41e0-b953-e926a2e7caa1",
+          "to_email": "[email protected]",
+          "seller_name": "Cleveland Cable Trading FZCO",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:41.073117"
+        },
+        {
+          "id": "28a7911e-5039-4803-b825-4365768e2f27",
+          "to_email": "Marketing@cavoegypt.com",
+          "seller_name": "CAVO Egypt",
+          "status": "draft",
+          "created_at": "2026-07-23T14:28:44.146619"
+        },
+        {
+          "id": "2326d4c8-ac12-4bbb-8305-fb1c15564c71",
+          "to_email": "Not available",
+          "seller_name": "Not available",
+          "status": "draft",
+          "created_at": "2026-07-23T14:29:02.059756"
+        },
+        {
+          "id": "5fdb48f7-e434-43d9-8117-00c28228fe5e",
+          "to_email": "sales@cimcotrading.com",
+          "seller_name": "CIMCO Trading Co. LLC.",
+          "status": "draft",
+          "created_at": "2026-07-23T14:29:05.738015"
+        },
+        {
+          "id": "7735ebee-7906-4eea-8ec1-2a2b07483887",
+          "to_email": "privacy@qorvo.com",
+          "seller_name": "Qorvo",
+          "status": "draft",
+          "created_at": "2026-07-23T14:29:10.885681"
+        },
+        {
+          "id": "27b77385-135d-4460-aecb-8fc0dc40d07d",
+          "to_email": "Unknown",
+          "seller_name": "Unknown",
+          "status": "draft",
+          "created_at": "2026-07-23T14:29:15.037044"
+        }
+      ],
+      "forms": [
+        {
+          "id": "71839efc-29d9-4c80-b274-6068c9ea8566",
+          "url": "https://www.nexans.com/contact-us",
+          "status": "skipped"
+        },
+        {
+          "id": "c98479fb-c345-4a3b-9bb1-6ef07be8dec5",
+          "url": "https://www.nexans.se/en/products/Building-cables.html",
+          "status": "skipped"
+        },
+        {
+          "id": "e25aa08e-55f9-4109-bcf3-febc928759ad",
+          "url": "https://www.nexans.us/en/company.html",
+          "status": "skipped"
+        },
+        {
+          "id": "b2f2a9f9-124b-43ef-83a2-88622fc2d637",
+          "url": "https://www.nexans.us/en/Product-Datasheets.html",
+          "status": "skipped"
+        },
+        {
+          "id": "91aad10e-0e29-4f8f-8c40-9b838b268038",
+          "url": "https://www.nexans.it/en/products/Transportation.html",
+          "status": "skipped"
+        }
+      ]
+    },
+    "f01361f9-45fa-4d02-aaf8-846b964488fd": {
+      "id": "f01361f9-45fa-4d02-aaf8-846b964488fd",
+      "prompt": "RAIL 15x140 (10/2x60/10) - Mounting from above - Plastic mounting hole plugs - RIF. BOSCH-REXROTH: 1605-103-31 L= 140",
+      "status": "complete",
+      "created_at": "2026-07-23T14:17:41.861759",
+      "products": [
+        {
+          "title": "Bosch Rexroth rail 1605-103-31 L=140",
+          "url": "boschrexroth.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "This is an exact part number match available from the OEM's US spare parts division."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "boschrexroth.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "This is an exact part number match available directly from the OEM subsidiary in India."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "in.rs-online.com",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "The part is likely available via special order from a major authorized distributor."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "indiamart.com",
+          "price": "INR",
+          "matchScore": 75.0,
+          "matchReason": "The part is listed by multiple vendors, but authenticity must be verified on the marketplace."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "tradeindia.com",
+          "price": "INR",
+          "matchScore": 75.0,
+          "matchReason": "Sellers can source the exact part number, but verification is required on the marketplace."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "boschrexroth.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "This is a direct supply source for the exact part from the OEM headquarters in Germany."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "boschrexroth.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "This is an exact part number match available from the OEM subsidiary in Italy."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "boschrexroth.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "The exact part can be ordered from the official OEM subsidiary in the UK."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "uk.rs-online.com",
+          "price": "INR",
+          "matchScore": 90.0,
+          "matchReason": "A major distributor that can supply non-catalog parts like this one on inquiry."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "boschrexroth.com",
+          "price": "INR",
+          "matchScore": 100.0,
+          "matchReason": "The OEM's regional office can supply the exact part for the Gulf region."
+        },
+        {
+          "title": "Bosch Rexroth rail 1605-103-31",
+          "url": "1688.com",
+          "price": "INR",
+          "matchScore": 65.0,
+          "matchReason": "The part is listed, but authenticity and 'original' status require careful verification."
+        },
+        {
+          "title": "Bosch Rexroth Linear Guide Rail",
+          "url": "https://www.kapoorbearing.com/products/category/rexroth-linear-guide/1",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The seller is a distributor for the requested brand, but the specific part number is not listed, and price and availability are missing."
+        },
+        {
+          "title": "Ball guide rail, carbon steel",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-carbon-steel-r160510431",
+          "price": "106.68 USD",
+          "matchScore": 90.0,
+          "matchReason": "The product matches all specified dimensions and features, but the part number is a very close substitute (R160510431) for the requested one (1605-103-31)."
+        },
+        {
+          "title": "Ball guide rail, carbon steel",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-carbon-steel-r160510331",
+          "price": "Contact for price",
+          "matchScore": 40.0,
+          "matchReason": "The product part number matches, but the page does not contain price, availability or other specifications for confirmation."
+        },
+        {
+          "title": "Bosch Rexroth R1605 Series, R987261853, Linear Guide Rail 25 mm width 1240 mm Length",
+          "url": "https://in.rsdelivers.com/product/bosch-rexroth/r987261853/bosch-rexroth-r1605-series-r987261853-linear-guide/0409517",
+          "price": "74654.07 INR",
+          "matchScore": 20.0,
+          "matchReason": "The product is from the correct brand and series, but the part number and dimensions do not match the request."
+        },
+        {
+          "title": "Linear Guide Rail - Profiled, Ball Guide Rail",
+          "url": "https://us.misumi-ec.com/vona2/detail/221303469561",
+          "price": "USD",
+          "matchScore": 40.0,
+          "matchReason": "The page is for a Bosch Rexroth linear guide rail, but the specific part number is not available, and the price is missing."
+        },
+        {
+          "title": "RAIL 15x140 (10/2x60/10)",
+          "url": "https://www.boschrexroth.com/en/pl/p/ball-guide-rail-carbon-steel-r160510331",
+          "price": "USD",
+          "matchScore": 10.0,
+          "matchReason": "The provided text does not contain any product information, price or seller details."
+        },
+        {
+          "title": "Rexroth Linear Runner Block",
+          "url": "https://www.indiamart.com/proddetail/rexroth-linear-runner-block-2857632259948.html",
+          "price": "4500.0 INR",
+          "matchScore": 20.0,
+          "matchReason": "The product is a runner block, not the requested rail, and the part number does not match."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-carbon-steel-r160530331",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The provided page text indicates a scraping error, so no information could be extracted."
+        },
+        {
+          "title": "Rexroth SNS Size 15 Ball Rail Cut-to-Length Precision Class H",
+          "url": "https://www.cmafh.com/details/12265-1794894/Rexroth+SNS+Size+15+Ball+Rail+Cut_to_Length+Precision_Class_H/R1605+103+31-2020+MM.aspx",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The product has a matching part number but is listed with a different length; however, it is a cut-to-length product and the price/availability are not listed."
+        },
+        {
+          "title": "Bosch Rexroth R1605 Series, Linear Guide Rail 20 mm width 400 mm Length, R987261842",
+          "url": "https://www.industrybuying.com/linear-guide-bosch-rexroth-MOT.LIN.234973072",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The product is the correct brand (Bosch Rexroth) and product type (Linear Guide Rail), but the part number, width, and length do not match the user's request."
+        },
+        {
+          "title": "Ball Guide Rail, carbon steel",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-carbon-steel-r205510331",
+          "price": "USD",
+          "matchScore": 30.0,
+          "matchReason": "The product is a guide rail from the correct brand, but the part number does not match the user's request and no price or availability is listed."
+        },
+        {
+          "title": "Bosch-Rexroth KSA-015-SNS-H R160510331 Ball Guide Rail",
+          "url": "https://www.industrialautomationparts.com/products/r160510331-bosch-rexroth-linear-rail-for-ball-runner-block",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The product part number matches the request, but the length is listed as 1000mm instead of the required 140mm, and the item is out of stock."
+        },
+        {
+          "title": "RAIL 15x140 (10/2x60/10) - RIF. BOSCH-REXROTH: 1605-103-31",
+          "url": "https://buyrexroth.com/category/bosch-rexroth/linear-motion",
+          "price": "Contact for price",
+          "matchScore": 10.0,
+          "matchReason": "The seller is an official Bosch Rexroth distributor, but the specific product part number was not found on the webpage."
+        },
+        {
+          "title": "Bosch Rexroth Roller Rail Systems",
+          "url": "https://www.boschrexroth.com/en/us/products/industrial-solutions/linear-motion-technology/roller-rail-systems",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The page describes the correct product family, but it does not mention the specific part number and lacks all purchasing information."
+        },
+        {
+          "title": "Dishwasher",
+          "url": "https://www.bosch-home.com/us/en/category/dishwashers",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The scanned page is for Bosch dishwashers, not the requested industrial rail."
+        },
+        {
+          "title": "Bosch Rexroth R1605 Series, R987261859, Linear Guide Rail 30 mm width 760 mm Length",
+          "url": "https://sg.rs-online.com/web/p/linear-guide-rails/0409523",
+          "price": "Contact for price",
+          "matchScore": 20.0,
+          "matchReason": "The product is from the correct brand (Bosch Rexroth) and series (R1605), but the dimensions are a mismatch (30x760mm vs 15x140mm requested)."
+        },
+        {
+          "title": "RAIL 15x140 (10/2x60/10) - Mounting from above - Plastic mounting hole plugs - RIF. BOSCH-REXROTH: 1605-103-31 L= 140",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-resist-nrii-r204510331",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "Error scraping with Decodo, the page timed out so no information could be retrieved."
+        },
+        {
+          "title": "Bosch Rexroth 1605-263-31 Linear Rail",
+          "url": "https://www.ktb-europe.com/en/products/rail-guides-linear-rail-bosch-rexroth-1605-263-31",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The product is a linear rail from the correct manufacturer, but the part number and length do not match the user's request."
+        },
+        {
+          "title": "1605-803-31+2000 Bosch-Rexroth",
+          "url": "https://www.247industries.com/s/en/bearings/1605-803-31-2000-bosch-rexroth/699142",
+          "price": "EUR",
+          "matchScore": 20.0,
+          "matchReason": "The part number is similar but not an exact match, the length is significantly different, and the item is out of stock."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-carbon-steel-r160520331",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The provided page text is a generic template and does not contain any specific product details, price, or availability."
+        },
+        {
+          "title": "REXROTH Ball rail Size 15",
+          "url": "https://www.sp-spareparts.com/en/p/r160510331-bosch-rexroth",
+          "price": "281.42 USD",
+          "matchScore": 95.0,
+          "matchReason": "The product is an exact part number match from the requested brand, but is not immediately available from stock."
+        },
+        {
+          "title": "Bosch Rexroth R160570331 guide rail KSA-030-SNS-H-MA-AK",
+          "url": "https://www.ktb-europe.com/en/products/linear-guides-guide-rail-bosch-rexroth-r160570331",
+          "price": "INR",
+          "matchScore": 20.0,
+          "matchReason": "The product is from the correct brand, but the part number is different and key specifications like size do not match the user's request."
+        },
+        {
+          "title": "RAIL 15x140",
+          "url": "https://www.cmafh.com/WebsiteCatalog/Data%20Sheets/BRL-LT%20CAM%20ROLLER/Rexroth%20Cam%20Roller%20Guides%20RE_82_101.pdf",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The provided page text is an error message, so no product or seller information could be extracted."
+        },
+        {
+          "title": "Unknown Product",
+          "url": "https://store.boschrexroth.com/en/us/p/ball-guide-rail-carbon-steel-r160570431",
+          "price": "Contact for price",
+          "matchScore": 5.0,
+          "matchReason": "The provided page text is incomplete and lacks any specific product details to confirm a match."
+        },
+        {
+          "title": "Rexroth Linear Guide",
+          "url": "https://www.pslinear.com/rexroth-linear-guide.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "The seller offers Rexroth linear guides, but the specific part number is not mentioned, and price and availability are missing."
+        },
+        {
+          "title": "R1605-103-31 /1438, 16-42 Bosch Rexroth",
+          "url": "https://www.albeco.com.pl/en/product/1HK9A/rail-operating-temp-0-80degc-r1605-103-31-1438-16-42-bosch-rexroth.html",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The product part number is an exact match, but the listed length (0mm) does not match the requested length (140mm) and no price is available."
+        },
+        {
+          "title": "RAIL 15x140 (10/2x60/10) - RIF. BOSCH-REXROTH: 1605-103-31 L= 140",
+          "url": "https://buyrexroth.com/category/bosch-rexroth/linear-motion/ball-rail-systems/93?q=&min=100&max=300",
+          "price": "USD",
+          "matchScore": 20.0,
+          "matchReason": "The seller is an official Bosch Rexroth distributor, but the specific part number was not found on the page."
+        },
+        {
+          "title": "Bosch Rexroth Guide rail. R 1605 103 31 L170mm",
+          "url": "https://famaga.co.za/index.php/catalog/bosch-rexroth/id5942393_r-1605-103-31-l170mm",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The part number is correct, but the rail length is 170mm instead of the required 140mm."
+        },
+        {
+          "title": "Rexroth Linear Runner Block",
+          "url": "https://m.indiamart.com/proddetail/rexroth-linear-runner-block-2857632259948.html",
+          "price": "4500.0 INR",
+          "matchScore": 30.0,
+          "matchReason": "The page lists runner blocks, not the requested rail, and the part number does not match."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "11ccbf1e-84ae-4b48-a00d-cf32d3f212dc",
+          "name": "Bosch Rexroth Corp. USA",
+          "url": "boschrexroth.com",
+          "email": "info@boschrexroth-us.com",
+          "phone": "1-800-REXROTH"
+        },
+        {
+          "id": "62dcfe1b-dc7e-424a-b062-323625bd339a",
+          "name": "Bosch Rexroth India Pvt. Ltd.",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7adeef64-7888-4fcd-8365-0bf89914f3be",
+          "name": "RS Components India (RS India)",
+          "url": "in.rs-online.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "64eb881d-8520-4599-a84e-43b97054d8bb",
+          "name": "Motion Drives & Controls / similar Rexroth integrators",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "23f3f009-41c8-4c76-9c83-738210cd8863",
+          "name": "IndiaMART",
+          "url": "indiamart.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "cbd335a2-8a3e-4490-8eab-63a9b1490258",
+          "name": "TradeIndia",
+          "url": "tradeindia.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b2fa438c-6b80-4425-8af4-7f8eda2b5c01",
+          "name": "ExportersIndia",
+          "url": "exportersindia.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f5c7e852-d341-4e18-8a68-80688758db91",
+          "name": "Bosch Rexroth AG",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "2f5ff91e-d1ce-448c-a0a1-c741d178b061",
+          "name": "Schaefer / similar German industrial distributors",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "cad4fa68-3e94-4e57-bd2c-f924427a4b6b",
+          "name": "Bosch Rexroth S.p.A.",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "229f5051-ffcc-462f-abe1-6481ed50836c",
+          "name": "Bosch Rexroth Ltd. (UK)",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0cdd4ad7-eea8-4a3d-8722-03550f0ff106",
+          "name": "RS Components UK",
+          "url": "uk.rs-online.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a3202264-af4a-429e-9b34-86ebdd41d780",
+          "name": "Bosch Rexroth Middle East",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f0c5219f-d2a1-4cd6-966f-7d81585f3895",
+          "name": "Bosch Rexroth Canada",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8d1f9a40-26b0-4aae-829d-e001f2f4206c",
+          "name": "Bosch Rexroth China",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "01a13947-6f0a-4746-bd3f-53a571822558",
+          "name": "Chinese Industrial B2B Platforms",
+          "url": "1688.com, made-in-china.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ec314656-4752-4909-b01f-d1c30ea1c2bf",
+          "name": "Taiwantrade",
+          "url": "taiwantrade.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7b9ec524-7221-4f41-8958-bc00bc488094",
+          "name": "Bosch Rexroth Benelux",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "567dba81-39ec-4376-a50a-14a983783925",
+          "name": "Bosch Rexroth Spain / Portugal",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d9444f47-0a4e-4839-bab4-ad47121ddae4",
+          "name": "Global Rexroth Distributor Network",
+          "url": "boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5dc6a667-1c5d-4f4e-a50b-9152d0009bad",
+          "name": "Kapoor Bearing House",
+          "url": "https://www.rexroth-kbh.com/newsupdate",
+          "email": null,
+          "phone": "+91-9810041415"
+        },
+        {
+          "id": "d48aa66d-44e2-46d6-8659-8a3daabbbba1",
+          "name": "Kapoor Bearing House",
+          "url": "https://www.kapoorbearing.com",
+          "email": "kapoorbearing@gmail.com",
+          "phone": "08048038980"
+        },
+        {
+          "id": "769bcf8a-bca1-4f61-b408-7bc3f15ee8f0",
+          "name": "Bosch Rexroth Corporation",
+          "url": "https://store.boschrexroth.com/en/us/",
+          "email": "info@boschrexroth-us.com",
+          "phone": "+1 (800) 739-7684"
+        },
+        {
+          "id": "0c1173be-7e5e-4a1a-9bdc-b099852a9df2",
+          "name": "VARDHMAN ENGINEERS",
+          "url": "https://vardhmanengineers.com/rexroth-bearing-dealer-in",
+          "email": null,
+          "phone": "+91-9819824531 / 9892432411"
+        },
+        {
+          "id": "f57c2f93-01f9-4069-b505-5b770846c457",
+          "name": "Bosch Rexroth",
+          "url": "store.boschrexroth.com/en/us/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "25d982e1-c4d8-430f-9280-3e4343901aa5",
+          "name": "RS Components & Controls (I) Ltd",
+          "url": "https://in.rsdelivers.com/product/bosch-rexroth/r987261853/bosch-rexroth-r1605-series-r987261853-linear-guide/0409517",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0b8a2c71-eecc-4f5c-a782-54fb3ef1ba5a",
+          "name": "Multitech India",
+          "url": "https://www.multitechindia.co.in",
+          "email": null,
+          "phone": "+91-8920689377"
+        },
+        {
+          "id": "c0be538d-588c-45c3-b441-2166e64888ba",
+          "name": "BSH Hausgeräte GmbH",
+          "url": "https://www.bosch-home.com/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "bde2066d-7d37-4593-8036-f9e446016b8b",
+          "name": "Bosch Home Comfort",
+          "url": "https://www.bosch-homecomfort.com/us/en/residential/home",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "e16c05ec-62e8-41ea-9074-f73c883de211",
+          "name": "S.P. S.r.l.",
+          "url": "www.sp-spareparts.com",
+          "email": "info@sp-spareparts.it",
+          "phone": "+39 02 87196382"
+        },
+        {
+          "id": "8350c313-a4e7-424d-bffc-331ad439c110",
+          "name": "KTB Import-Export Handelsgesellschaft mbH & Co. KG",
+          "url": "www.ktb-europe.com",
+          "email": "[email protected]",
+          "phone": "+49 40 766189 0"
+        },
+        {
+          "id": "c657f1a4-5c2b-4a1b-afd1-2ae1338a2f4b",
+          "name": "Bosch Rexroth",
+          "url": "store.boschrexroth.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c68a2b95-eddd-4b61-a52b-a580e3a54ec8",
+          "name": "Bosch Rexroth",
+          "url": "https://www.boschrexroth.com/en/us/products/industrial-solutions/linear-motion-technology/linear-guides",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "9636916b-07fa-4034-ba15-ac746bf74bcb",
+          "name": "Pinsi",
+          "url": "pinsimotion.com",
+          "email": "sales@pinsimotion.com",
+          "phone": "+86 156 2292 4499"
+        },
+        {
+          "id": "de7215bc-f441-432c-a8f5-c8831aae0f8d",
+          "name": "Albeco",
+          "url": "Albeco.com.pl",
+          "email": "albeco@albeco.com.pl",
+          "phone": "+48 61 60 00 100"
+        },
+        {
+          "id": "9a5c6702-f7f4-4fd3-8f34-b2783fc12ba2",
+          "name": "MISUMI",
+          "url": "https://us.misumi-ec.com/vona2/detail/221303469561/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "ba454393-8ec6-469e-bc03-375ab9486124",
+          "name": "Kapoor Bearing House",
+          "url": "https://www.indiamart.com/kapoorbearinghouse",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "64e7284b-36ca-432e-8303-424bd4aefd9a",
+          "name": "CMAFH",
+          "url": "https://www.cmafh.com/details/12265-1794894/Rexroth+SNS+Size+15+Ball+Rail+Cut_to_Length+Precision_Class_H/R1605+103+31-2020+MM.aspx",
+          "email": null,
+          "phone": "800.426.5480"
+        },
+        {
+          "id": "3436c089-d4fd-431d-ba3a-a387664e360b",
+          "name": "Bosch in the USA",
+          "url": "bosch.us",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "9fedb7d0-1ff5-4452-af9f-f573ea687128",
+          "name": "Industrybuying",
+          "url": "Industrybuying.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "51bb9d2d-6925-4477-a6f7-dd4e583d62fc",
+          "name": "Linear Guide Rail factory",
+          "url": "https://m.linear-guiderail.com/supplier-3476907-linear-guide-rail",
+          "email": null,
+          "phone": "86-18915025189"
+        },
+        {
+          "id": "3e98d2c9-7278-48ad-b54c-0b0cef40ed13",
+          "name": "Bosch Rexroth",
+          "url": "store.boschrexroth.com/en/us/",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "38f50650-01d8-49fe-953a-4ed5577f28e1",
+          "name": "Industrial Automation Parts",
+          "url": "https://www.industrialautomationparts.com/products/r160510331-bosch-rexroth-linear-rail-for-ball-runner-block",
+          "email": null,
+          "phone": "1-866-939-7717"
+        },
+        {
+          "id": "c852f7b7-e709-4d65-8d8a-cee7cad3882d",
+          "name": "BuyRexroth",
+          "url": "buyrexroth.com",
+          "email": "support@buyrexroth.com",
+          "phone": "1-833-739-7684"
+        },
+        {
+          "id": "b7151ca7-84e8-4012-940f-925f60b10c97",
+          "name": "Bosch Rexroth USA",
+          "url": "https://www.boschrexroth.com/en/us/products/industrial-solutions/linear-motion-technology/roller-rail-systems",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8903ceec-81c6-4a3a-b6fa-82f1d49b51b1",
+          "name": "Bosch Rexroth",
+          "url": "boschrexroth-us.com",
+          "email": "info@boschrexroth-us.com",
+          "phone": "1-800-739-7684"
+        },
+        {
+          "id": "f3de932e-7dc7-4a16-8568-2929606b350e",
+          "name": "Multitech India",
+          "url": "https://www.multitechindia.co.in/distributor",
+          "email": null,
+          "phone": "+91-8920689377"
+        },
+        {
+          "id": "1c2ac7ec-398a-4306-9e27-071b1c954b95",
+          "name": "Bosch Rexroth USA",
+          "url": "https://www.boschrexroth.com/en/us/products/industrial-solutions/linear-motion-technology/ball-rail-systems",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "8ab43524-26a3-44d9-828c-81fe7b94f65d",
+          "name": "Bosch Rexroth",
+          "url": "https://www.boschrexroth.com/en/pl/service-and-support/buy/sales-partner-network",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "72dcb9ed-e323-4184-b7c4-62d44de77ed5",
+          "name": "BSH Home Appliances Group",
+          "url": "bsh-group.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "343f9972-83f7-422f-bb91-e30b084719da",
+          "name": "Bosch Global",
+          "url": "www.bosch.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "850bdf7d-b5d9-4fe4-b081-107cafc912f7",
+          "name": "Best Buy",
+          "url": "www.bestbuy.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "906bdb2f-e4fa-41ad-afe5-7dc3465c88a4",
+          "name": "Linear Guide Rail factory",
+          "url": "https://www.linear-guiderail.com/supplier-3476907-linear-guide-rail",
+          "email": null,
+          "phone": "86-18915025189"
+        },
+        {
+          "id": "d61d9828-6bb3-446c-93a5-07269c1bf8ba",
+          "name": "BuyRexroth",
+          "url": "buyrexroth.com",
+          "email": "support@buyrexroth.com",
+          "phone": "1-833-739-7684"
+        },
+        {
+          "id": "b06782ac-8275-4378-8dd1-13e6f6abecec",
+          "name": "FAMAGA",
+          "url": "famaga.co.za",
+          "email": null,
+          "phone": "+27 (10) 500 49 39"
+        },
+        {
+          "id": "d730cbc1-b5b0-410c-b672-ae9436fd8630",
+          "name": "Kapoor Bearing House",
+          "url": "https://www.indiamart.com/kapoorbearinghouse",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "98852c02-067e-4eda-b4a2-50f2fe889b48",
+          "name": "ACORN® Industrial Services",
+          "url": "https://www.acorn-ind.co.uk/rexroth",
+          "email": null,
+          "phone": "+44 (0)1709 789 933"
+        },
+        {
+          "id": "2ac0e522-5346-42d6-b15d-549dd0eccb9d",
+          "name": "Amazon.com",
+          "url": "Amazon.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a917b49b-f1de-4298-a8fd-ad0ec3fbaf9a",
+          "name": "Unknown",
+          "url": "Unknown",
+          "email": "Unknown",
+          "phone": "Unknown"
+        },
+        {
+          "id": "f8934c55-0b1e-46a6-ac11-0c5c235d771e",
+          "name": "Bosch Rexroth India",
+          "url": "https://www.boschrexroth.com/en/in",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7e10a3c6-71eb-4ac1-8d04-738f675bfc9b",
+          "name": "Bosch Power Tools",
+          "url": "www.boschtools.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "44c165a1-bbd4-4646-a1bd-fedb8b07b733",
+          "name": "Bosch",
+          "url": "https://www.bosch-home.com/us/en/category/dishwashers",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "095f2265-56a1-488f-866d-4437c0a3aa60",
+          "name": "The Buy Guide",
+          "url": "https://thebuyguide.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a368b5bb-00c7-4318-a808-e3d049f882fd",
+          "name": "RS",
+          "url": "sg.rs-online.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a4e018bb-7b05-44ae-82cd-0a0bf51647ee",
+          "name": "decodo",
+          "url": "scraper-api.decodo.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "3ccab377-8291-4809-bbbf-50e126c33518",
+          "name": "KTB Import-Export Handelsgesellschaft mbH & Co. KG",
+          "url": "www.ktb-europe.com",
+          "email": "[email protected]",
+          "phone": "+49 40 766189 0"
+        },
+        {
+          "id": "13ccf041-e0f0-4285-af81-52fa0ea42b08",
+          "name": "247industries",
+          "url": "247industries.com",
+          "email": "help@247industries.com",
+          "phone": "+31 (0)85 00 22 247"
+        },
+        {
+          "id": "e81bbc95-6254-4314-9829-227e1a4d5f72",
+          "name": "Airline Hydraulics Corporation",
+          "url": "www.airlinehyd.com",
+          "email": null,
+          "phone": "1-800-999-7378"
+        },
+        {
+          "id": "115543dd-a63f-4202-8b4e-273567d555fd",
+          "name": "Bosch Rexroth",
+          "url": "store.boschrexroth.com",
+          "email": null,
+          "phone": null
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "0dd8a2f2-77cd-4445-a45c-e0c310d2e0e7",
+          "to_email": "kapoorbearing@gmail.com",
+          "seller_name": "Kapoor Bearing House",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:24.317654"
+        },
+        {
+          "id": "ce3e2c33-6d83-46be-a006-70eaee33b707",
+          "to_email": "info@boschrexroth-us.com",
+          "seller_name": "Bosch Rexroth Corporation",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:27.340050"
+        },
+        {
+          "id": "cbf63175-603b-4d60-852c-ffa999d834fb",
+          "to_email": "Unknown",
+          "seller_name": "Unknown",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:32.409054"
+        },
+        {
+          "id": "ff46f2df-baa5-4533-95d9-f5cc23b4506e",
+          "to_email": "info@sp-spareparts.it",
+          "seller_name": "S.P. S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:34.865547"
+        },
+        {
+          "id": "cdac85f1-aa78-40e3-a774-5bc2d6e337f3",
+          "to_email": "[email protected]",
+          "seller_name": "KTB Import-Export Handelsgesellschaft mbH & Co. KG",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:37.397025"
+        },
+        {
+          "id": "c280942c-1b1a-48e6-b3e3-f8ee7e5b58d4",
+          "to_email": "support@buyrexroth.com",
+          "seller_name": "BuyRexroth",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:54.198304"
+        },
+        {
+          "id": "64f9592d-64f0-4e08-a87a-a4f9920bafc7",
+          "to_email": "[email protected]",
+          "seller_name": "KTB Import-Export Handelsgesellschaft mbH & Co. KG",
+          "status": "draft",
+          "created_at": "2026-07-23T14:24:57.183000"
+        },
+        {
+          "id": "d31bfc48-b7ae-49af-ab97-949e1840221f",
+          "to_email": "support@buyrexroth.com",
+          "seller_name": "BuyRexroth",
+          "status": "draft",
+          "created_at": "2026-07-23T14:25:03.216619"
+        },
+        {
+          "id": "25cf7516-4f6e-4561-9409-83c3d60e95db",
+          "to_email": "help@247industries.com",
+          "seller_name": "247industries",
+          "status": "draft",
+          "created_at": "2026-07-23T14:25:05.482056"
+        },
+        {
+          "id": "5aa163aa-4e42-426e-ba2f-7bd139f06990",
+          "to_email": "sales@pinsimotion.com",
+          "seller_name": "Pinsi",
+          "status": "draft",
+          "created_at": "2026-07-23T14:25:08.102623"
+        },
+        {
+          "id": "62fe1f20-cbee-4eb0-942c-dacb177326a5",
+          "to_email": "info@boschrexroth-us.com",
+          "seller_name": "Bosch Rexroth",
+          "status": "draft",
+          "created_at": "2026-07-23T14:25:10.519199"
+        },
+        {
+          "id": "69e13825-e772-4548-bdd8-51f44132c0be",
+          "to_email": "albeco@albeco.com.pl",
+          "seller_name": "Albeco",
+          "status": "draft",
+          "created_at": "2026-07-23T14:25:14.911952"
+        }
+      ],
+      "forms": [
+        {
+          "id": "a4d07d92-549e-4780-a555-cce55fdbdab5",
+          "url": "https://global-bearings.co.uk/bosch-rexroth-2",
+          "status": "skipped"
+        },
+        {
+          "id": "138913fb-e92a-4204-a79c-23aa9b2d162a",
+          "url": "https://www.boschrexroth.com/en/in/contact",
+          "status": "skipped"
+        }
+      ]
+    },
+    "157b051b-a310-4d34-bd60-439e0f4dac51": {
+      "id": "157b051b-a310-4d34-bd60-439e0f4dac51",
+      "prompt": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+      "status": "complete",
+      "created_at": "2026-07-23T13:24:41.142385",
+      "products": [
+        {
+          "title": "ÖLFLEX VFD 2XL 4G2,5",
+          "url": "https://lappitalia.lappgroup.com/artno=700712?emcs0=178&emcs1=Prodotti%2FCatalogo%2FCavi+di+controllo+e+comando%2FApplicazioni+SERVO%2FGuaina+in+TPE%2C+Certificato%2F%C3%96LFLEX%C2%AE+SERVO+7TCE+%5B996822%5D&emcs2=PRO-356682&emcs3=PRO-302488",
+          "price": "EUR",
+          "matchScore": 40.0,
+          "matchReason": "The product is a substitute from a different brand with a different sheath material (TPE instead of PUR) and a larger diameter than requested."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+          "url": "https://www.arrow.com/en/manufacturers/n/nexans.html",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The web page does not contain any information about the requested product."
+        },
+        {
+          "title": "Cavo Glow Oil",
+          "url": "https://trycavo.com",
+          "price": "Contact for price",
+          "matchScore": 0.0,
+          "matchReason": "The webpage is for a cosmetic 'Glow Oil' and not the requested industrial cable; the name 'Cavo' is a coincidence."
+        },
+        {
+          "title": "DYNAMIC INSTALLATION CABLE 4X2,5 PVC 50M",
+          "url": "https://www.sparewash.com/shop/10700044-cavo-posa-mobile-4x25-pvc-50m-848",
+          "price": "247.0 EUR",
+          "matchScore": 30.0,
+          "matchReason": "The product is a cable with the same core designation (4G2.5), but the brand, material, voltage rating, and certifications do not match the user's specific request."
+        },
+        {
+          "title": "Cavo 4X2X0.25+2X0.50 Posa Mobile Sch",
+          "url": "https://jonstenberg.se/cavo-4x2x0252x050-posa-mobile-sch",
+          "price": "175.0 SEK",
+          "matchScore": 20.0,
+          "matchReason": "The product is a different type of cable and has a different part number than what was requested."
+        },
+        {
+          "title": "CAVO SPECIALFLEX CAN BUS HP - PUR - POSA MOBILE",
+          "url": "https://agencavi.com/prodotto/cavo-specialflex-can-bus-hp-pur-posa-mobile",
+          "price": "INR",
+          "matchScore": 0.0,
+          "matchReason": "The product is a CAN bus data cable, not the requested 4G2,5 power cable."
+        },
+        {
+          "title": "Helukabel 71493 HELU TOPSERV 110 (4G2,5 + (2x1)) Special PUR drag chain cables",
+          "url": "https://industry-electronics.com/helukabel/71493-helu-topserv-110-special-pur-drag-chain-cables-lieske_635629.htm",
+          "price": "13.35 EUR",
+          "matchScore": 30.0,
+          "matchReason": "The product is a substitute with a different brand (Helukabel vs. Nexans), part number, and specifications, and is not in stock."
+        },
+        {
+          "title": "ÖLFLEX® SERVO FD 7TCE 4 G 2.5",
+          "url": "http://lappitalia.lappgroup.com/prodotti/catalogo/cavi-di-controllo-e-comando/impiego-in-catene-portacavi/applicazioni-servo-sistemi-di-movimentazione-approvato/oelflex-servo-fd-7tce.html",
+          "price": "EUR",
+          "matchScore": 50.0,
+          "matchReason": "This is a substitute product from a different manufacturer (Lapp not Nexans) with different material (TPE not PUR) and a larger diameter; price is also not specified."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD",
+          "url": "https://kiepe-electric.com/prodotto/cavi-posa-mobile-per-catene-portacavi-servomotori-robotica",
+          "price": "10.89 EUR",
+          "matchScore": 90.0,
+          "matchReason": "The product is a strong match to the requested specifications, but the provided Nexans reference part number is not mentioned on the page."
+        },
+        {
+          "title": "ÖLFLEX® SERVO 7TCE 4G2,5",
+          "url": "https://lappitalia.lappgroup.com/prodotti/catalogo/cavi-di-controllo-e-comando/applicazioni-servo/guaina-in-tpe-certificato/oelflex-servo-7tce.html",
+          "price": "INR",
+          "matchScore": 70.0,
+          "matchReason": "This is a substitute product from a different brand (Lapp vs Nexans) with slightly different specs (11mm vs 10.6mm OD) and sheath material (TPE vs PUR)."
+        },
+        {
+          "title": "ÖLFLEX VFD 2XL 4G2,5",
+          "url": "https://lappitalia.lappgroup.com/artno=700711?emcs0=178&emcs1=Prodotti%2FCatalogo%2FCavi+di+controllo+e+comando%2FApplicazioni+SERVO%2FGuaina+in+TPE%2C+Certificato%2F%C3%96LFLEX%C2%AE+SERVO+7TCE+%5B996822%5D&emcs2=PRO-356682&emcs3=PRO-302488",
+          "price": "EUR",
+          "matchScore": 40.0,
+          "matchReason": "The product is a substitute from a different manufacturer (LAPP instead of Nexans) with different physical specifications like diameter and sheath material."
+        },
+        {
+          "title": "ÖLFLEX VFD 2XL 4G2,5",
+          "url": "https://lappitalia.lappgroup.com/prodotti/catalogo/cavi-di-controllo-e-comando/applicazioni-servo/guaina-in-tpe-certificato/oelflex-vfd-2xl-with-signal.html",
+          "price": "INR",
+          "matchScore": 40.0,
+          "matchReason": "This is a substitute product from a different brand with a TPE sheath instead of the requested PUR, and while some specifications match, the diameter is likely different and price is unavailable."
+        },
+        {
+          "title": "Cavo PMMX+ 4G2,5 ST NE/BK Posa Mobile Desina Orange",
+          "url": "https://www.stscomponenti.it/en/shop/00000668-cavo-pmmx-4g2-5-st-ne-bk-posa-mobile-desina-orange-724",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The product name is similar, but it is not available for purchase, has no listed price, and lacks the required technical specifications and certifications."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm",
+          "url": "https://www.tme.eu/it/katalog/cavi-multipolari_100574/p,nexans_1426",
+          "price": "10.8954 EUR",
+          "matchScore": 100.0,
+          "matchReason": "The product is an exact match based on the manufacturer part number."
+        },
+        {
+          "title": "Nexans LINEAX 4G2.5",
+          "url": "https://www.nexans.be/en/products/Energy-up-to-1kV/Rubber/Flexible-power-cables/H07RN-F-LI4998/product~10008949~.html",
+          "price": "INR",
+          "matchScore": 50.0,
+          "matchReason": "The product is from the requested brand with the same core specs (4G2.5, 1kV), but it's a different product line with a non-matching part number and material (Elastomer instead of PUR)."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE IN PUR",
+          "url": "https://www.elettronicaconduttori.com/prodotti/cavi-pe-pur-2",
+          "price": "INR",
+          "matchScore": 60.0,
+          "matchReason": "The product is a 4G2.5 PUR cable for mobile use with UL/CSA certification, but the specified outer diameter and reference number do not match, and price is unavailable."
+        },
+        {
+          "title": "ÖLFLEX VFD 2XL 4 G 2,5 + (2 x 1,0)",
+          "url": "https://lappitalia.lappgroup.com/artno=700710?emcs0=178&emcs1=Prodotti%2FCatalogo%2FCavi+di+controllo+e+comando%2FApplicazioni+SERVO%2FGuaina+in+TPE%2C+Certificato%2F%C3%96LFLEX%C2%AE+SERVO+7TCE+%5B996822%5D&emcs2=PRO-356682&emcs3=PRO-302488",
+          "price": "EUR",
+          "matchScore": 30.0,
+          "matchReason": "This is a substitute product from a different brand (Lapp vs. Nexans) with a different sheath material (TPE vs. PUR), additional signal wires, and a significantly larger diameter."
+        },
+        {
+          "title": "SADACHAIN PUR 1000V UR/CSA",
+          "url": "https://www.sadacavi.it/it/prodotti/cavi-per-automazione-industriale-1/cavi-per-posa-mobile",
+          "price": "INR",
+          "matchScore": 30.0,
+          "matchReason": "The product is a potential substitute from a different brand, but key specifications like conductor size and diameter are missing."
+        },
+        {
+          "title": "XVB Cca 4G2,5 mm²",
+          "url": "https://www.nexans.be/en/products/Energy-up-to-1kV/PVC/PVC-unarmoured-cables/XVB-Cca-0%2C30373/product~10538551~.html",
+          "price": "Contact for price",
+          "matchScore": 20.0,
+          "matchReason": "This product has the same conductor size and manufacturer, but it is a fixed installation cable with a different part number, not the requested mobile-use cable."
+        },
+        {
+          "title": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+          "url": "https://agencavi.com/prodotto/cavo-bus-drop-devicenet-pur-posa-mobile",
+          "price": "N/A",
+          "matchScore": 0.0,
+          "matchReason": "The webpage could not be scraped, so no information is available."
+        }
+      ],
+      "sellers": [
+        {
+          "id": "25d8ce3d-3f3e-484c-ab2f-d9d35b0b8547",
+          "name": "Nexans India",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "9a3cf7ff-a26a-407d-905e-acb808ec6c43",
+          "name": "Nexans Italy",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a7ba8adb-3249-441a-b2ef-40389fd42d99",
+          "name": "Nexans Deutschland",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4a210610-7dcd-435f-b029-47c8d880dd19",
+          "name": "Nexans France",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b355587b-7b56-44b5-a937-ac481e541144",
+          "name": "Nexans USA",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f569bf4d-ba19-4060-b8ee-0c72407931ac",
+          "name": "Nexans Canada",
+          "url": null,
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "87444cb6-b96a-43d3-9533-134cd81a944a",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "60cbe676-2f28-48ea-bedb-9e21b9a4381c",
+          "name": "Arrow Electronics, Inc.",
+          "url": "arrow.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "6a6b2cae-84cc-4511-8808-e6b1cdc3d852",
+          "name": "Nexans",
+          "url": "https://www.nexans.com/group/locations",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "fe7236e4-b4d7-457e-87a3-54fb008adb5b",
+          "name": "Nexans",
+          "url": "www.nexans.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "389f2be6-75ba-4a8f-a3b0-7b8487e79630",
+          "name": "Cavo",
+          "url": "https://trycavo.com",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "c0dfce57-8d28-4db6-b2c0-97a4975eecd8",
+          "name": "Nexans in Italia",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "3bd663fb-d287-4704-892c-487be05ca496",
+          "name": "E-Tech Components",
+          "url": "https://etechcomponents.com/brands/nexans",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7ae49c19-37ae-4710-8778-38e4da0cc82e",
+          "name": "Newark Electronics",
+          "url": "https://www.newark.com/b/nexans",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "0bbc7cb0-423b-421f-91c0-61b78dd68fb4",
+          "name": "SPAREWASH S.r.l.",
+          "url": "sparewash.com",
+          "email": "info@sparewash.com",
+          "phone": "+39 0444 127 0198"
+        },
+        {
+          "id": "9225aac7-af4d-4488-8d74-41eb7bf820c8",
+          "name": "Jon Stenberg AB",
+          "url": "https://jonstenberg.se/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "1c157972-a5f5-4c80-8a94-5a26594aab5d",
+          "name": "Industry-Electronics",
+          "url": "https://industry-electronics.com/helukabel/71493-helu-topserv-110-special-pur-drag-chain-cables-lieske_635629.htm",
+          "email": null,
+          "phone": "+49 (0)7666 / 88499-0"
+        },
+        {
+          "id": "7465bd81-f230-422f-b7e5-ddae151466eb",
+          "name": "Best Buy",
+          "url": "www.bestbuy.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7eb5c591-b38c-4d54-a560-bc6a97a47292",
+          "name": "Nexans Colombia",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "10d4202c-e87b-417d-8aa2-9fbb10831254",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "d20cd0ee-917f-4ec1-8859-d8338185ace6",
+          "name": "Selteka S.r.l.",
+          "url": "https://www.selteka.com/",
+          "email": "info@selteka.com",
+          "phone": "(+39) 011 2485985"
+        },
+        {
+          "id": "af922c9b-be41-4bae-aebc-5876c3ea7b99",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "1897ce18-d261-4bef-a54a-0a59189cbe19",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "c9e6380f-4974-450b-b459-39aa3b381227",
+          "name": "Sada Cavi SpA",
+          "url": "https://www.sadacavi.it/it/prodotti/cavi-per-automazione-industriale-1/cavi-per-posa-mobile",
+          "email": null,
+          "phone": "+39.0536.991911"
+        },
+        {
+          "id": "83d91448-22a6-4917-a955-939c644ba295",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5313cf04-6d5b-4a13-86c9-c14692bd2d5e",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "f7c7792c-7d3e-4575-bc04-88cd885c5732",
+          "name": "SCM",
+          "url": "https://shop.scmgroup.com/scmwood/it/it/Cataloghi/Catalogo-ricambi/Materiale-Elettrico/Cavi/Cavi-Posa-mobile/CAVO-PM-%284G2%2C5%29S-UL-CSA-ARA-PUR/p/00L0457279E",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d9926171-5fe2-4cb7-b2a4-dc634db1b13f",
+          "name": "Agencavi",
+          "url": "agencavi.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4780f878-55dc-41b5-a6c9-07c515600712",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "b54715cf-e79a-49b0-be9c-973d6b938e83",
+          "name": "The Buy Guide",
+          "url": "https://thebuyguide.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "c455c610-f073-4545-b6ed-6fa08c4ce7c5",
+          "name": "Nexans United States",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "6ebbce5f-6524-4ecc-a539-7e9f99bc7e24",
+          "name": "NEXANS",
+          "url": "https://agencavi.com/wp-content/uploads/2024/01/Agencavi_Brochure_monotematica_Cavi_Posa_Mobile.pdf",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "294df1b5-fe55-46e9-a34b-5878de9afa47",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "2e6b26ae-0106-4520-b3ac-ffb48becf6d6",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "69676731-0296-4a03-a7c4-1a973a127afc",
+          "name": "Lapp Italia",
+          "url": "www.lappgroup.com",
+          "email": null,
+          "phone": "+39 0362 4871"
+        },
+        {
+          "id": "b6f5034f-fa38-409b-a725-9b748a814468",
+          "name": "Made-in-China.com",
+          "url": "Made-in-China.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "a7ee3451-33ef-4a98-85ac-8ab169ebe2e7",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "24a08639-4671-4a8c-b3c8-a2aafec40f19",
+          "name": "Nexans (Shandong) Cables.Co.,Ltd.",
+          "url": "www.nexans.com",
+          "email": null,
+          "phone": "0635-6511790"
+        },
+        {
+          "id": "48f97b57-efa1-4eb9-bf4c-7065d560bba7",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "d6162f93-46ab-44c7-b263-32b98730f0d2",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "05e6347e-ac92-408b-a60f-cdcad1d25574",
+          "name": "Nexans",
+          "url": "https://www.linkedin.com/company/nexans",
+          "email": "",
+          "phone": ""
+        },
+        {
+          "id": "9898df7e-09c4-4a84-8803-2b0b2f268dd7",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "5e62e2c5-564f-4d05-a2b4-932cc479cda3",
+          "name": "WireMasters",
+          "url": "https.www.wiremasters.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "303f59d3-2aa6-4653-84a5-9851ad75ad0b",
+          "name": "Not available",
+          "url": "Not available",
+          "email": "Not available",
+          "phone": "Not available"
+        },
+        {
+          "id": "2a0d5d8b-a0e4-41a6-8c45-9751bc2d11d4",
+          "name": "Datacomm Cables, Inc. - Cables.com",
+          "url": "https://www.cables.com/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "87e052f5-7307-4dfb-9764-bc2e32d13d13",
+          "name": "STS Componenti",
+          "url": "https://www.stscomponenti.it/en/shop/00000668-cavo-pmmx-4g2-5-st-ne-bk-posa-mobile-desina-orange-724",
+          "email": null,
+          "phone": "+39 0733801473"
+        },
+        {
+          "id": "cfa39fac-b1de-4bd1-88e6-03de9e258a75",
+          "name": "ETS Cable Components",
+          "url": "https://www.etscablecomponents.com/looking-for-a-supplier-of-nexans-power-cable-accessories/",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "46aab34f-2cfa-4dd8-a2a0-abfcf0b61538",
+          "name": "CSE Industrial Electrical Distributors Ltd",
+          "url": "https://www.cse-distributors.co.uk/cable/nexans-handling-cable.html",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "4347da5c-8012-4222-9cdf-eb7e858aaaf7",
+          "name": "Transfer Multisort Elektronik S.r.l.",
+          "url": "www.tme.eu",
+          "email": "tme@tme.it",
+          "phone": "(+39) 035 03 95 950"
+        },
+        {
+          "id": "d1d2eab7-1695-46af-8132-40ecab45bb3a",
+          "name": "Nexans",
+          "url": "nexans.com",
+          "email": null,
+          "phone": null
+        },
+        {
+          "id": "7f47aa45-4bbc-48fb-8f95-6418fcf6fe0a",
+          "name": "Elettronica Conduttori",
+          "url": "https://www.elettronicaconduttori.com/prodotti/cavi-pe-pur-2",
+          "email": null,
+          "phone": null
+        }
+      ],
+      "email_threads": [
+        {
+          "id": "f6d99c97-3e60-4f07-8fd6-fdad2dbe129a",
+          "to_email": "info@sparewash.com",
+          "seller_name": "SPAREWASH S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T13:32:30.089403"
+        },
+        {
+          "id": "f73a8086-0b2b-4eac-8ee9-d53b44c60b6d",
+          "to_email": "info@selteka.com",
+          "seller_name": "Selteka S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T13:32:33.034668"
+        },
+        {
+          "id": "50461d52-dea6-4e39-8010-cc11c462deea",
+          "to_email": "tme@tme.it",
+          "seller_name": "Transfer Multisort Elektronik S.r.l.",
+          "status": "draft",
+          "created_at": "2026-07-23T13:32:36.351701"
+        },
+        {
+          "id": "3756c4a4-3152-4c71-90c3-7546870bde14",
+          "to_email": "Not available",
+          "seller_name": "Not available",
+          "status": "draft",
+          "created_at": "2026-07-23T13:32:39.439696"
+        }
+      ],
+      "forms": [
+        {
+          "id": "5d652b26-e06d-458a-97a3-f8136c19c4fc",
+          "url": "https://www.nexans.com/contact-us",
+          "status": "skipped"
+        },
+        {
+          "id": "a89f4a84-9f18-45ea-965c-ea23aa144859",
+          "url": "https://www.nexans.it/it/newsroom/news/details/2026/01/Nexans-sets-world-record-and-completes-high-voltage-subsea-cable-installation-on-the-Tyrrhenian-Link.html",
+          "status": "skipped"
+        },
+        {
+          "id": "025dea10-2bc8-4a2b-bffd-67a5aaad08f1",
+          "url": "https://axjokabel.nexans.com/en/Support-and-tools/Support.html",
+          "status": "skipped"
+        },
+        {
+          "id": "2f47e249-a529-4b86-9073-e1e889eb890b",
+          "url": "https://jaescompany.com/product.php?lang=sv&productid=369299&code=CABLE4X2.5",
+          "status": "skipped"
+        },
+        {
+          "id": "52dd246b-ab1e-415b-b741-638bea393aef",
+          "url": "https://www.nexans.com.sg/en",
+          "status": "skipped"
+        },
+        {
+          "id": "1be412f6-776c-4a49-ac9d-c26a4538953a",
+          "url": "https://www.nexans.us/en/Product-Datasheets.html",
+          "status": "skipped"
+        }
+      ]
+    }
+  }
+}

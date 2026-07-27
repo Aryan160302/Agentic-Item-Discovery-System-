@@ -187,15 +187,23 @@ async def get_search_results(session_id: str, db: AsyncSession = Depends(get_db)
     def _product_payload(r: Product) -> dict:
         seller = sellers_by_id.get(r.seller_id) if r.seller_id else None
         return {
+            "id": str(r.id),
             "title": r.product_name or "Unknown Product",
+            "name": r.product_name or "Unknown Product",
             "url": r.url,
-            "price": f"{r.price or ''} {r.currency or ''}".strip() or "Contact for price",
+            "price": r.price,
+            "priceRange": r.price_range,
+            "currency": r.currency or "INR",
             "seller": seller.name if seller else None,
+            "sellerName": seller.name if seller else None,
             "sellerReliability": seller.reliability_score if seller else None,
             "sellerVerified": bool(seller.verified) if seller else False,
             "sellerLocation": seller.city if seller else None,
             "matchScore": r.match_score,
             "matchReason": r.match_reasoning,
+            "matchReasoning": r.match_reasoning,
+            "description": r.description or "",
+            "specs": r.specs or {},
             "source": r.scrape_adapter,
         }
 
@@ -203,6 +211,7 @@ async def get_search_results(session_id: str, db: AsyncSession = Depends(get_db)
         "session_id": session_id,
         "status": session_row.status,
         "prompt": session_row.original_prompt,
+        "clarification_questions": session_row.clarification_questions or [],
         "products": [_product_payload(r) for r in products_rows],
         "sellers": [db_ops.seller_to_payload(r) for r in sellers_rows],
         "forms": [],

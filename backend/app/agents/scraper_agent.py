@@ -45,7 +45,7 @@ Be thorough but objective. If information isn't available on the page, report it
 as null. Do not guess a seller's age, registration number, or contact details.
 """
 
-# The scraper agent uses gemini-2.0-pro (complex model) because it handles large DOMs/HTML better
+# The scraper agent uses complex model (gemini-3.6-flash-lite) for heavy extraction tasks
 scraper_agent = create_agent(
     name="scraper_agent",
     model_type="complex",

@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { generateHtmlReport } from "@/lib/report-generator";
+import { generateHtmlReport, generateCsvReport } from "@/lib/report-generator";
 import { normalizeProduct, normalizeSeller } from "@/app/s/[id]/page";
 
 interface SessionSummary {
@@ -87,7 +87,7 @@ export default function HistoryPage() {
     }
   };
 
-  const handleDownloadCombined = async () => {
+  const handleDownloadCombined = async (format: "html" | "csv" = "html") => {
     setDownloadingCombined(true);
     try {
       const combinedSessions = [];
@@ -107,20 +107,32 @@ export default function HistoryPage() {
         }
       }
       
-      const html = generateHtmlReport({
-        title: `Biesse Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
-        sessions: combinedSessions,
-      });
-      
-      const blob = new Blob([html], { type: "text/html" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `iesse-supplier-scout-combined-report-${Date.now()}.html`;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
+      if (format === "csv") {
+        const csv = generateCsvReport({ sessions: combinedSessions });
+        const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `biesse-supplier-scout-combined-report-${Date.now()}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } else {
+        const html = generateHtmlReport({
+          title: `Biesse Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
+          sessions: combinedSessions,
+        });
+        const blob = new Blob([html], { type: "text/html" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `biesse-supplier-scout-combined-report-${Date.now()}.html`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
     } catch (err) {
       console.error(err);
     } finally {
@@ -128,36 +140,48 @@ export default function HistoryPage() {
     }
   };
 
-  const handleDownload = async (session: SessionSummary) => {
+  const handleDownload = async (session: SessionSummary, format: "html" | "csv" = "html") => {
     setDownloadingId(session.id);
     try {
       const res = await fetch(`http://localhost:8080/api/v1/sessions/${session.id}`);
       if (!res.ok) throw new Error("Failed to fetch session details");
       const data = await res.json();
       
-      const html = generateHtmlReport({
-        title: `Biesse Supplier Scout — ${data.prompt}`,
-        sessions: [
-          {
-            id: session.id,
-            prompt: data.prompt,
-            specs: {},
-            date: formatDateFull(session.created_at),
-            products: (data.products || []).map((p: any, i: number) => normalizeProduct(p, i)),
-            sellers: (data.sellers || []).map((s: any, i: number) => normalizeSeller(s, i)),
-          }
-        ]
-      });
-      
-      const blob = new Blob([html], { type: "text/html" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = `iesse-supplier-scout-report-${session.id.split('-')[0]}.html`;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
+      const reportSession = {
+        id: session.id,
+        prompt: data.prompt,
+        specs: {},
+        date: formatDateFull(session.created_at),
+        products: (data.products || []).map((p: any, i: number) => normalizeProduct(p, i)),
+        sellers: (data.sellers || []).map((s: any, i: number) => normalizeSeller(s, i)),
+      };
+
+      if (format === "csv") {
+        const csv = generateCsvReport({ sessions: [reportSession] });
+        const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `biesse-supplier-scout-report-${session.id.split('-')[0]}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      } else {
+        const html = generateHtmlReport({
+          title: `Biesse Supplier Scout — ${data.prompt}`,
+          sessions: [reportSession]
+        });
+        const blob = new Blob([html], { type: "text/html" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `biesse-supplier-scout-report-${session.id.split('-')[0]}.html`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
     } catch (err) {
       console.error(err);
     } finally {
@@ -323,19 +347,25 @@ export default function HistoryPage() {
                                   <Trash2 className="w-4 h-4" />
                                 </button>
                                 {isComplete && (
-                                  <button
-                                    onClick={() => handleDownload(session)}
-                                    disabled={downloadingId === session.id}
-                                    className="flex items-center gap-1.5 px-3 py-1.5 border border-primary/20 text-primary hover:bg-primary/5 rounded-md transition-colors text-xs font-medium disabled:opacity-50"
-                                    title="Download Report"
-                                  >
-                                    {downloadingId === session.id ? (
-                                      <Loader2 className="w-3.5 h-3.5 animate-spin" />
-                                    ) : (
-                                      <FileDown className="w-3.5 h-3.5" />
-                                    )}
-                                    Download
-                                  </button>
+                                  <div className="inline-flex rounded-md shadow-sm border border-primary/20 bg-background overflow-hidden">
+                                    <button
+                                      onClick={() => handleDownload(session, "html")}
+                                      disabled={downloadingId === session.id}
+                                      className="flex items-center gap-1 px-2.5 py-1.5 text-primary hover:bg-primary/5 text-xs font-medium border-r border-primary/20 disabled:opacity-50"
+                                      title="Download HTML Report"
+                                    >
+                                      {downloadingId === session.id ? <Loader2 className="w-3 h-3 animate-spin" /> : <FileDown className="w-3 h-3" />}
+                                      HTML
+                                    </button>
+                                    <button
+                                      onClick={() => handleDownload(session, "csv")}
+                                      disabled={downloadingId === session.id}
+                                      className="flex items-center gap-1 px-2.5 py-1.5 text-emerald-600 hover:bg-emerald-50 text-xs font-medium disabled:opacity-50"
+                                      title="Download CSV Report (.csv)"
+                                    >
+                                      CSV
+                                    </button>
+                                  </div>
                                 )}
                                 <Link href={`/s/${session.id}`}>
                                   <button className="flex items-center gap-1.5 px-3 py-1.5 bg-primary/10 text-primary hover:bg-primary hover:text-primary-foreground rounded-md transition-colors text-xs font-medium">
@@ -369,14 +399,24 @@ export default function HistoryPage() {
           
           <div className="h-4 w-px bg-muted-foreground/30" />
           
-          <button
-            onClick={handleDownloadCombined}
-            disabled={downloadingCombined}
-            className="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50"
-          >
-            {downloadingCombined ? <Loader2 className="w-4 h-4 animate-spin" /> : <FileDown className="w-4 h-4" />}
-            Download Combined Report
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => handleDownloadCombined("html")}
+              disabled={downloadingCombined}
+              className="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50 bg-primary/20 px-3 py-1.5 rounded-full"
+            >
+              {downloadingCombined ? <Loader2 className="w-4 h-4 animate-spin" /> : <FileDown className="w-4 h-4" />}
+              Combined HTML
+            </button>
+            <button
+              onClick={() => handleDownloadCombined("csv")}
+              disabled={downloadingCombined}
+              className="text-sm font-semibold hover:text-emerald-400 transition-colors flex items-center gap-1.5 whitespace-nowrap disabled:opacity-50 bg-emerald-500/20 text-emerald-300 px-3 py-1.5 rounded-full"
+            >
+              {downloadingCombined ? <Loader2 className="w-4 h-4 animate-spin" /> : <FileDown className="w-4 h-4" />}
+              Combined CSV (.csv)
+            </button>
+          </div>
         </div>
       )}
     </div>

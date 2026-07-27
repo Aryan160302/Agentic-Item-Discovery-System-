@@ -47,8 +47,19 @@ function byTrust(a: PotentialSeller, b: PotentialSeller): number {
   return (b.reliabilityScore ?? -1) - (a.reliabilityScore ?? -1);
 }
 
+function ensureAbsoluteUrl(url: string | null | undefined): string {
+  if (!url) return "";
+  const trimmed = url.trim();
+  if (!trimmed || trimmed === "#") return "";
+  if (/^(f|ht)tps?:\/\//i.test(trimmed)) {
+    return trimmed;
+  }
+  return `https://${trimmed}`;
+}
+
 function SellerCard({ seller, index, selected, onToggle }: { seller: PotentialSeller; index: number; selected?: boolean; onToggle?: () => void }) {
   const [inquirySent, setInquirySent] = useState(seller.inquiryStatus !== "none");
+  const sellerUrl = ensureAbsoluteUrl(seller.website);
 
   const rated = seller.reliabilityScore != null;
   const reliabilityColor = !rated
@@ -122,12 +133,12 @@ function SellerCard({ seller, index, selected, onToggle }: { seller: PotentialSe
               <Clock className="w-3 h-3" />
               {seller.yearsInBusiness} yrs
             </span>
-            {seller.website && (
+            {sellerUrl && (
               <a
-                href={seller.website}
+                href={sellerUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1 text-primary hover:underline"
+                className="flex items-center gap-1 text-primary hover:underline font-medium"
               >
                 <Globe className="w-3 h-3" />
                 Website

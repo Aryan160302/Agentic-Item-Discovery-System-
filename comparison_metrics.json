@@ -1,0 +1,176 @@
+{
+  "CC72100016": {
+    "description": "CAVO 4G2,5 POSA MOBILE SCH PUR De=10,6mm Tmax=1000V R=7,5xD - CE;UL;CSA - RIF. NEXANS : 13-EBU13G04P",
+    "base_stats": {
+      "total_candidates": 149,
+      "high_confidence": 1,
+      "relevant": 25,
+      "rejected": 123
+    },
+    "pipeline_stats": {
+      "product_count": 36,
+      "seller_count": 71
+    },
+    "overlap": {
+      "total_shared_sellers": 1,
+      "shared_hc_rel_sellers": 1,
+      "shared_seller_names": [
+        "nexans"
+      ]
+    },
+    "verification": {
+      "total_checked": 10,
+      "alive": 10,
+      "dead": 0,
+      "keyword_matched": 10,
+      "liveness_rate": 100.0,
+      "accuracy_rate": 100.0
+    }
+  },
+  "2914A0100": {
+    "description": "RAIL 15x140 (10/2x60/10) - Mounting from above - Plastic mounting hole plugs - RIF. BOSCH-REXROTH: 1605-103-31 L= 140",
+    "base_stats": {
+      "total_candidates": 128,
+      "high_confidence": 0,
+      "relevant": 39,
+      "rejected": 89
+    },
+    "pipeline_stats": {
+      "product_count": 40,
+      "seller_count": 69
+    },
+    "overlap": {
+      "total_shared_sellers": 5,
+      "shared_hc_rel_sellers": 5,
+      "shared_seller_names": [
+        "bosch rexroth india pvt. ltd.",
+        "247industries",
+        "buyrexroth",
+        "albeco",
+        "famaga"
+      ]
+    },
+    "verification": {
+      "total_checked": 10,
+      "alive": 10,
+      "dead": 0,
+      "keyword_matched": 8,
+      "liveness_rate": 100.0,
+      "accuracy_rate": 80.0
+    }
+  },
+  "CCCL450002": {
+    "description": "VALVOLA DOSATRICE - 33VIM5020 DROPSA",
+    "base_stats": {
+      "total_candidates": 119,
+      "high_confidence": 2,
+      "relevant": 32,
+      "rejected": 85
+    },
+    "pipeline_stats": {
+      "product_count": 19,
+      "seller_count": 45
+    },
+    "overlap": {
+      "total_shared_sellers": 3,
+      "shared_hc_rel_sellers": 2,
+      "shared_seller_names": [
+        "indiamart",
+        "tradeindia",
+        "dropsa"
+      ]
+    },
+    "verification": {
+      "total_checked": 10,
+      "alive": 8,
+      "dead": 2,
+      "keyword_matched": 6,
+      "liveness_rate": 80.0,
+      "accuracy_rate": 60.0
+    }
+  },
+  "2131A0319": {
+    "description": "DEVICE NET CHAIN CABLE ((1X2X22AWG)+(1X2X24AWG)) Characteristic impedance 120 Ohm",
+    "base_stats": {
+      "total_candidates": 80,
+      "high_confidence": 0,
+      "relevant": 4,
+      "rejected": 76
+    },
+    "pipeline_stats": {
+      "product_count": 12,
+      "seller_count": 20
+    },
+    "overlap": {
+      "total_shared_sellers": 1,
+      "shared_hc_rel_sellers": 0,
+      "shared_seller_names": [
+        "tme"
+      ]
+    },
+    "verification": {
+      "total_checked": 10,
+      "alive": 10,
+      "dead": 0,
+      "keyword_matched": 1,
+      "liveness_rate": 100.0,
+      "accuracy_rate": 10.0
+    }
+  },
+  "AS38300001": {
+    "description": "Release agent spraying unit LPZ/II - Riepe",
+    "base_stats": {
+      "total_candidates": 99,
+      "high_confidence": 0,
+      "relevant": 18,
+      "rejected": 81
+    },
+    "pipeline_stats": {
+      "product_count": 30,
+      "seller_count": 40
+    },
+    "overlap": {
+      "total_shared_sellers": 1,
+      "shared_hc_rel_sellers": 1,
+      "shared_seller_names": [
+        "riepe"
+      ]
+    },
+    "verification": {
+      "total_checked": 10,
+      "alive": 9,
+      "dead": 1,
+      "keyword_matched": 8,
+      "liveness_rate": 90.0,
+      "accuracy_rate": 80.0
+    }
+  },
+  "CCD4200108": {
+    "description": "MOTOR 63-4P-B14-0,25kW-IE2-S1-230/400V-50Hz-IP55-F",
+    "base_stats": {
+      "total_candidates": 87,
+      "high_confidence": 0,
+      "relevant": 15,
+      "rejected": 72
+    },
+    "pipeline_stats": {
+      "product_count": 5,
+      "seller_count": 29
+    },
+    "overlap": {
+      "total_shared_sellers": 1,
+      "shared_hc_rel_sellers": 0,
+      "shared_seller_names": [
+        "bonfiglioli"
+      ]
+    },
+    "verification": {
+      "total_checked": 3,
+      "alive": 3,
+      "dead": 0,
+      "keyword_matched": 3,
+      "liveness_rate": 100.0,
+      "accuracy_rate": 100.0
+    }
+  }
+}

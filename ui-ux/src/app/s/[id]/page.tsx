@@ -15,7 +15,7 @@ import { SearchPipelineAnimated, SearchPipelineStatic } from "@/components/searc
 import { ProductResults } from "@/components/search/product-results";
 import { SellerResults } from "@/components/search/seller-results";
 import { FormResults } from "@/components/search/form-results";
-import { generateHtmlReport } from "@/lib/report-generator";
+import { generateHtmlReport, generateCsvReport } from "@/lib/report-generator";
 import { cn } from "@/lib/utils";
 
 // Normalize raw backend product payload → shape expected by ProductResults
@@ -164,44 +164,66 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
     setSelectedSellerIds(new Set());
     setDeepResearch({ status: "idle" });
 
-    const raw = sessionStorage.getItem(`session_init_${id}`);
-    if (!raw) {
-      // Direct nav / refresh — check DB first; only open SSE if session is still running
-      (async () => {
-        try {
-          const res = await fetch(`http://localhost:8080/api/v1/search/${id}/results`);
-          if (!res.ok) { setSseActive(true); return; }
+    let isCancelled = false;
+
+    (async () => {
+      try {
+        const res = await fetch(`http://localhost:8080/api/v1/search/${id}/results`);
+        if (isCancelled) return;
+
+        if (res.ok) {
           const data = await res.json();
           if (data.prompt) setPromptStr(data.prompt ?? "Looking for parts...");
-          const done = data.status === "complete" || data.status === "error";
-          if (done) {
-            // Session finished — load persisted results without opening SSE
-            if (data.products?.length) setProducts((data.products as any[]).map(normalizeProduct));
-            if (data.sellers?.length) setSellers((data.sellers as any[]).map(normalizeSeller));
-            if (data.forms?.length) setForms(data.forms);
-            setStage("complete");
-          } else {
-            setSseActive(true);
+
+          const hasResults = (data.products?.length > 0) || (data.sellers?.length > 0);
+          const isDone = data.status === "complete" || data.status === "error" || hasResults;
+
+          if (data.products?.length) {
+            setProducts((data.products as any[]).map(normalizeProduct));
           }
-        } catch {
-          setSseActive(true);
+          if (data.sellers?.length) {
+            setSellers((data.sellers as any[]).map(normalizeSeller));
+          }
+          if (data.forms?.length) {
+            setForms(data.forms);
+          }
+
+          if (data.status === "pending_clarification" && data.clarification_questions?.length) {
+            setMcqQuestions(data.clarification_questions);
+            setStage("mcq");
+            return;
+          }
+
+          if (isDone) {
+            setStage("complete");
+            return;
+          }
         }
-      })();
-      return;
-    }
-    try {
-      const init = JSON.parse(raw);
-      if (init.prompt) setPromptStr(init.prompt);
-      if (init.status === "pending_clarification" && init.clarification_questions?.length) {
-        setMcqQuestions(init.clarification_questions);
-        setStage("mcq");
-        // Don't start SSE yet — wait for answers
-      } else {
+
+        // If not completed or if fetch failed, check sessionStorage for init state or open SSE stream
+        const raw = sessionStorage.getItem(`session_init_${id}`);
+        if (raw) {
+          try {
+            const init = JSON.parse(raw);
+            if (init.prompt) setPromptStr(init.prompt);
+            if (init.status === "pending_clarification" && init.clarification_questions?.length) {
+              setMcqQuestions(init.clarification_questions);
+              setStage("mcq");
+              return;
+            }
+          } catch {
+            // fallback
+          }
+        }
         setSseActive(true);
+      } catch {
+        if (!isCancelled) setSseActive(true);
       }
-    } catch {
-      setSseActive(true);
-    }
+    })();
+
+    return () => {
+      isCancelled = true;
+    };
   }, [id]);
 
   // Fetch persisted results from DB (fallback after SSE closes or on page refresh)
@@ -213,7 +235,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
       if (data.products?.length) setProducts((data.products as any[]).map(normalizeProduct));
       if (data.sellers?.length) setSellers((data.sellers as any[]).map(normalizeSeller));
       if (data.forms?.length) setForms(data.forms);
-      if (data.status === "complete") setStage("complete");
+      if (data.status === "complete" || data.products?.length > 0) setStage("complete");
     } catch {
       // silently ignore — SSE is the primary channel
     }
@@ -379,26 +401,50 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
     });
   }, []);
 
-  const handleDownloadReport = () => {
+  const handleDownloadReport = (format: "html" | "csv" = "html") => {
     const selectedProductsData = products.filter(p => selectedProductIds.has(p.id));
     const selectedSellersData = sellers.filter(s => selectedSellerIds.has(s.id));
     
-    const html = generateHtmlReport({
-      prompt: promptStr,
-      specs: specs || {},
-      selectedProducts: selectedProductsData,
-      selectedSellers: selectedSellersData,
-    });
-    
-    const blob = new Blob([html], { type: "text/html" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `iesse-supplier-scout-report-${Date.now()}.html`;
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
+    if (format === "csv") {
+      const csvStr = generateCsvReport({
+        sessions: [
+          {
+            id,
+            prompt: promptStr,
+            specs: specs || {},
+            date: new Date().toLocaleDateString(),
+            products: selectedProductsData.length > 0 ? selectedProductsData : products,
+            sellers: selectedSellersData.length > 0 ? selectedSellersData : sellers,
+          }
+        ]
+      });
+      const blob = new Blob([csvStr], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `biesse-procurement-report-${id.split('-')[0]}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    } else {
+      const html = generateHtmlReport({
+        prompt: promptStr,
+        specs: specs || {},
+        selectedProducts: selectedProductsData,
+        selectedSellers: selectedSellersData,
+      });
+      
+      const blob = new Blob([html], { type: "text/html" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `biesse-supplier-scout-report-${Date.now()}.html`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
   };
 
   return (
@@ -776,12 +822,20 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
             
             <div className="h-4 w-px bg-muted-foreground/30" />
             
-            <button
-              onClick={handleDownloadReport}
-              className="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1.5 whitespace-nowrap"
-            >
-              <FileText className="w-4 h-4" /> Download Report
-            </button>
+            <div className="flex items-center gap-2">
+              <button
+                onClick={() => handleDownloadReport("html")}
+                className="text-sm font-semibold hover:text-primary transition-colors flex items-center gap-1.5 whitespace-nowrap bg-primary/20 px-3.5 py-1.5 rounded-full"
+              >
+                <FileText className="w-4 h-4" /> HTML Report
+              </button>
+              <button
+                onClick={() => handleDownloadReport("csv")}
+                className="text-sm font-semibold hover:text-emerald-400 transition-colors flex items-center gap-1.5 whitespace-nowrap bg-emerald-500/20 text-emerald-300 px-3.5 py-1.5 rounded-full"
+              >
+                <FileText className="w-4 h-4" /> CSV Report (.csv)
+              </button>
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
