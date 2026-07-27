@@ -7,7 +7,7 @@ Base URL: `/api/v1`
 ### Create Session
 ```
 POST /api/v1/sessions
-Body: { "prompt": "I need a replacement spindle bearing for Biesse Rover B machine" }
+Body: { "prompt": "I need a replacement spindle bearing for a CNC router machine" }
 Response: { "session_id": "uuid", "status": "pending" }
 ```
 

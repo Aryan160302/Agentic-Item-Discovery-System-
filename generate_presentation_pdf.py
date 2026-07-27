@@ -1,4 +1,4 @@
-"""Generate executive client presentation PDF for Biesse Procurement Project.
+"""Generate executive client presentation PDF for Supplier Scout Procurement Project.
 Uses ReportLab to build a visual, multi-page presentation deck.
 """
 import os
@@ -56,7 +56,7 @@ class NumberedCanvas(canvas.Canvas):
         # Header text
         self.setFont("Helvetica-Bold", 10)
         self.setFillColor(colors.white)
-        self.drawString(36, height - 24, "BIESSE PROCUREMENT PROJECT")
+        self.drawString(36, height - 24, "SUPPLIER SCOUT PROCUREMENT PROJECT")
         self.setFont("Helvetica", 9)
         self.setFillColor(colors.HexColor("#94a3b8"))
         self.drawRightString(width - 36, height - 24, "Enterprise Procurement AI | Architecture Overview")
@@ -69,7 +69,7 @@ class NumberedCanvas(canvas.Canvas):
         # Footer text
         self.setFont("Helvetica", 8)
         self.setFillColor(TEXT_MUTED)
-        self.drawString(36, 22, "Confidential — Prepared for Biesse Client Presentation")
+        self.drawString(36, 22, "Confidential — Prepared for Supplier Scout Client Presentation")
         page_str = f"Page {self._pageNumber} of {page_count}"
         self.drawRightString(width - 36, 22, page_str)
         self.restoreState()
@@ -155,7 +155,7 @@ def build_pdf(filename):
             Paragraph("<b>ENTERPRISE AI PROCUREMENT PLATFORM</b>", ParagraphStyle('CoverBadge', fontName='Helvetica-Bold', fontSize=10, textColor=SECONDARY, leading=12)),
         ],
         [Spacer(1, 15)],
-        [Paragraph("BIESSE PROCUREMENT PROJECT", title_style)],
+        [Paragraph("SUPPLIER SCOUT PROCUREMENT PROJECT", title_style)],
         [Paragraph("Autonomous AI Engine for Complex Industrial Search & Supplier Discovery", subtitle_style)],
         [Spacer(1, 20)],
         [
@@ -225,7 +225,7 @@ def build_pdf(filename):
     ]
 
     card2_content = [
-        Paragraph("<b>THE BIESSE PROCUREMENT SOLUTION</b>", ParagraphStyle('H2_Green', parent=h2_style, textColor=ACCENT_GREEN)),
+        Paragraph("<b>THE SUPPLIER SCOUT PROCUREMENT SOLUTION</b>", ParagraphStyle('H2_Green', parent=h2_style, textColor=ACCENT_GREEN)),
         Spacer(1, 4),
         Paragraph("• <b>Intelligent Questioning Agent:</b> Automatically detects missing specs (voltage, size, brand) and clarifies intent.", body_style),
         Paragraph("• <b>Multi-Engine Parallel Search:</b> Combines Perplexity Sonar Pro, Gemini Deep Research, and Live Google Indexing.", body_style),
@@ -305,7 +305,7 @@ def build_pdf(filename):
     # SLIDE / PAGE 3: DETAILED SYSTEM ARCHITECTURE PIPELINE
     # =========================================================================
     story.append(Paragraph("System Architecture & End-to-End Pipeline", h1_style))
-    story.append(Paragraph("Detailed technical breakdown of each intelligence phase in the Biesse Procurement platform.", body_style))
+    story.append(Paragraph("Detailed technical breakdown of each intelligence phase in the Supplier Scout Procurement platform.", body_style))
     story.append(Spacer(1, 10))
 
     pipeline_headers = [
@@ -530,7 +530,5 @@ def build_pdf(filename):
 
 
 if __name__ == "__main__":
-    out_pdf1 = r"e:\engineering\4th year\mirai int\procurement project\Biesse_Procurement_Project_Client_Presentation.pdf"
-    out_pdf2 = r"e:\engineering\4th year\mirai int\procurement project\Supplier_Scout_Client_Presentation.pdf"
-    build_pdf(out_pdf1)
-    build_pdf(out_pdf2)
+    out_pdf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Supplier_Scout_Client_Presentation.pdf")
+    build_pdf(out_pdf)

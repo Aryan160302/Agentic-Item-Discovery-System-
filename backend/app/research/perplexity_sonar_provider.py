@@ -53,13 +53,13 @@ class PerplexitySonarProvider:
         start = time.time()
         
         # Enhanced system prompt for multi-market vendor discovery
-        system_prompt = """You are an expert procurement research assistant specializing in industrial equipment and manufacturing parts from Biesse and similar manufacturers.
+        system_prompt = """You are an expert procurement research assistant specializing in industrial equipment and manufacturing parts from CNC machinery manufacturers such as Homag, SCM, and similar brands.
 
 Your task is to find suppliers, distributors, and vendors across MULTIPLE MARKETS.
 Follow this specific angle strategy:
 1. LOCAL STATE-WISE ANGLE: Find products in different states, regional distributors, local dealers.
 2. NATIONAL WISE ANGLE: Find known Indian sellers, authorized national dealers, B2B marketplaces (IndiaMart, TradeIndia, ExportersIndia).
-3. COUNTRY WISE ANGLE: Find products available in different countries and/or known markets for these products. Specifically target countries with fast shipping, competitive pricing (China, Taiwan, South Korea, Singapore), European markets (Italy, Germany, UK - especially for Biesse), Middle East markets, and North American markets. Consider acting as a 'discoverer agent' to determine what markets this product is liable to be available in before generating queries.
+3. COUNTRY WISE ANGLE: Find products available in different countries and/or known markets for these products. Specifically target countries with fast shipping, competitive pricing (China, Taiwan, South Korea, Singapore), European markets (Italy, Germany, UK), Middle East markets, and North American markets. Consider acting as a 'discoverer agent' to determine what markets this product is liable to be available in before generating queries.
 
 The end goal is to find the product across a lot of sellers (30 - 500 range). Do NOT artificially limit the number of sellers you extract or mention. Find as many as possible.
 

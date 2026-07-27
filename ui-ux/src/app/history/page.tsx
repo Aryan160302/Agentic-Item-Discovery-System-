@@ -113,21 +113,21 @@ export default function HistoryPage() {
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `biesse-supplier-scout-combined-report-${Date.now()}.csv`;
+        a.download = `supplier-scout-combined-report-${Date.now()}.csv`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
       } else {
         const html = generateHtmlReport({
-          title: `Biesse Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
+          title: `Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
           sessions: combinedSessions,
         });
         const blob = new Blob([html], { type: "text/html" });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `biesse-supplier-scout-combined-report-${Date.now()}.html`;
+        a.download = `supplier-scout-combined-report-${Date.now()}.html`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
@@ -162,21 +162,21 @@ export default function HistoryPage() {
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `biesse-supplier-scout-report-${session.id.split('-')[0]}.csv`;
+        a.download = `supplier-scout-report-${session.id.split('-')[0]}.csv`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);
         URL.revokeObjectURL(url);
       } else {
         const html = generateHtmlReport({
-          title: `Biesse Supplier Scout — ${data.prompt}`,
+          title: `Supplier Scout — ${data.prompt}`,
           sessions: [reportSession]
         });
         const blob = new Blob([html], { type: "text/html" });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
-        a.download = `biesse-supplier-scout-report-${session.id.split('-')[0]}.html`;
+        a.download = `supplier-scout-report-${session.id.split('-')[0]}.html`;
         document.body.appendChild(a);
         a.click();
         document.body.removeChild(a);

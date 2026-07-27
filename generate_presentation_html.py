@@ -1,4 +1,4 @@
-"""Generate interactive HTML presentation deck for Biesse Procurement Project."""
+"""Generate interactive HTML presentation deck for Supplier Scout Procurement Project."""
 import os
 
 html_content = """<!DOCTYPE html>
@@ -6,7 +6,7 @@ html_content = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Biesse Procurement Project — Client Presentation Deck</title>
+<title>Supplier Scout Procurement Project — Client Presentation Deck</title>
 <style>
 :root {
   --bg-dark: #0f172a;
@@ -284,7 +284,7 @@ footer {
 
   <div class="header-banner">
     <div class="badge-header">CLIENT PRESENTATION DECK</div>
-    <h1 class="main-title">BIESSE PROCUREMENT PROJECT</h1>
+    <h1 class="main-title">SUPPLIER SCOUT PROCUREMENT PROJECT</h1>
     <div class="main-subtitle">
       Autonomous AI Platform for Complex Industrial Procurement, Live Supplier Discovery, & Grounded Search
     </div>
@@ -441,7 +441,7 @@ footer {
   </div>
 
   <footer>
-    Biesse Procurement Project Presentation Deck | Prepared for Client Review | Confidential
+    Supplier Scout Procurement Project Presentation Deck | Prepared for Client Review | Confidential
   </footer>
 
 </div>
@@ -449,11 +449,8 @@ footer {
 </html>
 """
 
-out_html1 = r"e:\engineering\4th year\mirai int\procurement project\Biesse_Procurement_Project_Client_Presentation.html"
-out_html2 = r"e:\engineering\4th year\mirai int\procurement project\Supplier_Scout_Client_Presentation.html"
-with open(out_html1, "w", encoding="utf-8") as f:
-    f.write(html_content)
-with open(out_html2, "w", encoding="utf-8") as f:
+out_html = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Supplier_Scout_Client_Presentation.html")
+with open(out_html, "w", encoding="utf-8") as f:
     f.write(html_content)
 
-print(f"Successfully generated HTML deck: {out_html1}")
+print(f"Successfully generated HTML deck: {out_html}")

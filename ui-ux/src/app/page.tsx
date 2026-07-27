@@ -5,8 +5,8 @@ import { useRouter } from "next/navigation";
 import { ArrowUp } from "lucide-react";
 
 const examples = [
-  "Spindle bearing for Biesse Rover B 7.65 CNC",
-  "Servo motor for Biesse Skipper V31 edge banding",
+  "Spindle bearing for a 5-axis CNC router",
+  "Servo motor for an edge banding machine",
   "Vacuum pump vanes for Becker VTLF 250",
   "HSK-63F collet chuck for CNC router spindle",
 ];

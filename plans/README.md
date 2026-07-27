@@ -1,4 +1,4 @@
-# Biesse Procurement Search - Architecture Documentation
+# Supplier Scout Procurement Search - Architecture Documentation
 
 ## Overview
 

@@ -12,7 +12,7 @@ export interface ReportSession {
 
 export function generateHtmlReport({
   sessions,
-  title = "Biesse Supplier Scout — Search Report",
+  title = "Supplier Scout — Search Report",
 }: {
   sessions: ReportSession[];
   title?: string;

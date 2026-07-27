@@ -63,7 +63,7 @@
   - LOCAL/STATE-LEVEL (Indian states, regional distributors)
   - NATIONAL (India-wide, B2B marketplaces)
   - INTERNATIONAL (China, Taiwan, Italy, Germany, UAE, USA, etc.)
-- Prompt specifically mentions Biesse manufacturing company
+- Prompt specifically mentions example CNC machinery manufacturers
 - Targets 30-200 unique suppliers across all markets
 - Includes detailed formatting instructions for verification
 

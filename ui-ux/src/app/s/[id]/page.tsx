@@ -422,7 +422,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `biesse-procurement-report-${id.split('-')[0]}.csv`;
+      a.download = `procurement-report-${id.split('-')[0]}.csv`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -439,7 +439,7 @@ export default function SessionPage({ params }: { params: Promise<{ id: string }
       const url = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = url;
-      a.download = `biesse-supplier-scout-report-${Date.now()}.html`;
+      a.download = `supplier-scout-report-${Date.now()}.html`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);

@@ -20,7 +20,7 @@ export interface ReportSession {
 
 export function generateHtmlReport({
   sessions,
-  title = "Biesse Supplier Scout — Search Report",
+  title = "Supplier Scout — Search Report",
 }: {
   sessions: ReportSession[];
   title?: string;
@@ -245,7 +245,7 @@ target = """      const html = generateHtmlReport({
       });"""
 
 replacement = """      const html = generateHtmlReport({
-        title: `Biesse Supplier Scout — ${promptStr}`,
+        title: `Supplier Scout — ${promptStr}`,
         sessions: [
           {
             id: id,
@@ -312,7 +312,7 @@ combined_replacement = """      const combinedSessions = [];
       }
       
       const html = generateHtmlReport({
-        title: `Biesse Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
+        title: `Supplier Scout — Combined Report (${selectedSessions.size} searches)`,
         sessions: combinedSessions,
       });"""
 
@@ -328,7 +328,7 @@ download_target = """      const html = generateHtmlReport({
       });"""
 
 download_replacement = """      const html = generateHtmlReport({
-        title: `Biesse Supplier Scout — ${data.prompt}`,
+        title: `Supplier Scout — ${data.prompt}`,
         sessions: [
           {
             id: session.id,
